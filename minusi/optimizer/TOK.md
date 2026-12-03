@@ -145,3 +145,14 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
   kao ranije (Payne ostao na šablonu za 14,5: 5-10 @5,50). Bazen EV ≥ +12% (obe granice), u filtriranim timovima bez opsega
   ispod granice osim za igrače čiji su poeni u izboru (izbačeni Feliz, Horton-Tucker, Shields, Lawson 5-10, Robinson 10-15).
   15 × 4 opsega × 100, stavka i igrač najviše 3 tiketa, najviše 2 iz utakmice i 1 iz tima (r15d1/opseg03.py, seed 52).
+- ISHOD 3.12.: nijedan čist tiket; 3 sa jednim promašajem (povraćaji ~600: r15d1-25 300, -42 200, -50 100 – kod 42 i 50 po
+  jedan igrač nije igrao, pa preostala kvota pada ispod 70/50). Cela ponuda minusa 107/202 (53%, ravnomerno +2,9 jed);
+  naš izbor po mestima 367/666 (55%); nivo ≥0,62 54%, 0,58–0,62 62%, 0,54–0,58 49%, <0,54 48%, dopuna iz filtriranih 62%.
+  Filtrirani timovi 55% prema 52% ostali (filter opet ne pomaže). Po utakmici: BAS-TEL 75%, MAD-BAR 37%, HTA-MIL 40%.
+  Nasumično raspoređeni isti parovi: 0,54 čista i 3,6 sa jednim (stvarno 0 i 3).
+- Provera korelacije (r15d1/korelacija.py, 12 dana, nasumični tiketi od 8 iz cele ponude): najviše 2 po utakmici 0,57% čistih,
+  bez ograničenja 0,58%, 2 utakmice × 4 0,52% → slaganje iz iste utakmice ne pomaže; ograničenje po utakmici ne smeta.
+- Opsezi 3.12.: cela ponuda 44/130 (34%, +8,9 jed), naš bazen 6/29 (21%, −8,0). Dva dana zaredom naš izbor opsega je ispod cele
+  ponude (25.11. 22% prema 32%); prošli su skoro samo gornji opsezi (10-15, 15-20, 20-25), a naši su uglavnom 5-10 ispod granice –
+  model poena naginje ka „ispod“, pa opsezi nasleđuju tu pristrasnost.
+- Sajt 3.12.: svih 5 predloga prošlo (+3,80 jed); povučeni Carter i Nwora bi prošli, Umude ne bi.
