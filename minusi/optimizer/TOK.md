@@ -139,3 +139,9 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
 - Filtrirani timovi (≥35 min izostanaka): RED (Chris Jones ručno van + Izundu + Djurisic = 38), BAS, ULK, MAD, BAR.
 - Ručno: Jared Butler težina 0,5 i najviše 4 tiketa (2 utakmice ove sezone, bez Jonesa više minuta).
 - Seed 22, 400 s; tržište: 0,19 dobitnih tiketa, 1,6 sa jednim promašajem (model: 1,4 i 6,7).
+- 13:14 Nikola: Payne P spušten na 13,5; od 10 tiketa sa Payneom nisu odigrani 1., 4., 5. i 8. (r15d1 tiketi 12, 26, 27, 32),
+  ostalih 6 odigrano sa 13,5 (14, 17, 30, 31, 33, 40). Ostali tiketi odigrani: 76 od 80 (6.100 din).
+- Opsezi: Admiral 47 igrača (`baza/ponude/admiral/2026-12-03_opseg_poena.txt`, šifre `_opseg_sifre.json`), šabloni
+  kao ranije (Payne ostao na šablonu za 14,5: 5-10 @5,50). Bazen EV ≥ +12% (obe granice), u filtriranim timovima bez opsega
+  ispod granice osim za igrače čiji su poeni u izboru (izbačeni Feliz, Horton-Tucker, Shields, Lawson 5-10, Robinson 10-15).
+  15 × 4 opsega × 100, stavka i igrač najviše 3 tiketa, najviše 2 iz utakmice i 1 iz tima (r15d1/opseg03.py, seed 52).
