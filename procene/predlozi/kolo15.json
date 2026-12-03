@@ -1,0 +1,8529 @@
+{
+ "kolo": 15,
+ "predlozi": [
+  {
+   "g": 149,
+   "dan": "2026-12-03",
+   "vreme": "03.12. 21:00",
+   "k": "trent frazier",
+   "ime": "Trent Frazier",
+   "tim": "VIR",
+   "prot": "PAR",
+   "s": "A",
+   "strana": "u",
+   "l": 3.5,
+   "kl": "mozzart",
+   "kvota": 1.75,
+   "pp": 0.696,
+   "ev": 0.218,
+   "nivo": "jak",
+   "rang": null,
+   "fer": 0.5371,
+   "ostale": [
+    {
+     "kl": "admiral",
+     "k": 1.7
+    },
+    {
+     "kl": "maxbet",
+     "k": 1.7
+    },
+    {
+     "kl": "soccerbet",
+     "k": 1.7
+    }
+   ],
+   "knjige": [
+    {
+     "kl": "admiral",
+     "l": 3.5,
+     "u": 1.7,
+     "o": 2
+    },
+    {
+     "kl": "maxbet",
+     "l": 3.5,
+     "u": 1.7,
+     "o": 2
+    },
+    {
+     "kl": "mozzart",
+     "l": 3.5,
+     "u": 1.75,
+     "o": 1.95
+    },
+    {
+     "kl": "soccerbet",
+     "l": 3.5,
+     "u": 1.7,
+     "o": 2
+    }
+   ],
+   "soft": null,
+   "opseg": [],
+   "q": [
+    1,
+    1,
+    2,
+    4,
+    5
+   ],
+   "mu": 2.47,
+   "min": 23.1,
+   "pm": 0.3919,
+   "tr": 0.473,
+   "l0": null,
+   "vatra": null,
+   "pos": "G",
+   "of": 0.895,
+   "analiza": [
+    "Granica od 3,5 je viša od onoga što realno očekujemo, a to je dve do tri asistencije, iz ovih razloga:",
+    "Ove sezone daje oko tri asistencije po utakmici; ispod 3,5 je ostao u 10 od 14 utakmica.",
+    "Virtus ima pojačanje na njegovoj poziciji (Achille Lonati) koje može da debituje; to može da mu uzme deo minuta.",
+    "Nije glavni organizator; loptu kod Virtusa uglavnom vode Carr i Bello.",
+    "Partizan ne dozvoljava laku igru dodavanjem; protiv njih se deli malo asistencija.",
+    "Kod kuće deli manje asistencija nego u gostima (oko dve asistencije naspram oko četiri asistencije), a sada igra kod kuće."
+   ],
+   "iz_kand": true,
+   "mu_m": 3.17,
+   "var": 4.1,
+   "podoban": true,
+   "novi_saigrac": true,
+   "fer_o": 0.4629,
+   "ps": 0.6962,
+   "msig": 0.9927,
+   "izostanci_tim": 19,
+   "spoj": true,
+   "forma": [
+    5,
+    7
+   ],
+   "rang_dan": 1,
+   "upisano": "03.12.2026. 12:00",
+   "prvi_put": "03.12.2026. 12:00",
+   "zatv": 1.75,
+   "zatv_fer": 1.746
+  },
+  {
+   "g": 144,
+   "dan": "2026-12-03",
+   "vreme": "03.12. 18:45",
+   "k": "tyson carter",
+   "ime": "Tyson Carter",
+   "tim": "RED",
+   "prot": "ULK",
+   "s": "P",
+   "strana": "u",
+   "l": 11.5,
+   "kl": "admiral",
+   "kvota": 1.93,
+   "pp": 0.691,
+   "ev": 0.334,
+   "nivo": "jak",
+   "rang": 9,
+   "fer": 0.4991,
+   "ostale": [
+    {
+     "kl": "maxbet",
+     "k": 1.9
+    },
+    {
+     "kl": "soccerbet",
+     "k": 1.9
+    }
+   ],
+   "knjige": [
+    {
+     "kl": "admiral",
+     "l": 11.5,
+     "u": 1.93,
+     "o": 1.91
+    },
+    {
+     "kl": "maxbet",
+     "l": 11.5,
+     "u": 1.9,
+     "o": 1.9
+    },
+    {
+     "kl": "mozzart",
+     "l": 10.5,
+     "u": 1.95,
+     "o": 1.85
+    },
+    {
+     "kl": "soccerbet",
+     "l": 11.5,
+     "u": 1.9,
+     "o": 1.9
+    }
+   ],
+   "soft": {
+    "l": 11.5,
+    "k": 1.93,
+    "kl": "admiral",
+    "p": 0.582,
+    "vrsta": "granica",
+    "ev": 0.123,
+    "isti": true
+   },
+   "opseg": [
+    {
+     "l": 8.5,
+     "k": 2.41,
+     "kl": "mozzart",
+     "p": 0.444,
+     "vrsta": "granica"
+    },
+    {
+     "l": 9.5,
+     "k": 2.4,
+     "kl": "soccerbet",
+     "p": 0.462,
+     "vrsta": "granica"
+    },
+    {
+     "l": 10.5,
+     "k": 1.95,
+     "kl": "mozzart",
+     "p": 0.556,
+     "vrsta": "granica"
+    },
+    {
+     "l": 11.5,
+     "k": 1.93,
+     "kl": "admiral",
+     "p": 0.582,
+     "vrsta": "granica"
+    },
+    {
+     "l": 12.5,
+     "k": 1.5,
+     "kl": "mozzart",
+     "p": 0.675,
+     "vrsta": "granica"
+    },
+    {
+     "l": 13.5,
+     "k": 1.47,
+     "kl": "soccerbet",
+     "p": 0.696,
+     "vrsta": "granica"
+    }
+   ],
+   "q": [
+    2,
+    5,
+    8,
+    13,
+    18
+   ],
+   "mu": 8.2,
+   "min": 18.9,
+   "pm": 0.2853,
+   "tr": 0.5026,
+   "l0": null,
+   "vatra": {
+    "l3": [
+     21,
+     31,
+     2
+    ],
+    "a3": 18.0,
+    "ap": 9.5,
+    "pct": 90
+   },
+   "pos": "G",
+   "of": 0.923,
+   "analiza": [
+    "Granica od 11,5 je viša od onoga što realno očekujemo, a to je oko osam poena, iz ovih razloga:",
+    "Otkad se vratio Moneke (1 utakmice), igra oko 16 minuta i daje 2 poena po utakmici, naspram 12 ranije; procena to uzima u obzir.",
+    "Ove sezone daje 11 do 12 poena po utakmici; ispod 11,5 je ostao u 8 od 14 utakmica.",
+    "Fenerbahče dobro brani bekove; to je i jedna od najboljih odbrana u ligi."
+   ],
+   "iz_kand": false,
+   "mu_m": 9.05,
+   "var": 39.72,
+   "podoban": true,
+   "novi_saigrac": false,
+   "fer_o": 0.5009,
+   "ps": 0.6908,
+   "msig": 0.4016,
+   "izostanci_tim": 18,
+   "spoj": true,
+   "forma": [
+    2,
+    7
+   ],
+   "rang_dan": 2,
+   "upisano": "03.12.2026. 12:00",
+   "prvi_put": "03.12.2026. 12:00",
+   "zatv": 1.93,
+   "zatv_fer": 1.719
+  },
+  {
+   "g": 149,
+   "dan": "2026-12-03",
+   "vreme": "03.12. 21:00",
+   "k": "alessandro pajola",
+   "ime": "Alessandro Pajola",
+   "tim": "PAR",
+   "prot": "VIR",
+   "s": "A",
+   "strana": "u",
+   "l": 4.5,
+   "kl": "admiral",
+   "kvota": 1.6,
+   "pp": 0.688,
+   "ev": 0.101,
+   "nivo": "jak",
+   "rang": null,
+   "fer": 0.5747,
+   "ostale": [
+    {
+     "kl": "maxbet",
+     "k": 1.6
+    },
+    {
+     "kl": "mozzart",
+     "k": 1.6
+    },
+    {
+     "kl": "soccerbet",
+     "k": 1.6
+    }
+   ],
+   "knjige": [
+    {
+     "kl": "admiral",
+     "l": 4.5,
+     "u": 1.6,
+     "o": 2.15
+    },
+    {
+     "kl": "maxbet",
+     "l": 4.5,
+     "u": 1.6,
+     "o": 2.15
+    },
+    {
+     "kl": "mozzart",
+     "l": 4.5,
+     "u": 1.6,
+     "o": 2.2
+    },
+    {
+     "kl": "soccerbet",
+     "l": 4.5,
+     "u": 1.6,
+     "o": 2.15
+    }
+   ],
+   "soft": null,
+   "opseg": [],
+   "q": [
+    1,
+    2,
+    3,
+    5,
+    7
+   ],
+   "mu": 3.28,
+   "min": 23.6,
+   "pm": 0.4205,
+   "tr": 0.4267,
+   "l0": null,
+   "vatra": null,
+   "pos": "G",
+   "of": 0.981,
+   "analiza": [
+    "Granica od 4,5 je viša od onoga što realno očekujemo, a to je tri do četiri asistencije, iz ovih razloga:",
+    "Ove sezone daje oko četiri asistencije po utakmici; ispod 4,5 je ostao u 8 od 14 utakmica.",
+    "Nije glavni organizator; loptu kod Partizana uglavnom vode Jones i Vildoza."
+   ],
+   "iz_kand": true,
+   "mu_m": 4.28,
+   "var": 6.51,
+   "podoban": true,
+   "novi_saigrac": false,
+   "fer_o": 0.4253,
+   "ps": 0.6884,
+   "msig": 0.6362,
+   "izostanci_tim": 21,
+   "spoj": true,
+   "forma": [
+    4,
+    7
+   ],
+   "rang_dan": 3,
+   "upisano": "03.12.2026. 12:00",
+   "prvi_put": "03.12.2026. 12:00",
+   "zatv": 1.6,
+   "zatv_fer": 1.695
+  },
+  {
+   "g": 144,
+   "dan": "2026-12-03",
+   "vreme": "03.12. 18:45",
+   "k": "jordan nwora",
+   "ime": "Jordan Nwora",
+   "tim": "RED",
+   "prot": "ULK",
+   "s": "P",
+   "strana": "u",
+   "l": 13.5,
+   "kl": "admiral",
+   "kvota": 2.02,
+   "pp": 0.66,
+   "ev": 0.333,
+   "nivo": "jak",
+   "rang": 13,
+   "fer": 0.4772,
+   "ostale": [
+    {
+     "kl": "soccerbet",
+     "k": 2
+    },
+    {
+     "kl": "mozzart",
+     "k": 1.95
+    }
+   ],
+   "knjige": [
+    {
+     "kl": "admiral",
+     "l": 13.5,
+     "u": 2.02,
+     "o": 1.81
+    },
+    {
+     "kl": "maxbet",
+     "l": 14.5,
+     "u": 1.9,
+     "o": 1.9
+    },
+    {
+     "kl": "mozzart",
+     "l": 13.5,
+     "u": 1.95,
+     "o": 1.85
+    },
+    {
+     "kl": "soccerbet",
+     "l": 13.5,
+     "u": 2,
+     "o": 1.79
+    }
+   ],
+   "soft": {
+    "l": 13.5,
+    "k": 2.02,
+    "kl": "admiral",
+    "p": 0.55,
+    "vrsta": "granica",
+    "ev": 0.111,
+    "isti": true
+   },
+   "opseg": [
+    {
+     "l": 11.5,
+     "k": 2.5,
+     "kl": "soccerbet",
+     "p": 0.443,
+     "vrsta": "granica"
+    },
+    {
+     "l": 13.5,
+     "k": 2.02,
+     "kl": "admiral",
+     "p": 0.55,
+     "vrsta": "granica"
+    },
+    {
+     "l": 14.5,
+     "k": 1.9,
+     "kl": "maxbet",
+     "p": 0.582,
+     "vrsta": "granica"
+    },
+    {
+     "l": 15.5,
+     "k": 1.55,
+     "kl": "soccerbet",
+     "p": 0.667,
+     "vrsta": "granica"
+    }
+   ],
+   "q": [
+    4,
+    7,
+    11,
+    16,
+    21
+   ],
+   "mu": 10.56,
+   "min": 23.1,
+   "pm": 0.3319,
+   "tr": 0.5274,
+   "l0": null,
+   "vatra": null,
+   "pos": "F",
+   "of": 0.906,
+   "analiza": [
+    "Granica od 13,5 je viša od onoga što realno očekujemo, a to je 10 do 11 poena, iz ovih razloga:",
+    "Otkad se vratio Moneke (1 utakmice), igra oko 23 minuta i daje 12 poena po utakmici, naspram 14,2 ranije; procena to uzima u obzir.",
+    "Ove sezone daje oko 14 poena po utakmici; ispod 13,5 je ostao u 8 od 14 utakmica.",
+    "Fenerbahče dobro brani krila; to je i jedna od najboljih odbrana u ligi.",
+    "U poslednje tri utakmice: 9, 13 i 12 poena, manje nego inače."
+   ],
+   "iz_kand": false,
+   "mu_m": 11.6,
+   "var": 47.69,
+   "podoban": true,
+   "novi_saigrac": false,
+   "fer_o": 0.5228,
+   "ps": 0.66,
+   "msig": 0.848,
+   "izostanci_tim": 18,
+   "spoj": true,
+   "forma": [
+    4,
+    7
+   ],
+   "rang_dan": 4,
+   "upisano": "03.12.2026. 12:00",
+   "prvi_put": "03.12.2026. 12:00",
+   "zatv": 2.02,
+   "zatv_fer": 1.817
+  },
+  {
+   "g": 145,
+   "dan": "2026-12-03",
+   "vreme": "03.12. 20:45",
+   "k": "stanley umude",
+   "ime": "Stanley Umude",
+   "tim": "BAR",
+   "prot": "MAD",
+   "s": "P",
+   "strana": "o",
+   "l": 5.5,
+   "kl": "mozzart",
+   "kvota": 1.8,
+   "pp": 0.573,
+   "ev": 0.031,
+   "nivo": "solidan",
+   "rang": 5,
+   "fer": 0.5263,
+   "ostale": [],
+   "knjige": [
+    {
+     "kl": "admiral",
+     "l": 6.5,
+     "u": 1.79,
+     "o": 2.04
+    },
+    {
+     "kl": "maxbet",
+     "l": 6.5,
+     "u": 1.77,
+     "o": 2.02
+    },
+    {
+     "kl": "mozzart",
+     "l": 5.5,
+     "u": 2.0,
+     "o": 1.8
+    },
+    {
+     "kl": "soccerbet",
+     "l": 6.5,
+     "u": 1.77,
+     "o": 2.02
+    }
+   ],
+   "soft": {
+    "l": 5.5,
+    "k": 1.8,
+    "kl": "mozzart",
+    "p": 0.521,
+    "vrsta": "granica",
+    "ev": -0.062,
+    "isti": true
+   },
+   "opseg": [
+    {
+     "l": 4.5,
+     "k": 1.45,
+     "kl": "soccerbet",
+     "p": 0.626,
+     "vrsta": "lestvica",
+     "n": 5
+    },
+    {
+     "l": 5.5,
+     "k": 1.8,
+     "kl": "mozzart",
+     "p": 0.521,
+     "vrsta": "granica"
+    },
+    {
+     "l": 6.5,
+     "k": 2.04,
+     "kl": "admiral",
+     "p": 0.456,
+     "vrsta": "granica"
+    },
+    {
+     "l": 9.5,
+     "k": 4,
+     "kl": "soccerbet",
+     "p": 0.236,
+     "vrsta": "lestvica",
+     "n": 10
+    },
+    {
+     "l": 14.5,
+     "k": 15,
+     "kl": "soccerbet",
+     "p": 0.069,
+     "vrsta": "lestvica",
+     "n": 15
+    },
+    {
+     "l": 19.5,
+     "k": 35,
+     "kl": "soccerbet",
+     "p": 0.028,
+     "vrsta": "lestvica",
+     "n": 20
+    }
+   ],
+   "q": [
+    2,
+    3,
+    6,
+    10,
+    15
+   ],
+   "mu": 6.33,
+   "min": 17.0,
+   "pm": 0.5556,
+   "tr": 0.5263,
+   "l0": null,
+   "vatra": {
+    "l3": [
+     8,
+     3,
+     18
+    ],
+    "a3": 9.7,
+    "ap": 5.1,
+    "pct": 90
+   },
+   "pos": "F",
+   "of": 1.017,
+   "analiza": [
+    "Granica od 5,5 je niža od onoga što realno očekujemo, a to je šest do sedam poena, iz ovih razloga:",
+    "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+    "Ove sezone daje oko šest poena po utakmici i granicu od 5,5 prebacio je u 9 od 14 utakmica.",
+    "U poslednje tri utakmice: 8, 3 i 18 poena, više nego inače.",
+    "Kod Reala na njegovoj poziciji ne igra Alberto Abalde, pa manje je onih koji ga čuvaju."
+   ],
+   "iz_kand": false,
+   "mu_m": 7.36,
+   "var": 32.16,
+   "podoban": true,
+   "novi_saigrac": false,
+   "fer_o": 0.5263,
+   "ps": 0.573,
+   "msig": -0.6541,
+   "izostanci_tim": 79,
+   "spoj": true,
+   "forma": [
+    3,
+    7
+   ],
+   "rang_dan": 5,
+   "upisano": "03.12.2026. 12:00",
+   "prvi_put": "03.12.2026. 12:00",
+   "zatv": 1.8,
+   "zatv_fer": 1.919
+  }
+ ],
+ "konacno": {},
+ "uklonjeni": [],
+ "ponuda": {
+  "142": [
+   {
+    "k": "dario saric",
+    "ime": "Dario Saric",
+    "tim": "IST",
+    "pos": "F",
+    "s": "P",
+    "l": 13.5,
+    "strana": "u",
+    "pp": 0.569,
+    "neodl": false,
+    "pm": 0.324,
+    "fer": 0.5,
+    "mu": 12.12,
+    "q": [
+     5,
+     8,
+     12,
+     18,
+     24
+    ],
+    "min": 25.1,
+    "pros": 11.71,
+    "p5": 12.0,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 13,5 je viša od onoga što realno očekujemo, a to je oko 12 poena: češće ostaje ispod nego preko ove granice."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "dario saric",
+    "ime": "Dario Saric",
+    "tim": "IST",
+    "pos": "F",
+    "s": "S",
+    "l": 6.5,
+    "strana": "u",
+    "pp": 0.559,
+    "neodl": false,
+    "pm": 0.303,
+    "fer": 0.524,
+    "mu": 6.02,
+    "q": [
+     3,
+     4,
+     6,
+     8,
+     11
+    ],
+    "min": 25.1,
+    "pros": 6.43,
+    "p5": 6.2,
+    "u": 1.95,
+    "o": 1.77,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 6,5 je viša od onoga što realno očekujemo, a to je oko šest skokova, iz ovih razloga:",
+     "Ove sezone daje šest do sedam skokova po utakmici; ispod 6,5 je ostao u 8 od 14 utakmica.",
+     "Valensija dobro zatvara skok: protiv njih se hvata malo odbijenih lopti."
+    ],
+    "protiv": [
+     "Glavni je skakač Efesa: niko u timu ne hvata više odbijenih lopti."
+    ]
+   },
+   {
+    "k": "dario saric",
+    "ime": "Dario Saric",
+    "tim": "IST",
+    "pos": "F",
+    "s": "A",
+    "l": 2.5,
+    "strana": "u",
+    "pp": 0.529,
+    "neodl": true,
+    "pm": 0.364,
+    "fer": 0.538,
+    "mu": 2.33,
+    "q": [
+     0,
+     1,
+     2,
+     4,
+     5
+    ],
+    "min": 25.1,
+    "pros": 2.21,
+    "p5": 3.0,
+    "u": 2,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko dve asistencije po utakmici; ispod 2,5 je ostao u 7 od 14 utakmica.",
+     "Nije glavni organizator; loptu kod Efesa uglavnom vode Payne i Strazel."
+    ],
+    "protiv": [
+     "Protiv Valensije lopta dobro kruži; dozvoljavaju dosta asistencija.",
+     "Kod kuće deli više asistencija nego u gostima (tri do četiri asistencije naspram oko jedne asistencije), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "collin malcolm",
+    "ime": "Collin Malcolm",
+    "tim": "IST",
+    "pos": "F",
+    "s": "P",
+    "l": 10.5,
+    "strana": "u",
+    "pp": 0.546,
+    "neodl": false,
+    "pm": 0.396,
+    "fer": 0.5,
+    "mu": 9.68,
+    "q": [
+     3,
+     6,
+     10,
+     15,
+     20
+    ],
+    "min": 25.0,
+    "pros": 10.79,
+    "p5": 13.2,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 10,5 je viša od onoga što realno očekujemo, a to je devet do deset poena, iz ovih razloga:",
+     "U poslednjim utakmicama igra manje nego ranije (23, 21 i 21 minuta).",
+     "U poslednje tri utakmice: 9, 4 i 13 poena, manje nego inače."
+    ],
+    "protiv": [
+     "Ove sezone daje oko 11 poena po utakmici i granicu od 10,5 prebacio je u 7 od 14 utakmica.",
+     "Kod kuće postiže više poena nego u gostima (12 do 13 poena naspram oko devet poena), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "collin malcolm",
+    "ime": "Collin Malcolm",
+    "tim": "IST",
+    "pos": "F",
+    "s": "S",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.614,
+    "neodl": false,
+    "pm": 0.356,
+    "fer": 0.419,
+    "mu": 3.77,
+    "q": [
+     1,
+     2,
+     4,
+     6,
+     7
+    ],
+    "min": 25.0,
+    "pros": 4.07,
+    "p5": 4.2,
+    "u": 1.6,
+    "o": 2.2,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 4,5 je viša od onoga što realno očekujemo, a to je oko četiri skoka, iz ovih razloga:",
+     "Ove sezone daje oko četiri skoka po utakmici; ispod 4,5 je ostao u 7 od 14 utakmica.",
+     "Glavni skakač Efesa je Saric, pa za njega ostaje manje odbijenih lopti."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "jordan loyd",
+    "ime": "Jordan Loyd",
+    "tim": "IST",
+    "pos": "G",
+    "s": "P",
+    "l": 12.5,
+    "strana": "u",
+    "pp": 0.546,
+    "neodl": false,
+    "pm": 0.443,
+    "fer": 0.478,
+    "mu": 11.57,
+    "q": [
+     4,
+     7,
+     12,
+     17,
+     23
+    ],
+    "min": 24.4,
+    "pros": 11.07,
+    "p5": 13.8,
+    "u": 1.84,
+    "o": 1.99,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 12,5 je viša od onoga što realno očekujemo, a to je 11 do 12 poena: češće ostaje ispod nego preko ove granice."
+    ],
+    "protiv": [
+     "U poslednje tri utakmice: 8, 20 i 16 poena, više nego inače."
+    ]
+   },
+   {
+    "k": "jordan loyd",
+    "ime": "Jordan Loyd",
+    "tim": "IST",
+    "pos": "G",
+    "s": "S",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.558,
+    "neodl": false,
+    "pm": 0.344,
+    "fer": 0.507,
+    "mu": 3.2,
+    "q": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "min": 24.4,
+    "pros": 3.43,
+    "p5": 3.8,
+    "u": 1.95,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje tri do četiri skoka po utakmici; ispod 3,5 je ostao u 8 od 14 utakmica.",
+     "Kao bek retko ide u skok; odbijene lopte kod Efesa uglavnom hvataju Saric i Fernando.",
+     "Valensija dobro zatvara skok: protiv njih se hvata malo odbijenih lopti."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "jordan loyd",
+    "ime": "Jordan Loyd",
+    "tim": "IST",
+    "pos": "G",
+    "s": "A",
+    "l": 1.5,
+    "strana": "o",
+    "pp": 0.586,
+    "neodl": false,
+    "pm": 0.573,
+    "fer": 0.61,
+    "mu": 1.8,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "min": 24.4,
+    "pros": 2.07,
+    "p5": 1.6,
+    "u": 2.35,
+    "o": 1.5,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 1,5 je niža od onoga što realno očekujemo, a to je oko dve asistencije: češće je preko nego ispod ove granice."
+    ],
+    "protiv": [
+     "Nije glavni organizator; loptu kod Efesa uglavnom vode Payne i Strazel.",
+     "Kod kuće deli manje asistencija nego u gostima (jedna do dve asistencije naspram dve do tri asistencije), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "matthew strazel",
+    "ime": "Matthew Strazel",
+    "tim": "IST",
+    "pos": "G",
+    "s": "P",
+    "l": 12.5,
+    "strana": "u",
+    "pp": 0.55,
+    "neodl": false,
+    "pm": 0.33,
+    "fer": 0.524,
+    "mu": 11.52,
+    "q": [
+     4,
+     7,
+     12,
+     17,
+     23
+    ],
+    "min": 23.4,
+    "pros": 12.0,
+    "p5": 12.8,
+    "u": 2.02,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 12,5 je viša od onoga što realno očekujemo, a to je 11 do 12 poena: češće ostaje ispod nego preko ove granice."
+    ],
+    "protiv": [
+     "U poslednje tri utakmice: 20, 20 i 9 poena, više nego inače."
+    ]
+   },
+   {
+    "k": "matthew strazel",
+    "ime": "Matthew Strazel",
+    "tim": "IST",
+    "pos": "G",
+    "s": "S",
+    "l": 1.5,
+    "strana": "o",
+    "pp": 0.531,
+    "neodl": false,
+    "pm": 0.531,
+    "fer": 0.551,
+    "mu": 1.65,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "min": 23.4,
+    "pros": 1.57,
+    "p5": 1.8,
+    "u": 2.05,
+    "o": 1.67,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Ove sezone daje jedan do dva skoka po utakmici i granicu od 1,5 prebacio je u 8 od 14 utakmica."
+    ],
+    "protiv": [
+     "Kao bek retko ide u skok; odbijene lopte kod Efesa uglavnom hvataju Saric i Fernando.",
+     "Valensija dobro zatvara skok: protiv njih se hvata malo odbijenih lopti."
+    ]
+   },
+   {
+    "k": "matthew strazel",
+    "ime": "Matthew Strazel",
+    "tim": "IST",
+    "pos": "G",
+    "s": "A",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.525,
+    "neodl": true,
+    "pm": 0.385,
+    "fer": 0.535,
+    "mu": 4.29,
+    "q": [
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "min": 23.4,
+    "pros": 4.57,
+    "p5": 5.6,
+    "u": 2,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [],
+    "protiv": [
+     "Ove sezone daje četiri do pet asistencija po utakmici i granicu od 4,5 prebacio je u 8 od 14 utakmica.",
+     "Kod kuće deli više asistencija nego u gostima (oko šest asistencija naspram oko tri asistencije), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "cameron payne",
+    "ime": "Cameron Payne",
+    "tim": "IST",
+    "pos": "G",
+    "s": "P",
+    "l": 13.5,
+    "strana": "u",
+    "pp": 0.574,
+    "neodl": false,
+    "pm": 0.29,
+    "fer": 0.509,
+    "mu": 11.94,
+    "q": [
+     4,
+     7,
+     12,
+     18,
+     24
+    ],
+    "min": 21.0,
+    "pros": 14.0,
+    "p5": 12.8,
+    "u": 1.95,
+    "o": 1.88,
+    "knjiga": 2,
+    "pred": null,
+    "za": [
+     "Granica od 13,5 je viša od onoga što realno očekujemo, a to je oko 12 poena: u poslednjim utakmicama daje manje nego inače."
+    ],
+    "protiv": [
+     "Ove sezone daje oko 14 poena po utakmici i granicu od 13,5 prebacio je u 6 od 11 utakmica.",
+     "Jedna je od prvih opcija u napadu Efesa."
+    ]
+   },
+   {
+    "k": "cameron payne",
+    "ime": "Cameron Payne",
+    "tim": "IST",
+    "pos": "G",
+    "s": "A",
+    "l": 5.5,
+    "strana": "u",
+    "pp": 0.587,
+    "neodl": false,
+    "pm": 0.272,
+    "fer": 0.5,
+    "mu": 4.79,
+    "q": [
+     2,
+     3,
+     5,
+     7,
+     9
+    ],
+    "min": 21.0,
+    "pros": 5.18,
+    "p5": 6.6,
+    "u": 1.85,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 5,5 je viša od onoga što realno očekujemo, a to je oko pet asistencija: češće ostaje ispod nego preko ove granice."
+    ],
+    "protiv": [
+     "Prvi je organizator igre Efesa: lopta je najčešće u njegovim rukama.",
+     "Kod kuće deli više asistencija nego u gostima (oko šest asistencija naspram oko četiri asistencije), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "ercan osmani",
+    "ime": "Ercan Osmani",
+    "tim": "IST",
+    "pos": "F",
+    "s": "P",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.509,
+    "neodl": true,
+    "pm": 0.516,
+    "fer": 0.5,
+    "mu": 4.35,
+    "q": [
+     1,
+     2,
+     4,
+     8,
+     12
+    ],
+    "min": 15.6,
+    "pros": 3.86,
+    "p5": 4.8,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko četiri poena po utakmici; ispod 4,5 je ostao u 7 od 14 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Payne i Strazel.",
+     "Dolazi sa klupe i igra 15 do 16 minuta."
+    ],
+    "protiv": [
+     "U poslednjim utakmicama igra više nego ranije (20, 21 i 21 minuta).",
+     "U poslednje tri utakmice: 4, 8 i 5 poena, više nego inače."
+    ]
+   },
+   {
+    "k": "pj dozier",
+    "ime": "Pj Dozier",
+    "tim": "IST",
+    "pos": "G",
+    "s": "P",
+    "l": 6.5,
+    "strana": "u",
+    "pp": 0.559,
+    "neodl": false,
+    "pm": 0.354,
+    "fer": 0.5,
+    "mu": 5.69,
+    "q": [
+     1,
+     3,
+     6,
+     10,
+     14
+    ],
+    "min": 14.0,
+    "pros": 6.1,
+    "p5": 5.0,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 6,5 je viša od onoga što realno očekujemo, a to je pet do šest poena, iz ovih razloga:",
+     "Ove sezone daje oko šest poena po utakmici; ispod 6,5 je ostao u 7 od 10 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Payne i Strazel."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "kameron taylor",
+    "ime": "Kameron Taylor",
+    "tim": "PAM",
+    "pos": "F",
+    "s": "P",
+    "l": 11.5,
+    "strana": "u",
+    "pp": 0.568,
+    "neodl": false,
+    "pm": 0.389,
+    "fer": 0.471,
+    "mu": 10.28,
+    "q": [
+     4,
+     6,
+     10,
+     15,
+     21
+    ],
+    "min": 23.8,
+    "pros": 11.5,
+    "p5": 11.8,
+    "u": 1.8,
+    "o": 2.02,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 11,5 je viša od onoga što realno očekujemo, a to je 10 do 11 poena, iz ovih razloga:",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Shorts i Brooks.",
+     "Efes dobro brani krila."
+    ],
+    "protiv": [
+     "Ove sezone daje 11 do 12 poena po utakmici i granicu od 11,5 prebacio je u 8 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "kameron taylor",
+    "ime": "Kameron Taylor",
+    "tim": "PAM",
+    "pos": "F",
+    "s": "S",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.579,
+    "neodl": false,
+    "pm": 0.412,
+    "fer": 0.444,
+    "mu": 3.99,
+    "q": [
+     1,
+     2,
+     4,
+     6,
+     8
+    ],
+    "min": 23.8,
+    "pros": 4.21,
+    "p5": 4.0,
+    "u": 1.65,
+    "o": 2.1,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 4,5 je viša od onoga što realno očekujemo, a to je oko četiri skoka, iz ovih razloga:",
+     "Ove sezone daje oko četiri skoka po utakmici; ispod 4,5 je ostao u 7 od 14 utakmica.",
+     "Glavni skakač Valensije je Sako, pa za njega ostaje manje odbijenih lopti."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "kameron taylor",
+    "ime": "Kameron Taylor",
+    "tim": "PAM",
+    "pos": "F",
+    "s": "A",
+    "l": 2.5,
+    "strana": "u",
+    "pp": 0.61,
+    "neodl": false,
+    "pm": 0.307,
+    "fer": 0.447,
+    "mu": 2.02,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "min": 23.8,
+    "pros": 2.07,
+    "p5": 2.0,
+    "u": 1.68,
+    "o": 2.1,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 2,5 je viša od onoga što realno očekujemo, a to je oko dve asistencije, iz ovih razloga:",
+     "Ove sezone daje oko dve asistencije po utakmici; ispod 2,5 je ostao u 10 od 14 utakmica.",
+     "Nije glavni organizator; loptu kod Valensije uglavnom vode Shorts i Cardenas."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "tj shorts",
+    "ime": "Tj Shorts",
+    "tim": "PAM",
+    "pos": "G",
+    "s": "P",
+    "l": 16.5,
+    "strana": "u",
+    "pp": 0.57,
+    "neodl": false,
+    "pm": 0.322,
+    "fer": 0.499,
+    "mu": 14.99,
+    "q": [
+     7,
+     10,
+     15,
+     21,
+     27
+    ],
+    "min": 23.3,
+    "pros": 16.43,
+    "p5": 15.2,
+    "u": 1.91,
+    "o": 1.93,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 16,5 je viša od onoga što realno očekujemo, a to je oko 15 poena: češće ostaje ispod nego preko ove granice."
+    ],
+    "protiv": [
+     "Jedna je od prvih opcija u napadu Valensije."
+    ]
+   },
+   {
+    "k": "tj shorts",
+    "ime": "Tj Shorts",
+    "tim": "PAM",
+    "pos": "G",
+    "s": "S",
+    "l": 1.5,
+    "strana": "o",
+    "pp": 0.532,
+    "neodl": false,
+    "pm": 0.59,
+    "fer": 0.527,
+    "mu": 1.65,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "min": 23.3,
+    "pros": 2.0,
+    "p5": 2.4,
+    "u": 1.95,
+    "o": 1.75,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "U gostima hvata više skokova nego kod kuće (oko tri skoka naspram oko jednog skoka), a sada igra u gostima."
+    ],
+    "protiv": [
+     "Ove sezone daje oko dva skoka po utakmici; ispod 1,5 je ostao u 8 od 14 utakmica.",
+     "Kao bek retko ide u skok; odbijene lopte kod Valensije uglavnom hvataju Sako i Taylor."
+    ]
+   },
+   {
+    "k": "tj shorts",
+    "ime": "Tj Shorts",
+    "tim": "PAM",
+    "pos": "G",
+    "s": "A",
+    "l": 5.5,
+    "strana": "u",
+    "pp": 0.511,
+    "neodl": true,
+    "pm": 0.371,
+    "fer": 0.561,
+    "mu": 5.36,
+    "q": [
+     2,
+     4,
+     5,
+     7,
+     9
+    ],
+    "min": 23.3,
+    "pros": 5.86,
+    "p5": 6.2,
+    "u": 2.1,
+    "o": 1.65,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "U gostima deli manje asistencija nego kod kuće (oko pet asistencija naspram šest do sedam asistencija), a sada igra u gostima."
+    ],
+    "protiv": [
+     "Ove sezone daje oko šest asistencija po utakmici i granicu od 5,5 prebacio je u 7 od 14 utakmica.",
+     "Prvi je organizator igre Valensije: lopta je najčešće u njegovim rukama."
+    ]
+   },
+   {
+    "k": "armoni brooks",
+    "ime": "Armoni Brooks",
+    "tim": "PAM",
+    "pos": "G",
+    "s": "P",
+    "l": 14.5,
+    "strana": "u",
+    "pp": 0.545,
+    "neodl": false,
+    "pm": 0.399,
+    "fer": 0.5,
+    "mu": 13.54,
+    "q": [
+     6,
+     9,
+     14,
+     19,
+     26
+    ],
+    "min": 21.6,
+    "pros": 14.57,
+    "p5": 14.2,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 14,5 je viša od onoga što realno očekujemo, a to je 13 do 14 poena, iz ovih razloga:",
+     "Ove sezone daje 14 do 15 poena po utakmici; ispod 14,5 je ostao u 8 od 14 utakmica.",
+     "Dolazi sa klupe i igra 21 do 22 minuta."
+    ],
+    "protiv": [
+     "Jedna je od prvih opcija u napadu Valensije."
+    ]
+   },
+   {
+    "k": "armoni brooks",
+    "ime": "Armoni Brooks",
+    "tim": "PAM",
+    "pos": "G",
+    "s": "S",
+    "l": 2.5,
+    "strana": "o",
+    "pp": 0.527,
+    "neodl": true,
+    "pm": 0.553,
+    "fer": 0.536,
+    "mu": 2.66,
+    "q": [
+     1,
+     1,
+     3,
+     4,
+     6
+    ],
+    "min": 21.6,
+    "pros": 3.36,
+    "p5": 2.4,
+    "u": 2,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje tri do četiri skoka po utakmici i granicu od 2,5 prebacio je u 7 od 14 utakmica.",
+     "U gostima hvata više skokova nego kod kuće (oko četiri skoka naspram oko tri skoka), a sada igra u gostima."
+    ],
+    "protiv": [
+     "Kao bek retko ide u skok; odbijene lopte kod Valensije uglavnom hvataju Sako i Taylor.",
+     "Dolazi sa klupe i igra 21 do 22 minuta."
+    ]
+   },
+   {
+    "k": "dylan osetkowski",
+    "ime": "Dylan Osetkowski",
+    "tim": "PAM",
+    "pos": "F",
+    "s": "P",
+    "l": 4.5,
+    "strana": "o",
+    "pp": 0.508,
+    "neodl": true,
+    "pm": 0.572,
+    "fer": 0.5,
+    "mu": 4.52,
+    "q": [
+     1,
+     2,
+     5,
+     8,
+     12
+    ],
+    "min": 20.6,
+    "pros": 5.86,
+    "p5": 4.8,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 2,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko šest poena po utakmici i granicu od 4,5 prebacio je u 8 od 14 utakmica."
+    ],
+    "protiv": [
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Shorts i Brooks.",
+     "Efes dobro brani krila."
+    ]
+   },
+   {
+    "k": "neal sako",
+    "ime": "Neal Sako",
+    "tim": "PAM",
+    "pos": "C",
+    "s": "P",
+    "l": 8.5,
+    "strana": "u",
+    "pp": 0.546,
+    "neodl": false,
+    "pm": 0.396,
+    "fer": 0.5,
+    "mu": 7.8,
+    "q": [
+     2,
+     5,
+     8,
+     12,
+     17
+    ],
+    "min": 17.7,
+    "pros": 7.71,
+    "p5": 11.6,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 8,5 je viša od onoga što realno očekujemo, a to je oko osam poena, iz ovih razloga:",
+     "Ove sezone daje sedam do osam poena po utakmici; ispod 8,5 je ostao u 7 od 14 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Shorts i Brooks."
+    ],
+    "protiv": [
+     "U poslednjim utakmicama igra više nego ranije (19, 23 i 23 minuta).",
+     "U poslednje tri utakmice: 0, 20 i 13 poena, više nego inače."
+    ]
+   },
+   {
+    "k": "neal sako",
+    "ime": "Neal Sako",
+    "tim": "PAM",
+    "pos": "C",
+    "s": "S",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.597,
+    "neodl": false,
+    "pm": 0.244,
+    "fer": 0.5,
+    "mu": 6.65,
+    "q": [
+     3,
+     5,
+     7,
+     9,
+     11
+    ],
+    "min": 17.7,
+    "pros": 6.79,
+    "p5": 8.2,
+    "u": 1.85,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 7,5 je viša od onoga što realno očekujemo, a to je šest do sedam skokova: češće ostaje ispod nego preko ove granice."
+    ],
+    "protiv": [
+     "Glavni je skakač Valensije: niko u timu ne hvata više odbijenih lopti.",
+     "U poslednjim utakmicama igra više nego ranije (19, 23 i 23 minuta)."
+    ]
+   },
+   {
+    "k": "nikola mirotic",
+    "ime": "Nikola Mirotic",
+    "tim": "PAM",
+    "pos": "F",
+    "s": "P",
+    "l": 11.5,
+    "strana": "u",
+    "pp": 0.579,
+    "neodl": false,
+    "pm": 0.296,
+    "fer": 0.5,
+    "mu": 10.12,
+    "q": [
+     4,
+     6,
+     10,
+     15,
+     20
+    ],
+    "min": 16.5,
+    "pros": 12.3,
+    "p5": 9.4,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 11,5 je viša od onoga što realno očekujemo, a to je oko deset poena, iz ovih razloga:",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Shorts i Brooks.",
+     "Efes dobro brani krila."
+    ],
+    "protiv": [
+     "Ove sezone daje 12 do 13 poena po utakmici i granicu od 11,5 prebacio je u 6 od 10 utakmica."
+    ]
+   },
+   {
+    "k": "nikola mirotic",
+    "ime": "Nikola Mirotic",
+    "tim": "PAM",
+    "pos": "F",
+    "s": "S",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.531,
+    "neodl": false,
+    "pm": 0.442,
+    "fer": 0.5,
+    "mu": 3.33,
+    "q": [
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "min": 16.5,
+    "pros": 3.3,
+    "p5": 3.4,
+    "u": 1.85,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje tri do četiri skoka po utakmici; ispod 3,5 je ostao u 5 od 10 utakmica.",
+     "Glavni skakač Valensije je Sako, pa za njega ostaje manje odbijenih lopti."
+    ],
+    "protiv": [
+     "U poslednje tri utakmice: 5, 5 i 3 skoka, više nego inače."
+    ]
+   },
+   {
+    "k": "josep puerto",
+    "ime": "Josep Puerto",
+    "tim": "PAM",
+    "pos": "G",
+    "s": "P",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.515,
+    "neodl": true,
+    "pm": 0.496,
+    "fer": 0.5,
+    "mu": 4.29,
+    "q": [
+     1,
+     2,
+     4,
+     8,
+     12
+    ],
+    "min": 14.4,
+    "pros": 5.93,
+    "p5": 6.2,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Shorts i Brooks.",
+     "Dolazi sa klupe i igra 14 do 15 minuta.",
+     "U gostima postiže manje poena nego kod kuće (četiri do pet poena naspram oko sedam poena), a sada igra u gostima."
+    ],
+    "protiv": [
+     "Ove sezone daje oko šest poena po utakmici i granicu od 4,5 prebacio je u 10 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "mario saint supery",
+    "ime": "Mario Saint-Supery",
+    "tim": "PAM",
+    "pos": "G",
+    "s": "P",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.536,
+    "neodl": false,
+    "pm": 0.492,
+    "fer": 0.472,
+    "mu": 4.11,
+    "q": [
+     1,
+     2,
+     4,
+     7,
+     11
+    ],
+    "min": 13.5,
+    "pros": 3.27,
+    "p5": 3.8,
+    "u": 1.8,
+    "o": 2.02,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 4,5 je viša od onoga što realno očekujemo, a to je oko četiri poena, iz ovih razloga:",
+     "Ove sezone daje tri do četiri poena po utakmici; ispod 4,5 je ostao u 8 od 11 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Shorts i Brooks."
+    ],
+    "protiv": []
+   }
+  ],
+  "144": [
+   {
+    "k": "shavon shields",
+    "ime": "Shavon Shields",
+    "tim": "ULK",
+    "pos": "F",
+    "s": "P",
+    "l": 11.5,
+    "strana": "u",
+    "pp": 0.526,
+    "neodl": true,
+    "pm": 0.417,
+    "fer": 0.519,
+    "mu": 10.93,
+    "q": [
+     4,
+     7,
+     11,
+     17,
+     23
+    ],
+    "min": 23.8,
+    "pros": 11.5,
+    "p5": 10.8,
+    "u": 1.99,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 11,5 je viša od onoga što realno očekujemo, a to je oko 11 poena: češće ostaje ispod nego preko ove granice."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "shavon shields",
+    "ime": "Shavon Shields",
+    "tim": "ULK",
+    "pos": "F",
+    "s": "S",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.624,
+    "neodl": false,
+    "pm": 0.273,
+    "fer": 0.444,
+    "mu": 3.67,
+    "q": [
+     1,
+     2,
+     4,
+     5,
+     7
+    ],
+    "min": 23.8,
+    "pros": 4.36,
+    "p5": 2.8,
+    "u": 1.65,
+    "o": 2.1,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 4,5 je viša od onoga što realno očekujemo, a to je tri do četiri skoka, iz ovih razloga:",
+     "Ove sezone daje četiri do pet skokova po utakmici; ispod 4,5 je ostao u 9 od 14 utakmica.",
+     "U poslednje tri utakmice: 1, 2 i 6 skokova, manje nego inače."
+    ],
+    "protiv": [
+     "Glavni je skakač Fenerbahčea: niko u timu ne hvata više odbijenih lopti.",
+     "Protiv Zvezde se skače: dozvoljavaju dosta odbijenih lopti."
+    ]
+   },
+   {
+    "k": "shavon shields",
+    "ime": "Shavon Shields",
+    "tim": "ULK",
+    "pos": "F",
+    "s": "A",
+    "l": 1.5,
+    "strana": "o",
+    "pp": 0.546,
+    "neodl": false,
+    "pm": 0.508,
+    "fer": 0.582,
+    "mu": 1.65,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "min": 23.8,
+    "pros": 1.64,
+    "p5": 1.8,
+    "u": 2.2,
+    "o": 1.58,
+    "knjiga": 3,
+    "pred": null,
+    "za": [],
+    "protiv": [
+     "Ove sezone daje jedna do dve asistencije po utakmici; ispod 1,5 je ostao u 8 od 14 utakmica.",
+     "Nije glavni organizator; loptu kod Fenerbahčea uglavnom vode Baldwin i Forrest."
+    ]
+   },
+   {
+    "k": "wade baldwin",
+    "ime": "Wade Baldwin Iv",
+    "tim": "ULK",
+    "pos": "G",
+    "s": "P",
+    "l": 11.5,
+    "strana": "u",
+    "pp": 0.571,
+    "neodl": false,
+    "pm": 0.379,
+    "fer": 0.471,
+    "mu": 10.19,
+    "q": [
+     4,
+     6,
+     10,
+     15,
+     21
+    ],
+    "min": 23.8,
+    "pros": 11.43,
+    "p5": 11.0,
+    "u": 1.8,
+    "o": 2.02,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 11,5 je viša od onoga što realno očekujemo, a to je oko deset poena, iz ovih razloga:",
+     "Ove sezone daje 11 do 12 poena po utakmici; ispod 11,5 je ostao u 7 od 14 utakmica.",
+     "Zvezda dobro brani bekove; to je i jedna od najboljih odbrana u ligi."
+    ],
+    "protiv": [
+     "Jedna je od prvih opcija u napadu Fenerbahčea."
+    ]
+   },
+   {
+    "k": "wade baldwin",
+    "ime": "Wade Baldwin Iv",
+    "tim": "ULK",
+    "pos": "G",
+    "s": "S",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.598,
+    "neodl": false,
+    "pm": 0.37,
+    "fer": 0.435,
+    "mu": 2.96,
+    "q": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "min": 23.8,
+    "pros": 3.21,
+    "p5": 3.4,
+    "u": 1.65,
+    "o": 2.15,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 3,5 je viša od onoga što realno očekujemo, a to je oko tri skoka, iz ovih razloga:",
+     "Ove sezone daje oko tri skoka po utakmici; ispod 3,5 je ostao u 9 od 14 utakmica.",
+     "Kao bek retko ide u skok; odbijene lopte kod Fenerbahčea uglavnom hvataju Shields i Powell."
+    ],
+    "protiv": [
+     "U poslednje tri utakmice: 3, 4 i 6 skokova, više nego inače.",
+     "Protiv Zvezde se skače: dozvoljavaju dosta odbijenih lopti."
+    ]
+   },
+   {
+    "k": "wade baldwin",
+    "ime": "Wade Baldwin Iv",
+    "tim": "ULK",
+    "pos": "G",
+    "s": "A",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.525,
+    "neodl": true,
+    "pm": 0.386,
+    "fer": 0.535,
+    "mu": 4.28,
+    "q": [
+     1,
+     3,
+     4,
+     6,
+     8
+    ],
+    "min": 23.8,
+    "pros": 4.43,
+    "p5": 3.6,
+    "u": 2,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje četiri do pet asistencija po utakmici; ispod 4,5 je ostao u 7 od 14 utakmica.",
+     "Na raspolaganju je ponovo i Trent Forrest, pa minuti na njegovoj poziciji mogu da budu podeljeni.",
+     "Zvezda ne dozvoljava laku igru dodavanjem; protiv njih se deli malo asistencija."
+    ],
+    "protiv": [
+     "Prvi je organizator igre Fenerbahčea: lopta je najčešće u njegovim rukama."
+    ]
+   },
+   {
+    "k": "will clyburn",
+    "ime": "Will Clyburn",
+    "tim": "ULK",
+    "pos": "F",
+    "s": "P",
+    "l": 8.5,
+    "strana": "u",
+    "pp": 0.516,
+    "neodl": true,
+    "pm": 0.494,
+    "fer": 0.5,
+    "mu": 8.18,
+    "q": [
+     2,
+     5,
+     8,
+     13,
+     18
+    ],
+    "min": 20.9,
+    "pros": 9.21,
+    "p5": 7.6,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 8,5 je viša od onoga što realno očekujemo, a to je oko osam poena, iz ovih razloga:",
+     "Ove sezone daje oko devet poena po utakmici; ispod 8,5 je ostao u 8 od 14 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Tucker i Shields."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "talen horton tucker",
+    "ime": "Talen Horton Tucker",
+    "tim": "ULK",
+    "pos": "G",
+    "s": "P",
+    "l": 14.5,
+    "strana": "u",
+    "pp": 0.56,
+    "neodl": false,
+    "pm": 0.351,
+    "fer": 0.5,
+    "mu": 13.18,
+    "q": [
+     5,
+     8,
+     13,
+     19,
+     26
+    ],
+    "min": 20.4,
+    "pros": 13.21,
+    "p5": 18.0,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 14,5 je viša od onoga što realno očekujemo, a to je oko 13 poena, iz ovih razloga:",
+     "Ove sezone daje oko 13 poena po utakmici; ispod 14,5 je ostao u 9 od 14 utakmica.",
+     "Zvezda dobro brani bekove; to je i jedna od najboljih odbrana u ligi."
+    ],
+    "protiv": [
+     "Jedna je od prvih opcija u napadu Fenerbahčea."
+    ]
+   },
+   {
+    "k": "talen horton tucker",
+    "ime": "Talen Horton Tucker",
+    "tim": "ULK",
+    "pos": "G",
+    "s": "S",
+    "l": 3.5,
+    "strana": "o",
+    "pp": 0.542,
+    "neodl": false,
+    "pm": 0.386,
+    "fer": 0.627,
+    "mu": 3.79,
+    "q": [
+     1,
+     2,
+     4,
+     6,
+     7
+    ],
+    "min": 20.4,
+    "pros": 3.79,
+    "p5": 4.4,
+    "u": 2.45,
+    "o": 1.47,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Protiv Zvezde se skače: dozvoljavaju dosta odbijenih lopti."
+    ],
+    "protiv": [
+     "Ove sezone daje oko četiri skoka po utakmici; ispod 3,5 je ostao u 8 od 14 utakmica.",
+     "Kao bek retko ide u skok; odbijene lopte kod Fenerbahčea uglavnom hvataju Shields i Powell."
+    ]
+   },
+   {
+    "k": "talen horton tucker",
+    "ime": "Talen Horton Tucker",
+    "tim": "ULK",
+    "pos": "G",
+    "s": "A",
+    "l": 2.5,
+    "strana": "u",
+    "pp": 0.627,
+    "neodl": false,
+    "pm": 0.259,
+    "fer": 0.447,
+    "mu": 1.95,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "min": 20.4,
+    "pros": 2.07,
+    "p5": 2.0,
+    "u": 1.68,
+    "o": 2.1,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 2,5 je viša od onoga što realno očekujemo, a to je oko dve asistencije, iz ovih razloga:",
+     "Ove sezone daje oko dve asistencije po utakmici; ispod 2,5 je ostao u 9 od 14 utakmica.",
+     "Nije glavni organizator; loptu kod Fenerbahčea uglavnom vode Baldwin i Forrest."
+    ],
+    "protiv": [
+     "Kod kuće deli više asistencija nego u gostima (oko tri asistencije naspram oko jedne asistencije), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "shane larkin",
+    "ime": "Shane Larkin",
+    "tim": "ULK",
+    "pos": "G",
+    "s": "P",
+    "l": 11.5,
+    "strana": "u",
+    "pp": 0.571,
+    "neodl": false,
+    "pm": 0.364,
+    "fer": 0.478,
+    "mu": 10.17,
+    "q": [
+     3,
+     6,
+     10,
+     15,
+     21
+    ],
+    "min": 20.3,
+    "pros": 9.8,
+    "p5": 13.2,
+    "u": 1.83,
+    "o": 2,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 11,5 je viša od onoga što realno očekujemo, a to je oko deset poena, iz ovih razloga:",
+     "Ove sezone daje oko deset poena po utakmici; ispod 11,5 je ostao u 7 od 10 utakmica.",
+     "Zvezda dobro brani bekove; to je i jedna od najboljih odbrana u ligi."
+    ],
+    "protiv": [
+     "U poslednje tri utakmice: 25, 11 i 19 poena, više nego inače."
+    ]
+   },
+   {
+    "k": "shane larkin",
+    "ime": "Shane Larkin",
+    "tim": "ULK",
+    "pos": "G",
+    "s": "A",
+    "l": 2.5,
+    "strana": "u",
+    "pp": 0.527,
+    "neodl": true,
+    "pm": 0.4,
+    "fer": 0.526,
+    "mu": 2.34,
+    "q": [
+     0,
+     1,
+     2,
+     4,
+     5
+    ],
+    "min": 20.3,
+    "pros": 2.2,
+    "p5": 1.8,
+    "u": 1.95,
+    "o": 1.77,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko dve asistencije po utakmici; ispod 2,5 je ostao u 6 od 10 utakmica.",
+     "Nije glavni organizator; loptu kod Fenerbahčea uglavnom vode Baldwin i Forrest.",
+     "Na raspolaganju je ponovo i Trent Forrest, pa minuti na njegovoj poziciji mogu da budu podeljeni."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "dwight powell",
+    "ime": "Dwight Powell",
+    "tim": "ULK",
+    "pos": "F",
+    "s": "P",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.539,
+    "neodl": false,
+    "pm": 0.479,
+    "fer": 0.474,
+    "mu": 4.08,
+    "q": [
+     1,
+     2,
+     4,
+     7,
+     11
+    ],
+    "min": 16.8,
+    "pros": 3.4,
+    "p5": 3.4,
+    "u": 1.82,
+    "o": 2.02,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 4,5 je viša od onoga što realno očekujemo, a to je oko četiri poena, iz ovih razloga:",
+     "Ove sezone daje tri do četiri poena po utakmici; ispod 4,5 je ostao u 4 od 5 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Tucker i Shields."
+    ],
+    "protiv": [
+     "U poslednje tri utakmice: 8, 4 i 2 poena, više nego inače.",
+     "Kod kuće postiže više poena nego u gostima (pet do šest poena naspram oko dva poena), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "dwight powell",
+    "ime": "Dwight Powell",
+    "tim": "ULK",
+    "pos": "F",
+    "s": "S",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.582,
+    "neodl": false,
+    "pm": 0.231,
+    "fer": 0.53,
+    "mu": 3.98,
+    "q": [
+     1,
+     2,
+     4,
+     6,
+     8
+    ],
+    "min": 16.8,
+    "pros": 4.4,
+    "p5": 4.4,
+    "u": 1.97,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 4,5 je viša od onoga što realno očekujemo, a to je oko četiri skoka: češće ostaje ispod nego preko ove granice."
+    ],
+    "protiv": [
+     "Glavni je skakač Fenerbahčea: niko u timu ne hvata više odbijenih lopti.",
+     "Protiv Zvezde se skače: dozvoljavaju dosta odbijenih lopti."
+    ]
+   },
+   {
+    "k": "marcus bingham",
+    "ime": "Marcus Bingham",
+    "tim": "ULK",
+    "pos": "C",
+    "s": "P",
+    "l": 6.5,
+    "strana": "u",
+    "pp": 0.535,
+    "neodl": false,
+    "pm": 0.382,
+    "fer": 0.521,
+    "mu": 6.0,
+    "q": [
+     1,
+     3,
+     6,
+     10,
+     14
+    ],
+    "min": 16.4,
+    "pros": 6.85,
+    "p5": 7.6,
+    "u": 2,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 6,5 je viša od onoga što realno očekujemo, a to je oko šest poena, iz ovih razloga:",
+     "Ove sezone daje oko sedam poena po utakmici; ispod 6,5 je ostao u 7 od 13 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Tucker i Shields."
+    ],
+    "protiv": [
+     "Kod kuće postiže više poena nego u gostima (devet do deset poena naspram četiri do pet poena), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "marcus bingham",
+    "ime": "Marcus Bingham",
+    "tim": "ULK",
+    "pos": "C",
+    "s": "S",
+    "l": 3.5,
+    "strana": "o",
+    "pp": 0.581,
+    "neodl": false,
+    "pm": 0.516,
+    "fer": 0.627,
+    "mu": 4.09,
+    "q": [
+     1,
+     2,
+     4,
+     6,
+     8
+    ],
+    "min": 16.4,
+    "pros": 4.0,
+    "p5": 4.8,
+    "u": 2.45,
+    "o": 1.47,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 3,5 je niža od onoga što realno očekujemo, a to je oko četiri skoka, iz ovih razloga:",
+     "Protiv Zvezde se skače: dozvoljavaju dosta odbijenih lopti.",
+     "Kod kuće hvata više skokova nego u gostima (oko šest skokova naspram oko dva skoka), a sada igra kod kuće."
+    ],
+    "protiv": [
+     "Ove sezone daje oko četiri skoka po utakmici; ispod 3,5 je ostao u 8 od 13 utakmica.",
+     "Dolazi sa klupe i igra 16 do 17 minuta."
+    ]
+   },
+   {
+    "k": "johnny juzang",
+    "ime": "Johnny Juzang",
+    "tim": "ULK",
+    "pos": "F",
+    "s": "P",
+    "l": 6.5,
+    "strana": "u",
+    "pp": 0.593,
+    "neodl": false,
+    "pm": 0.319,
+    "fer": 0.467,
+    "mu": 5.29,
+    "q": [
+     1,
+     3,
+     5,
+     9,
+     13
+    ],
+    "min": 13.8,
+    "pros": 6.62,
+    "p5": 6.4,
+    "u": 1.79,
+    "o": 2.04,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 6,5 je viša od onoga što realno očekujemo, a to je pet do šest poena, iz ovih razloga:",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Tucker i Shields.",
+     "Dolazi sa klupe i igra oko 14 minuta."
+    ],
+    "protiv": [
+     "Ove sezone daje šest do sedam poena po utakmici i granicu od 6,5 prebacio je u 4 od 8 utakmica.",
+     "U poslednjim utakmicama igra više nego ranije (25, 27 i 19 minuta)."
+    ]
+   },
+   {
+    "k": "jordan nwora",
+    "ime": "Jordan Nwora",
+    "tim": "RED",
+    "pos": "F",
+    "s": "P",
+    "l": 13.5,
+    "strana": "u",
+    "pp": 0.66,
+    "neodl": false,
+    "pm": 0.332,
+    "fer": 0.523,
+    "mu": 10.56,
+    "q": [
+     4,
+     7,
+     11,
+     16,
+     21
+    ],
+    "min": 23.1,
+    "pros": 14.0,
+    "p5": 12.8,
+    "u": 2.02,
+    "o": 1.85,
+    "knjiga": 3,
+    "pred": "u",
+    "za": [
+     "Granica od 13,5 je viša od onoga što realno očekujemo, a to je 10 do 11 poena, iz ovih razloga:",
+     "Otkad se vratio Moneke (1 utakmice), igra oko 23 minuta i daje 12 poena po utakmici, naspram 14,2 ranije; procena to uzima u obzir.",
+     "Ove sezone daje oko 14 poena po utakmici; ispod 13,5 je ostao u 8 od 14 utakmica."
+    ],
+    "protiv": [
+     "Jedna je od prvih opcija u napadu Zvezde."
+    ]
+   },
+   {
+    "k": "jordan nwora",
+    "ime": "Jordan Nwora",
+    "tim": "RED",
+    "pos": "F",
+    "s": "S",
+    "l": 4.5,
+    "strana": "o",
+    "pp": 0.527,
+    "neodl": true,
+    "pm": 0.458,
+    "fer": 0.576,
+    "mu": 4.71,
+    "q": [
+     2,
+     3,
+     5,
+     7,
+     9
+    ],
+    "min": 23.1,
+    "pros": 5.5,
+    "p5": 7.0,
+    "u": 2.2,
+    "o": 1.6,
+    "knjiga": 2,
+    "pred": null,
+    "za": [
+     "Otkad se vratio Moneke (1 utakmice), igra oko 23 minuta i daje 7 skokova po utakmici, naspram 5,4 ranije; procena to uzima u obzir.",
+     "Ove sezone daje pet do šest skokova po utakmici i granicu od 4,5 prebacio je u 10 od 14 utakmica.",
+     "Glavni je skakač Zvezde: niko u timu ne hvata više odbijenih lopti."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "semi ojeleye",
+    "ime": "Semi Ojeleye",
+    "tim": "RED",
+    "pos": "F",
+    "s": "P",
+    "l": 6.5,
+    "strana": "u",
+    "pp": 0.545,
+    "neodl": false,
+    "pm": 0.398,
+    "fer": 0.5,
+    "mu": 5.88,
+    "q": [
+     1,
+     3,
+     6,
+     10,
+     14
+    ],
+    "min": 21.1,
+    "pros": 8.21,
+    "p5": 6.0,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 6,5 je viša od onoga što realno očekujemo, a to je oko šest poena, iz ovih razloga:",
+     "Otkad se vratio Moneke (1 utakmice), igra oko 16 minuta i daje 5 poena po utakmici, naspram 8,5 ranije; procena to uzima u obzir.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Nwora i Carter."
+    ],
+    "protiv": [
+     "Ove sezone daje oko osam poena po utakmici i granicu od 6,5 prebacio je u 9 od 14 utakmica.",
+     "U gostima postiže više poena nego kod kuće (devet do deset poena naspram oko sedam poena), a sada igra u gostima."
+    ]
+   },
+   {
+    "k": "semi ojeleye",
+    "ime": "Semi Ojeleye",
+    "tim": "RED",
+    "pos": "F",
+    "s": "S",
+    "l": 2.5,
+    "strana": "u",
+    "pp": 0.522,
+    "neodl": true,
+    "pm": 0.474,
+    "fer": 0.5,
+    "mu": 2.4,
+    "q": [
+     0,
+     1,
+     2,
+     4,
+     5
+    ],
+    "min": 21.1,
+    "pros": 3.21,
+    "p5": 1.6,
+    "u": 1.85,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Otkad se vratio Moneke (1 utakmice), igra oko 16 minuta i daje 0 skokova po utakmici, naspram 3,5 ranije; procena to uzima u obzir.",
+     "Glavni skakač Zvezde je Nwora, pa za njega ostaje manje odbijenih lopti.",
+     "U poslednje tri utakmice: 5, 0 i 0 skokova, manje nego inače."
+    ],
+    "protiv": [
+     "Ove sezone daje oko tri skoka po utakmici i granicu od 2,5 prebacio je u 7 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "chima moneke",
+    "ime": "Chima Moneke",
+    "tim": "RED",
+    "pos": "F",
+    "s": "P",
+    "l": 10.5,
+    "strana": "u",
+    "pp": 0.56,
+    "neodl": false,
+    "pm": 0.35,
+    "fer": 0.501,
+    "mu": 9.45,
+    "q": [
+     3,
+     6,
+     9,
+     14,
+     20
+    ],
+    "min": 21.0,
+    "pros": 10.5,
+    "p5": 8.4,
+    "u": 1.93,
+    "o": 1.91,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 10,5 je viša od onoga što realno očekujemo, a to je devet do deset poena, iz ovih razloga:",
+     "Ove sezone daje 10 do 11 poena po utakmici; ispod 10,5 je ostao u 7 od 12 utakmica.",
+     "Fenerbahče dobro brani krila; to je i jedna od najboljih odbrana u ligi."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "chima moneke",
+    "ime": "Chima Moneke",
+    "tim": "RED",
+    "pos": "F",
+    "s": "S",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.507,
+    "neodl": true,
+    "pm": 0.45,
+    "fer": 0.532,
+    "mu": 4.47,
+    "q": [
+     2,
+     3,
+     4,
+     6,
+     9
+    ],
+    "min": 21.0,
+    "pros": 4.5,
+    "p5": 4.8,
+    "u": 1.98,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje četiri do pet skokova po utakmici; ispod 4,5 je ostao u 7 od 12 utakmica."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "chima moneke",
+    "ime": "Chima Moneke",
+    "tim": "RED",
+    "pos": "F",
+    "s": "A",
+    "l": 1.5,
+    "strana": "u",
+    "pp": 0.506,
+    "neodl": true,
+    "pm": 0.403,
+    "fer": 0.554,
+    "mu": 1.45,
+    "q": [
+     0,
+     1,
+     1,
+     2,
+     4
+    ],
+    "min": 21.0,
+    "pros": 1.58,
+    "p5": 2.6,
+    "u": 2.05,
+    "o": 1.65,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Ove sezone daje jedna do dve asistencije po utakmici; ispod 1,5 je ostao u 9 od 12 utakmica.",
+     "Nije glavni organizator; loptu kod Zvezde uglavnom vode Jones i Weiler-Babb.",
+     "Fenerbahče ne dozvoljava laku igru dodavanjem; protiv njih se deli malo asistencija."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "tyson carter",
+    "ime": "Tyson Carter",
+    "tim": "RED",
+    "pos": "G",
+    "s": "P",
+    "l": 11.5,
+    "strana": "u",
+    "pp": 0.691,
+    "neodl": false,
+    "pm": 0.285,
+    "fer": 0.501,
+    "mu": 8.2,
+    "q": [
+     2,
+     5,
+     8,
+     13,
+     18
+    ],
+    "min": 18.9,
+    "pros": 11.29,
+    "p5": 15.8,
+    "u": 1.93,
+    "o": 1.91,
+    "knjiga": 3,
+    "pred": "u",
+    "za": [
+     "Granica od 11,5 je viša od onoga što realno očekujemo, a to je oko osam poena, iz ovih razloga:",
+     "Otkad se vratio Moneke (1 utakmice), igra oko 16 minuta i daje 2 poena po utakmici, naspram 12 ranije; procena to uzima u obzir.",
+     "Ove sezone daje 11 do 12 poena po utakmici; ispod 11,5 je ostao u 8 od 14 utakmica."
+    ],
+    "protiv": [
+     "Jedna je od prvih opcija u napadu Zvezde.",
+     "U poslednjim utakmicama igra više nego ranije (26, 29 i 16 minuta)."
+    ]
+   },
+   {
+    "k": "tyson carter",
+    "ime": "Tyson Carter",
+    "tim": "RED",
+    "pos": "G",
+    "s": "A",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.572,
+    "neodl": false,
+    "pm": 0.245,
+    "fer": 0.537,
+    "mu": 3.08,
+    "q": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "min": 18.9,
+    "pros": 2.5,
+    "p5": 3.4,
+    "u": 2,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 3,5 je viša od onoga što realno očekujemo, a to je oko tri asistencije, iz ovih razloga:",
+     "Ove sezone daje dve do tri asistencije po utakmici; ispod 3,5 je ostao u 11 od 14 utakmica.",
+     "Nije glavni organizator; loptu kod Zvezde uglavnom vode Jones i Weiler-Babb."
+    ],
+    "protiv": [
+     "Otkad se vratio Moneke (1 utakmice), igra oko 16 minuta i daje 3 asistencije po utakmici, naspram 2,5 ranije; procena to uzima u obzir.",
+     "U poslednjim utakmicama igra više nego ranije (26, 29 i 16 minuta)."
+    ]
+   },
+   {
+    "k": "nick weiler babb",
+    "ime": "Nick Weiler-Babb",
+    "tim": "RED",
+    "pos": "G",
+    "s": "P",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.545,
+    "neodl": false,
+    "pm": 0.397,
+    "fer": 0.5,
+    "mu": 4.02,
+    "q": [
+     1,
+     2,
+     4,
+     7,
+     11
+    ],
+    "min": 18.5,
+    "pros": 2.64,
+    "p5": 3.6,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 4,5 je viša od onoga što realno očekujemo, a to je oko četiri poena, iz ovih razloga:",
+     "Ove sezone daje dva do tri poena po utakmici; ispod 4,5 je ostao u 12 od 14 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Nwora i Carter."
+    ],
+    "protiv": [
+     "U poslednje tri utakmice: 3, 7 i 3 poena, više nego inače."
+    ]
+   },
+   {
+    "k": "christian koloko",
+    "ime": "Christian Koloko",
+    "tim": "RED",
+    "pos": "F",
+    "s": "P",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.558,
+    "neodl": false,
+    "pm": 0.357,
+    "fer": 0.501,
+    "mu": 6.65,
+    "q": [
+     2,
+     4,
+     7,
+     11,
+     16
+    ],
+    "min": 17.6,
+    "pros": 7.86,
+    "p5": 7.4,
+    "u": 1.93,
+    "o": 1.91,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 7,5 je viša od onoga što realno očekujemo, a to je šest do sedam poena, iz ovih razloga:",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Nwora i Carter.",
+     "Fenerbahče dobro brani krila; to je i jedna od najboljih odbrana u ligi."
+    ],
+    "protiv": [
+     "Ove sezone daje oko osam poena po utakmici i granicu od 7,5 prebacio je u 4 od 7 utakmica.",
+     "U poslednjim utakmicama igra više nego ranije (24, 30 i 12 minuta)."
+    ]
+   },
+   {
+    "k": "christian koloko",
+    "ime": "Christian Koloko",
+    "tim": "RED",
+    "pos": "F",
+    "s": "S",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.521,
+    "neodl": true,
+    "pm": 0.298,
+    "fer": 0.581,
+    "mu": 4.37,
+    "q": [
+     1,
+     3,
+     4,
+     6,
+     9
+    ],
+    "min": 17.6,
+    "pros": 4.43,
+    "p5": 5.2,
+    "u": 2.2,
+    "o": 1.6,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje četiri do pet skokova po utakmici; ispod 4,5 je ostao u 4 od 7 utakmica.",
+     "Minutaža mu dosta varira od utakmice do utakmice, pa je teško računati na veliki učinak."
+    ],
+    "protiv": [
+     "Otkad se vratio Moneke (1 utakmice), igra oko 12 minuta i daje 5 skokova po utakmici, naspram 4,3 ranije; procena to uzima u obzir.",
+     "U poslednjim utakmicama igra više nego ranije (24, 30 i 12 minuta)."
+    ]
+   },
+   {
+    "k": "jared butler",
+    "ime": "Jared Butler",
+    "tim": "RED",
+    "pos": "G",
+    "s": "P",
+    "l": 12.5,
+    "strana": "u",
+    "pp": 0.565,
+    "neodl": false,
+    "pm": 0.304,
+    "fer": 0.515,
+    "mu": 11.28,
+    "q": [
+     4,
+     7,
+     11,
+     16,
+     22
+    ],
+    "min": 16.6,
+    "pros": 10.15,
+    "p5": 9.6,
+    "u": 2,
+    "o": 1.9,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 12,5 je viša od onoga što realno očekujemo, a to je 11 do 12 poena, iz ovih razloga:",
+     "Ove sezone daje oko deset poena po utakmici; ispod 12,5 je ostao u 8 od 13 utakmica.",
+     "Fenerbahče dobro brani bekove; to je i jedna od najboljih odbrana u ligi."
+    ],
+    "protiv": [
+     "Otkad se vratio Moneke (1 utakmice), igra oko 17 minuta i daje 17 poena po utakmici, naspram 9,6 ranije; procena to uzima u obzir."
+    ]
+   },
+   {
+    "k": "jared butler",
+    "ime": "Jared Butler",
+    "tim": "RED",
+    "pos": "G",
+    "s": "S",
+    "l": 1.5,
+    "strana": "u",
+    "pp": 0.514,
+    "neodl": true,
+    "pm": 0.439,
+    "fer": 0.527,
+    "mu": 1.46,
+    "q": [
+     0,
+     1,
+     1,
+     2,
+     4
+    ],
+    "min": 16.6,
+    "pros": 1.46,
+    "p5": 1.0,
+    "u": 1.95,
+    "o": 1.75,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Otkad se vratio Moneke (1 utakmice), igra oko 17 minuta i daje 0 skokova po utakmici, naspram 1,6 ranije; procena to uzima u obzir.",
+     "Kao bek retko ide u skok; odbijene lopte kod Zvezde uglavnom hvataju Nwora i Moneke.",
+     "Dolazi sa klupe i igra 16 do 17 minuta."
+    ],
+    "protiv": [
+     "Ove sezone daje jedan do dva skoka po utakmici i granicu od 1,5 prebacio je u 8 od 13 utakmica."
+    ]
+   },
+   {
+    "k": "jared butler",
+    "ime": "Jared Butler",
+    "tim": "RED",
+    "pos": "G",
+    "s": "A",
+    "l": 2.5,
+    "strana": "o",
+    "pp": 0.52,
+    "neodl": true,
+    "pm": 0.522,
+    "fer": 0.539,
+    "mu": 2.55,
+    "q": [
+     1,
+     1,
+     3,
+     4,
+     5
+    ],
+    "min": 16.6,
+    "pros": 2.77,
+    "p5": 3.2,
+    "u": 2.05,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "U poslednje tri utakmice: 3, 6 i 3 asistencije, više nego inače."
+    ],
+    "protiv": [
+     "Ove sezone daje oko tri asistencije po utakmici; ispod 2,5 je ostao u 7 od 13 utakmica.",
+     "Nije glavni organizator; loptu kod Zvezde uglavnom vode Jones i Weiler-Babb."
+    ]
+   },
+   {
+    "k": "ognjen dobric",
+    "ime": "Ognjen Dobric",
+    "tim": "RED",
+    "pos": "F",
+    "s": "P",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.522,
+    "neodl": true,
+    "pm": 0.472,
+    "fer": 0.5,
+    "mu": 3.26,
+    "q": [
+     0,
+     1,
+     3,
+     6,
+     10
+    ],
+    "min": 12.8,
+    "pros": 4.23,
+    "p5": 4.6,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Nwora i Carter.",
+     "Fenerbahče dobro brani krila; to je i jedna od najboljih odbrana u ligi.",
+     "Dolazi sa klupe i igra oko 13 minuta."
+    ],
+    "protiv": [
+     "Ove sezone daje oko četiri poena po utakmici i granicu od 3,5 prebacio je u 7 od 13 utakmica."
+    ]
+   }
+  ],
+  "141": [
+   {
+    "k": "elijah bryant",
+    "ime": "Elijah Bryant",
+    "tim": "HTA",
+    "pos": "G",
+    "s": "P",
+    "l": 14.5,
+    "strana": "u",
+    "pp": 0.525,
+    "neodl": true,
+    "pm": 0.412,
+    "fer": 0.523,
+    "mu": 13.89,
+    "q": [
+     6,
+     9,
+     14,
+     20,
+     26
+    ],
+    "min": 29.1,
+    "pros": 14.29,
+    "p5": 15.4,
+    "u": 2.01,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 14,5 je viša od onoga što realno očekujemo, a to je oko 14 poena: češće ostaje ispod nego preko ove granice."
+    ],
+    "protiv": [
+     "Jedna je od prvih opcija u napadu Hapoela.",
+     "Igra velike minute, oko 29 minuta po utakmici."
+    ]
+   },
+   {
+    "k": "elijah bryant",
+    "ime": "Elijah Bryant",
+    "tim": "HTA",
+    "pos": "G",
+    "s": "S",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.505,
+    "neodl": true,
+    "pm": 0.459,
+    "fer": 0.531,
+    "mu": 4.49,
+    "q": [
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "min": 29.1,
+    "pros": 5.14,
+    "p5": 4.2,
+    "u": 1.97,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Kod kuće hvata manje skokova nego u gostima (četiri do pet skokova naspram pet do šest skokova), a sada igra kod kuće."
+    ],
+    "protiv": [
+     "Ove sezone daje oko pet skokova po utakmici i granicu od 4,5 prebacio je u 7 od 14 utakmica.",
+     "Igra velike minute, oko 29 minuta po utakmici."
+    ]
+   },
+   {
+    "k": "elijah bryant",
+    "ime": "Elijah Bryant",
+    "tim": "HTA",
+    "pos": "G",
+    "s": "A",
+    "l": 3.5,
+    "strana": "o",
+    "pp": 0.502,
+    "neodl": true,
+    "pm": 0.466,
+    "fer": 0.537,
+    "mu": 3.45,
+    "q": [
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "min": 29.1,
+    "pros": 3.86,
+    "p5": 3.2,
+    "u": 2,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Igra velike minute, oko 29 minuta po utakmici.",
+     "Kod kuće deli više asistencija nego u gostima (četiri do pet asistencija naspram oko tri asistencije), a sada igra kod kuće."
+    ],
+    "protiv": [
+     "Ove sezone daje oko četiri asistencije po utakmici; ispod 3,5 je ostao u 9 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "vasilije micic",
+    "ime": "Vasilije Micic",
+    "tim": "HTA",
+    "pos": "G",
+    "s": "P",
+    "l": 14.5,
+    "strana": "u",
+    "pp": 0.556,
+    "neodl": false,
+    "pm": 0.363,
+    "fer": 0.5,
+    "mu": 13.31,
+    "q": [
+     6,
+     9,
+     13,
+     19,
+     25
+    ],
+    "min": 26.8,
+    "pros": 13.92,
+    "p5": 14.8,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 14,5 je viša od onoga što realno očekujemo, a to je 13 do 14 poena: češće ostaje ispod nego preko ove granice."
+    ],
+    "protiv": [
+     "Jedna je od prvih opcija u napadu Hapoela.",
+     "Kod kuće postiže više poena nego u gostima (18 do 19 poena naspram oko 11 poena), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "vasilije micic",
+    "ime": "Vasilije Micic",
+    "tim": "HTA",
+    "pos": "G",
+    "s": "S",
+    "l": 2.5,
+    "strana": "o",
+    "pp": 0.531,
+    "neodl": false,
+    "pm": 0.563,
+    "fer": 0.537,
+    "mu": 2.68,
+    "q": [
+     1,
+     1,
+     3,
+     4,
+     6
+    ],
+    "min": 26.8,
+    "pros": 2.92,
+    "p5": 3.4,
+    "u": 2,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko tri skoka po utakmici i granicu od 2,5 prebacio je u 7 od 13 utakmica."
+    ],
+    "protiv": [
+     "Kao bek retko ide u skok; odbijene lopte kod Hapoela uglavnom hvataju Oturu i Bryant.",
+     "Kod kuće hvata manje skokova nego u gostima (oko dva skoka naspram tri do četiri skoka), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "vasilije micic",
+    "ime": "Vasilije Micic",
+    "tim": "HTA",
+    "pos": "G",
+    "s": "A",
+    "l": 4.5,
+    "strana": "o",
+    "pp": 0.506,
+    "neodl": true,
+    "pm": 0.486,
+    "fer": 0.535,
+    "mu": 4.47,
+    "q": [
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "min": 26.8,
+    "pros": 4.62,
+    "p5": 5.2,
+    "u": 2,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Prvi je organizator igre Hapoela: lopta je najčešće u njegovim rukama.",
+     "U poslednje tri utakmice: 8, 6 i 3 asistencije, više nego inače."
+    ],
+    "protiv": [
+     "Ove sezone daje četiri do pet asistencija po utakmici; ispod 4,5 je ostao u 8 od 13 utakmica.",
+     "Kod kuće deli manje asistencija nego u gostima (oko četiri asistencije naspram oko pet asistencija), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "antonio blakeney",
+    "ime": "Antonio Blakeney",
+    "tim": "HTA",
+    "pos": "G",
+    "s": "P",
+    "l": 11.5,
+    "strana": "u",
+    "pp": 0.508,
+    "neodl": true,
+    "pm": 0.52,
+    "fer": 0.5,
+    "mu": 11.24,
+    "q": [
+     4,
+     7,
+     11,
+     17,
+     24
+    ],
+    "min": 22.1,
+    "pros": 14.0,
+    "p5": 12.2,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [],
+    "protiv": [
+     "Ove sezone daje oko 14 poena po utakmici i granicu od 11,5 prebacio je u 7 od 14 utakmica.",
+     "U poslednje tri utakmice: 8, 28 i 15 poena, više nego inače."
+    ]
+   },
+   {
+    "k": "antonio blakeney",
+    "ime": "Antonio Blakeney",
+    "tim": "HTA",
+    "pos": "G",
+    "s": "S",
+    "l": 1.5,
+    "strana": "o",
+    "pp": 0.606,
+    "neodl": false,
+    "pm": 0.576,
+    "fer": 0.637,
+    "mu": 1.99,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "min": 22.1,
+    "pros": 1.93,
+    "p5": 1.8,
+    "u": 2.55,
+    "o": 1.45,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 1,5 je niža od onoga što realno očekujemo, a to je oko dva skoka: češće je preko nego ispod ove granice."
+    ],
+    "protiv": [
+     "Kao bek retko ide u skok; odbijene lopte kod Hapoela uglavnom hvataju Oturu i Bryant."
+    ]
+   },
+   {
+    "k": "tomas satoransky",
+    "ime": "Tomas Satoransky",
+    "tim": "HTA",
+    "pos": "G",
+    "s": "P",
+    "l": 5.5,
+    "strana": "u",
+    "pp": 0.538,
+    "neodl": false,
+    "pm": 0.498,
+    "fer": 0.467,
+    "mu": 5.04,
+    "q": [
+     1,
+     3,
+     5,
+     8,
+     13
+    ],
+    "min": 21.4,
+    "pros": 5.23,
+    "p5": 5.6,
+    "u": 1.79,
+    "o": 2.04,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 5,5 je viša od onoga što realno očekujemo, a to je oko pet poena, iz ovih razloga:",
+     "Ove sezone daje oko pet poena po utakmici; ispod 5,5 je ostao u 7 od 13 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Bryant i Blakeney."
+    ],
+    "protiv": [
+     "U poslednje tri utakmice: 6, 9 i 7 poena, više nego inače."
+    ]
+   },
+   {
+    "k": "tomas satoransky",
+    "ime": "Tomas Satoransky",
+    "tim": "HTA",
+    "pos": "G",
+    "s": "A",
+    "l": 3.5,
+    "strana": "o",
+    "pp": 0.538,
+    "neodl": false,
+    "pm": 0.511,
+    "fer": 0.57,
+    "mu": 3.67,
+    "q": [
+     1,
+     2,
+     4,
+     5,
+     7
+    ],
+    "min": 21.4,
+    "pros": 4.08,
+    "p5": 4.4,
+    "u": 2.15,
+    "o": 1.65,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko četiri asistencije po utakmici i granicu od 3,5 prebacio je u 8 od 13 utakmica."
+    ],
+    "protiv": [
+     "Kod kuće deli manje asistencija nego u gostima (oko tri asistencije naspram četiri do pet asistencija), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "dan oturu",
+    "ime": "Dan Oturu",
+    "tim": "HTA",
+    "pos": "C",
+    "s": "P",
+    "l": 10.5,
+    "strana": "u",
+    "pp": 0.548,
+    "neodl": false,
+    "pm": 0.439,
+    "fer": 0.478,
+    "mu": 9.61,
+    "q": [
+     3,
+     6,
+     10,
+     15,
+     20
+    ],
+    "min": 20.9,
+    "pros": 10.5,
+    "p5": 9.6,
+    "u": 1.83,
+    "o": 2,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 10,5 je viša od onoga što realno očekujemo, a to je devet do deset poena, iz ovih razloga:",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Bryant i Blakeney.",
+     "U poslednje tri utakmice: 12, 8 i 4 poena, manje nego inače."
+    ],
+    "protiv": [
+     "Kod kuće postiže više poena nego u gostima (oko 12 poena naspram devet do deset poena), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "dan oturu",
+    "ime": "Dan Oturu",
+    "tim": "HTA",
+    "pos": "C",
+    "s": "S",
+    "l": 5.5,
+    "strana": "u",
+    "pp": 0.538,
+    "neodl": false,
+    "pm": 0.361,
+    "fer": 0.527,
+    "mu": 5.22,
+    "q": [
+     2,
+     3,
+     5,
+     7,
+     10
+    ],
+    "min": 20.9,
+    "pros": 5.36,
+    "p5": 4.8,
+    "u": 1.95,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje pet do šest skokova po utakmici; ispod 5,5 je ostao u 9 od 14 utakmica.",
+     "U poslednje tri utakmice: 4, 2 i 3 skoka, manje nego inače."
+    ],
+    "protiv": [
+     "Glavni je skakač Hapoela: niko u timu ne hvata više odbijenih lopti."
+    ]
+   },
+   {
+    "k": "zach leday",
+    "ime": "Zach Leday",
+    "tim": "HTA",
+    "pos": "F",
+    "s": "P",
+    "l": 8.5,
+    "strana": "u",
+    "pp": 0.532,
+    "neodl": false,
+    "pm": 0.44,
+    "fer": 0.5,
+    "mu": 7.94,
+    "q": [
+     2,
+     4,
+     8,
+     13,
+     18
+    ],
+    "min": 20.9,
+    "pros": 9.36,
+    "p5": 4.8,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 8,5 je viša od onoga što realno očekujemo, a to je oko osam poena, iz ovih razloga:",
+     "Ove sezone daje devet do deset poena po utakmici; ispod 8,5 je ostao u 8 od 14 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Bryant i Blakeney."
+    ],
+    "protiv": [
+     "Kod Milana na njegovoj poziciji ne igra Alec Peters, pa manje je onih koji ga čuvaju.",
+     "Kod kuće postiže više poena nego u gostima (11 do 12 poena naspram sedam do osam poena), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "zach leday",
+    "ime": "Zach Leday",
+    "tim": "HTA",
+    "pos": "F",
+    "s": "S",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.548,
+    "neodl": false,
+    "pm": 0.359,
+    "fer": 0.513,
+    "mu": 4.18,
+    "q": [
+     1,
+     3,
+     4,
+     6,
+     8
+    ],
+    "min": 20.9,
+    "pros": 4.57,
+    "p5": 4.8,
+    "u": 1.9,
+    "o": 1.8,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 4,5 je viša od onoga što realno očekujemo, a to je oko četiri skoka."
+    ],
+    "protiv": [
+     "Ove sezone daje četiri do pet skokova po utakmici i granicu od 4,5 prebacio je u 7 od 14 utakmica.",
+     "Kod Milana na njegovoj poziciji ne igra Alec Peters, pa manje je visokih koji se bore za skok."
+    ]
+   },
+   {
+    "k": "ish wainright",
+    "ime": "Ish Wainright",
+    "tim": "HTA",
+    "pos": "F",
+    "s": "P",
+    "l": 5.5,
+    "strana": "u",
+    "pp": 0.532,
+    "neodl": false,
+    "pm": 0.44,
+    "fer": 0.5,
+    "mu": 5.08,
+    "q": [
+     1,
+     2,
+     5,
+     9,
+     13
+    ],
+    "min": 17.4,
+    "pros": 5.5,
+    "p5": 7.2,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 5,5 je viša od onoga što realno očekujemo, a to je oko pet poena, iz ovih razloga:",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Bryant i Blakeney.",
+     "Dolazi sa klupe i igra 17 do 18 minuta."
+    ],
+    "protiv": [
+     "U poslednje tri utakmice: 0, 11 i 17 poena, više nego inače.",
+     "Kod Milana na njegovoj poziciji ne igra Alec Peters, pa manje je onih koji ga čuvaju."
+    ]
+   },
+   {
+    "k": "tai odiase",
+    "ime": "Tai Odiase",
+    "tim": "HTA",
+    "pos": "C",
+    "s": "P",
+    "l": 6.5,
+    "strana": "u",
+    "pp": 0.568,
+    "neodl": false,
+    "pm": 0.381,
+    "fer": 0.475,
+    "mu": 5.61,
+    "q": [
+     1,
+     3,
+     6,
+     9,
+     14
+    ],
+    "min": 14.5,
+    "pros": 7.08,
+    "p5": 8.4,
+    "u": 1.82,
+    "o": 2.01,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 6,5 je viša od onoga što realno očekujemo, a to je pet do šest poena, iz ovih razloga:",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Bryant i Blakeney.",
+     "Dolazi sa klupe i igra 14 do 15 minuta."
+    ],
+    "protiv": [
+     "Ove sezone daje oko sedam poena po utakmici i granicu od 6,5 prebacio je u 7 od 13 utakmica.",
+     "U poslednjim utakmicama igra više nego ranije (20, 17 i 18 minuta)."
+    ]
+   },
+   {
+    "k": "devon hall",
+    "ime": "Devon Hall",
+    "tim": "MIL",
+    "pos": "G",
+    "s": "P",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.542,
+    "neodl": false,
+    "pm": 0.482,
+    "fer": 0.467,
+    "mu": 6.88,
+    "q": [
+     2,
+     4,
+     7,
+     11,
+     15
+    ],
+    "min": 25.7,
+    "pros": 8.79,
+    "p5": 6.8,
+    "u": 1.79,
+    "o": 2.04,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 7,5 je viša od onoga što realno očekujemo, a to je oko sedam poena, iz ovih razloga:",
+     "Na raspolaganju je ponovo i Leandro Bolmaro, pa minuti na njegovoj poziciji mogu da budu podeljeni.",
+     "U poslednje tri utakmice: 9, 6 i 5 poena, manje nego inače."
+    ],
+    "protiv": [
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko devet poena po utakmici i granicu od 7,5 prebacio je u 7 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "devon hall",
+    "ime": "Devon Hall",
+    "tim": "MIL",
+    "pos": "G",
+    "s": "S",
+    "l": 2.5,
+    "strana": "u",
+    "pp": 0.507,
+    "neodl": true,
+    "pm": 0.524,
+    "fer": 0.5,
+    "mu": 2.48,
+    "q": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ],
+    "min": 25.7,
+    "pros": 2.71,
+    "p5": 2.6,
+    "u": 1.85,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje dva do tri skoka po utakmici; ispod 2,5 je ostao u 8 od 14 utakmica.",
+     "Kao bek retko ide u skok; odbijene lopte kod Milana uglavnom hvataju Wright i Bolmaro.",
+     "Na raspolaganju je ponovo i Leandro Bolmaro, pa minuti na njegovoj poziciji mogu da budu podeljeni."
+    ],
+    "protiv": [
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale.",
+     "U gostima hvata više skokova nego kod kuće (tri do četiri skoka naspram oko dva skoka), a sada igra u gostima."
+    ]
+   },
+   {
+    "k": "devon hall",
+    "ime": "Devon Hall",
+    "tim": "MIL",
+    "pos": "G",
+    "s": "A",
+    "l": 2.5,
+    "strana": "o",
+    "pp": 0.577,
+    "neodl": false,
+    "pm": 0.596,
+    "fer": 0.589,
+    "mu": 2.84,
+    "q": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "min": 25.7,
+    "pros": 3.86,
+    "p5": 3.2,
+    "u": 2.25,
+    "o": 1.6,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 2,5 je niža od onoga što realno očekujemo, a to je oko tri asistencije, iz ovih razloga:",
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko četiri asistencije po utakmici i granicu od 2,5 prebacio je u 10 od 14 utakmica."
+    ],
+    "protiv": [
+     "Na raspolaganju je ponovo i Leandro Bolmaro, pa minuti na njegovoj poziciji mogu da budu podeljeni."
+    ]
+   },
+   {
+    "k": "leandro bolmaro",
+    "ime": "Leandro Bolmaro",
+    "tim": "MIL",
+    "pos": "G",
+    "s": "P",
+    "l": 10.5,
+    "strana": "u",
+    "pp": 0.525,
+    "neodl": true,
+    "pm": 0.532,
+    "fer": 0.471,
+    "mu": 10.0,
+    "q": [
+     3,
+     6,
+     10,
+     15,
+     21
+    ],
+    "min": 24.6,
+    "pros": 10.46,
+    "p5": 13.0,
+    "u": 1.8,
+    "o": 2.02,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 10,5 je viša od onoga što realno očekujemo, a to je oko deset poena: u gostima postiže manje."
+    ],
+    "protiv": [
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje 10 do 11 poena po utakmici i granicu od 10,5 prebacio je u 7 od 13 utakmica."
+    ]
+   },
+   {
+    "k": "leandro bolmaro",
+    "ime": "Leandro Bolmaro",
+    "tim": "MIL",
+    "pos": "G",
+    "s": "S",
+    "l": 2.5,
+    "strana": "u",
+    "pp": 0.505,
+    "neodl": true,
+    "pm": 0.529,
+    "fer": 0.5,
+    "mu": 2.49,
+    "q": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ],
+    "min": 24.6,
+    "pros": 2.77,
+    "p5": 1.8,
+    "u": 1.85,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Kao bek retko ide u skok; odbijene lopte kod Milana uglavnom hvataju Wright i Hall.",
+     "U poslednje tri utakmice: 2, 1 i 1 skok, manje nego inače."
+    ],
+    "protiv": [
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko tri skoka po utakmici i granicu od 2,5 prebacio je u 7 od 13 utakmica."
+    ]
+   },
+   {
+    "k": "leandro bolmaro",
+    "ime": "Leandro Bolmaro",
+    "tim": "MIL",
+    "pos": "G",
+    "s": "A",
+    "l": 2.5,
+    "strana": "o",
+    "pp": 0.503,
+    "neodl": true,
+    "pm": 0.559,
+    "fer": 0.5,
+    "mu": 2.47,
+    "q": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ],
+    "min": 24.6,
+    "pros": 2.54,
+    "p5": 2.8,
+    "u": 1.85,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale."
+    ],
+    "protiv": [
+     "Ove sezone daje dve do tri asistencije po utakmici; ispod 2,5 je ostao u 7 od 13 utakmica.",
+     "Nije glavni organizator; loptu kod Milana uglavnom vode Hall i Cole."
+    ]
+   },
+   {
+    "k": "moses wright",
+    "ime": "Moses Wright",
+    "tim": "MIL",
+    "pos": "C",
+    "s": "P",
+    "l": 15.5,
+    "strana": "u",
+    "pp": 0.546,
+    "neodl": false,
+    "pm": 0.439,
+    "fer": 0.48,
+    "mu": 14.41,
+    "q": [
+     6,
+     9,
+     14,
+     21,
+     28
+    ],
+    "min": 24.5,
+    "pros": 13.36,
+    "p5": 14.4,
+    "u": 1.84,
+    "o": 1.99,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 15,5 je viša od onoga što realno očekujemo, a to je 14 do 15 poena: češće ostaje ispod nego preko ove granice."
+    ],
+    "protiv": [
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale.",
+     "Jedna je od prvih opcija u napadu Milana."
+    ]
+   },
+   {
+    "k": "moses wright",
+    "ime": "Moses Wright",
+    "tim": "MIL",
+    "pos": "C",
+    "s": "S",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.624,
+    "neodl": false,
+    "pm": 0.347,
+    "fer": 0.408,
+    "mu": 6.34,
+    "q": [
+     3,
+     4,
+     6,
+     9,
+     11
+    ],
+    "min": 24.5,
+    "pros": 5.86,
+    "p5": 6.2,
+    "u": 1.55,
+    "o": 2.25,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 7,5 je viša od onoga što realno očekujemo, a to je šest do sedam skokova: u većini utakmica ostaje ispod ove granice."
+    ],
+    "protiv": [
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale.",
+     "Glavni je skakač Milana: niko u timu ne hvata više odbijenih lopti."
+    ]
+   },
+   {
+    "k": "marko guduric",
+    "ime": "Marko Guduric",
+    "tim": "MIL",
+    "pos": "G",
+    "s": "P",
+    "l": 10.5,
+    "strana": "u",
+    "pp": 0.53,
+    "neodl": true,
+    "pm": 0.41,
+    "fer": 0.517,
+    "mu": 9.91,
+    "q": [
+     3,
+     6,
+     10,
+     15,
+     21
+    ],
+    "min": 21.9,
+    "pros": 9.85,
+    "p5": 12.4,
+    "u": 2,
+    "o": 1.9,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 10,5 je viša od onoga što realno očekujemo, a to je oko deset poena, iz ovih razloga:",
+     "Ove sezone daje oko deset poena po utakmici; ispod 10,5 je ostao u 7 od 13 utakmica.",
+     "Na raspolaganju je ponovo i Leandro Bolmaro, pa minuti na njegovoj poziciji mogu da budu podeljeni."
+    ],
+    "protiv": [
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale."
+    ]
+   },
+   {
+    "k": "marko guduric",
+    "ime": "Marko Guduric",
+    "tim": "MIL",
+    "pos": "G",
+    "s": "S",
+    "l": 2.5,
+    "strana": "u",
+    "pp": 0.611,
+    "neodl": false,
+    "pm": 0.409,
+    "fer": 0.399,
+    "mu": 2.0,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "min": 21.9,
+    "pros": 2.0,
+    "p5": 2.2,
+    "u": 1.55,
+    "o": 2.3,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 2,5 je viša od onoga što realno očekujemo, a to je oko dva skoka, iz ovih razloga:",
+     "Ove sezone daje oko dva skoka po utakmici; ispod 2,5 je ostao u 8 od 13 utakmica.",
+     "Kao bek retko ide u skok; odbijene lopte kod Milana uglavnom hvataju Wright i Bolmaro."
+    ],
+    "protiv": [
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale."
+    ]
+   },
+   {
+    "k": "marko guduric",
+    "ime": "Marko Guduric",
+    "tim": "MIL",
+    "pos": "G",
+    "s": "A",
+    "l": 2.5,
+    "strana": "o",
+    "pp": 0.545,
+    "neodl": false,
+    "pm": 0.549,
+    "fer": 0.563,
+    "mu": 2.68,
+    "q": [
+     1,
+     1,
+     3,
+     4,
+     6
+    ],
+    "min": 21.9,
+    "pros": 2.15,
+    "p5": 2.6,
+    "u": 2.1,
+    "o": 1.65,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale."
+    ],
+    "protiv": [
+     "Ove sezone daje oko dve asistencije po utakmici; ispod 2,5 je ostao u 10 od 13 utakmica.",
+     "Nije glavni organizator; loptu kod Milana uglavnom vode Hall i Cole."
+    ]
+   },
+   {
+    "k": "darius thompson",
+    "ime": "Darius Thompson",
+    "tim": "MIL",
+    "pos": "G",
+    "s": "P",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.552,
+    "neodl": false,
+    "pm": 0.451,
+    "fer": 0.467,
+    "mu": 6.74,
+    "q": [
+     2,
+     4,
+     7,
+     11,
+     16
+    ],
+    "min": 19.5,
+    "pros": 6.21,
+    "p5": 7.0,
+    "u": 1.79,
+    "o": 2.04,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 7,5 je viša od onoga što realno očekujemo, a to je šest do sedam poena, iz ovih razloga:",
+     "Ove sezone daje oko šest poena po utakmici; ispod 7,5 je ostao u 8 od 14 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Wright i Bolmaro."
+    ],
+    "protiv": [
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale.",
+     "U poslednje tri utakmice: 12, 4 i 9 poena, više nego inače."
+    ]
+   },
+   {
+    "k": "darius thompson",
+    "ime": "Darius Thompson",
+    "tim": "MIL",
+    "pos": "G",
+    "s": "A",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.502,
+    "neodl": true,
+    "pm": 0.406,
+    "fer": 0.558,
+    "mu": 3.44,
+    "q": [
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "min": 19.5,
+    "pros": 2.79,
+    "p5": 4.0,
+    "u": 2.1,
+    "o": 1.65,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko tri asistencije po utakmici; ispod 3,5 je ostao u 10 od 14 utakmica.",
+     "Nije glavni organizator; loptu kod Milana uglavnom vode Hall i Cole.",
+     "Na raspolaganju je ponovo i Leandro Bolmaro, pa minuti na njegovoj poziciji mogu da budu podeljeni."
+    ],
+    "protiv": [
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale.",
+     "U poslednje tri utakmice: 8, 1 i 6 asistencija, više nego inače."
+    ]
+   },
+   {
+    "k": "rj cole",
+    "ime": "Rj Cole",
+    "tim": "MIL",
+    "pos": "G",
+    "s": "P",
+    "l": 8.5,
+    "strana": "u",
+    "pp": 0.543,
+    "neodl": false,
+    "pm": 0.457,
+    "fer": 0.478,
+    "mu": 7.77,
+    "q": [
+     2,
+     4,
+     8,
+     13,
+     18
+    ],
+    "min": 19.0,
+    "pros": 8.79,
+    "p5": 7.8,
+    "u": 1.83,
+    "o": 2,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 8,5 je viša od onoga što realno očekujemo, a to je oko osam poena, iz ovih razloga:",
+     "Na raspolaganju je ponovo i Leandro Bolmaro, pa minuti na njegovoj poziciji mogu da budu podeljeni.",
+     "U poslednje tri utakmice: 3, 0 i 17 poena, manje nego inače."
+    ],
+    "protiv": [
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko devet poena po utakmici i granicu od 8,5 prebacio je u 8 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "jason burnell",
+    "ime": "Jason Burnell",
+    "tim": "MIL",
+    "pos": "F",
+    "s": "P",
+    "l": 6.5,
+    "strana": "u",
+    "pp": 0.561,
+    "neodl": false,
+    "pm": 0.403,
+    "fer": 0.475,
+    "mu": 5.65,
+    "q": [
+     1,
+     3,
+     6,
+     10,
+     14
+    ],
+    "min": 15.6,
+    "pros": 5.71,
+    "p5": 4.8,
+    "u": 1.82,
+    "o": 2.01,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 6,5 je viša od onoga što realno očekujemo, a to je pet do šest poena, iz ovih razloga:",
+     "Ove sezone daje pet do šest poena po utakmici; ispod 6,5 je ostao u 9 od 14 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Wright i Bolmaro."
+    ],
+    "protiv": [
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale.",
+     "U poslednje tri utakmice: 12, 3 i 7 poena, više nego inače."
+    ]
+   },
+   {
+    "k": "jason burnell",
+    "ime": "Jason Burnell",
+    "tim": "MIL",
+    "pos": "F",
+    "s": "S",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.651,
+    "neodl": false,
+    "pm": 0.28,
+    "fer": 0.4,
+    "mu": 2.6,
+    "q": [
+     1,
+     1,
+     3,
+     4,
+     6
+    ],
+    "min": 15.6,
+    "pros": 2.71,
+    "p5": 1.4,
+    "u": 1.53,
+    "o": 2.3,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 3,5 je viša od onoga što realno očekujemo, a to je dva do tri skoka, iz ovih razloga:",
+     "Ove sezone daje dva do tri skoka po utakmici; ispod 3,5 je ostao u 10 od 14 utakmica.",
+     "Glavni skakač Milana je Wright, pa za njega ostaje manje odbijenih lopti."
+    ],
+    "protiv": [
+     "Kod Milana ne igra Alec Peters, pa ostaje više minuta i lopti za ostale."
+    ]
+   }
+  ],
+  "143": [
+   {
+    "k": "andreas obst",
+    "ime": "Andreas Obst",
+    "tim": "MUN",
+    "pos": "G",
+    "s": "P",
+    "l": 11.5,
+    "strana": "u",
+    "pp": 0.51,
+    "neodl": true,
+    "pm": 0.513,
+    "fer": 0.5,
+    "mu": 11.23,
+    "q": [
+     4,
+     7,
+     11,
+     17,
+     22
+    ],
+    "min": 25.6,
+    "pros": 11.07,
+    "p5": 12.2,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko 11 poena po utakmici; ispod 11,5 je ostao u 8 od 14 utakmica.",
+     "Kod kuće postiže manje poena nego u gostima (devet do deset poena naspram oko 12 poena), a sada igra kod kuće."
+    ],
+    "protiv": [
+     "Jedna je od prvih opcija u napadu Bajerna.",
+     "Protiv Pariza bekovi postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
+    ]
+   },
+   {
+    "k": "andreas obst",
+    "ime": "Andreas Obst",
+    "tim": "MUN",
+    "pos": "G",
+    "s": "A",
+    "l": 2.5,
+    "strana": "u",
+    "pp": 0.549,
+    "neodl": false,
+    "pm": 0.447,
+    "fer": 0.473,
+    "mu": 2.25,
+    "q": [
+     0,
+     1,
+     2,
+     4,
+     5
+    ],
+    "min": 25.6,
+    "pros": 2.57,
+    "p5": 2.8,
+    "u": 1.75,
+    "o": 1.95,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje dve do tri asistencije po utakmici; ispod 2,5 je ostao u 9 od 14 utakmica.",
+     "Nije glavni organizator; loptu kod Bajerna uglavnom vode Jokubaitis i Washington.",
+     "Kod kuće deli manje asistencija nego u gostima (oko dve asistencije naspram oko tri asistencije), a sada igra kod kuće."
+    ],
+    "protiv": [
+     "U poslednjim utakmicama igra više nego ranije (34, 28 i 26 minuta).",
+     "Protiv Pariza lopta dobro kruži; dozvoljavaju dosta asistencija."
+    ]
+   },
+   {
+    "k": "marjon beauchamp",
+    "ime": "Marjon Beauchamp",
+    "tim": "MUN",
+    "pos": "F",
+    "s": "P",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.502,
+    "neodl": true,
+    "pm": 0.498,
+    "fer": 0.519,
+    "mu": 7.4,
+    "q": [
+     2,
+     4,
+     7,
+     12,
+     17
+    ],
+    "min": 20.9,
+    "pros": 7.58,
+    "p5": 8.6,
+    "u": 2.01,
+    "o": 1.9,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Washington i Obst."
+    ],
+    "protiv": [
+     "Ove sezone daje sedam do osam poena po utakmici i granicu od 7,5 prebacio je u 6 od 12 utakmica.",
+     "Protiv Pariza krila postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
+    ]
+   },
+   {
+    "k": "marjon beauchamp",
+    "ime": "Marjon Beauchamp",
+    "tim": "MUN",
+    "pos": "F",
+    "s": "S",
+    "l": 3.5,
+    "strana": "o",
+    "pp": 0.55,
+    "neodl": false,
+    "pm": 0.479,
+    "fer": 0.6,
+    "mu": 3.85,
+    "q": [
+     1,
+     2,
+     4,
+     6,
+     7
+    ],
+    "min": 20.9,
+    "pros": 3.67,
+    "p5": 4.4,
+    "u": 2.3,
+    "o": 1.55,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 3,5 je niža od onoga što realno očekujemo, a to je oko četiri skoka, iz ovih razloga:",
+     "Ove sezone daje tri do četiri skoka po utakmici i granicu od 3,5 prebacio je u 6 od 12 utakmica.",
+     "U poslednjim utakmicama igra više nego ranije (20, 26 i 28 minuta)."
+    ],
+    "protiv": [
+     "Glavni skakač Bajerna je Wiley, pa za njega ostaje manje odbijenih lopti."
+    ]
+   },
+   {
+    "k": "duane washington",
+    "ime": "Duane Washington",
+    "tim": "MUN",
+    "pos": "G",
+    "s": "P",
+    "l": 16.5,
+    "strana": "u",
+    "pp": 0.531,
+    "neodl": false,
+    "pm": 0.401,
+    "fer": 0.519,
+    "mu": 15.71,
+    "q": [
+     7,
+     10,
+     16,
+     22,
+     29
+    ],
+    "min": 20.7,
+    "pros": 16.5,
+    "p5": 18.4,
+    "u": 2.01,
+    "o": 1.9,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 16,5 je viša od onoga što realno očekujemo, a to je 15 do 16 poena: dolazi sa klupe."
+    ],
+    "protiv": [
+     "Ove sezone daje 16 do 17 poena po utakmici i granicu od 16,5 prebacio je u 7 od 12 utakmica.",
+     "Jedna je od prvih opcija u napadu Bajerna."
+    ]
+   },
+   {
+    "k": "duane washington",
+    "ime": "Duane Washington",
+    "tim": "MUN",
+    "pos": "G",
+    "s": "A",
+    "l": 2.5,
+    "strana": "o",
+    "pp": 0.522,
+    "neodl": true,
+    "pm": 0.535,
+    "fer": 0.537,
+    "mu": 2.56,
+    "q": [
+     1,
+     1,
+     3,
+     4,
+     5
+    ],
+    "min": 20.7,
+    "pros": 2.92,
+    "p5": 2.6,
+    "u": 2,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko tri asistencije po utakmici i granicu od 2,5 prebacio je u 6 od 12 utakmica.",
+     "Protiv Pariza lopta dobro kruži; dozvoljavaju dosta asistencija.",
+     "Kod kuće deli više asistencija nego u gostima (tri do četiri asistencije naspram dve do tri asistencije), a sada igra kod kuće."
+    ],
+    "protiv": [
+     "Nije glavni organizator; loptu kod Bajerna uglavnom vode Jokubaitis i Obst.",
+     "Dolazi sa klupe i igra 20 do 21 minut."
+    ]
+   },
+   {
+    "k": "johannes thiemann",
+    "ime": "Johannes Thiemann",
+    "tim": "MUN",
+    "pos": "C",
+    "s": "P",
+    "l": 10.5,
+    "strana": "u",
+    "pp": 0.553,
+    "neodl": false,
+    "pm": 0.437,
+    "fer": 0.471,
+    "mu": 9.51,
+    "q": [
+     3,
+     6,
+     10,
+     15,
+     20
+    ],
+    "min": 20.7,
+    "pros": 10.93,
+    "p5": 14.8,
+    "u": 1.8,
+    "o": 2.02,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 10,5 je viša od onoga što realno očekujemo, a to je devet do deset poena, iz ovih razloga:",
+     "Ove sezone daje oko 11 poena po utakmici; ispod 10,5 je ostao u 8 od 14 utakmica.",
+     "Na raspolaganju je ponovo i Austin Wiley, pa minuti na njegovoj poziciji mogu da budu podeljeni."
+    ],
+    "protiv": [
+     "Protiv Pariza centri postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi.",
+     "U poslednjim utakmicama igra više nego ranije (33, 22 i 17 minuta)."
+    ]
+   },
+   {
+    "k": "johannes thiemann",
+    "ime": "Johannes Thiemann",
+    "tim": "MUN",
+    "pos": "C",
+    "s": "S",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.547,
+    "neodl": false,
+    "pm": 0.454,
+    "fer": 0.473,
+    "mu": 4.19,
+    "q": [
+     1,
+     3,
+     4,
+     6,
+     8
+    ],
+    "min": 20.7,
+    "pros": 4.07,
+    "p5": 3.0,
+    "u": 1.75,
+    "o": 1.95,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 4,5 je viša od onoga što realno očekujemo, a to je oko četiri skoka, iz ovih razloga:",
+     "Ove sezone daje oko četiri skoka po utakmici; ispod 4,5 je ostao u 7 od 14 utakmica.",
+     "Na raspolaganju je ponovo i Austin Wiley, pa minuti na njegovoj poziciji mogu da budu podeljeni."
+    ],
+    "protiv": [
+     "U poslednjim utakmicama igra više nego ranije (33, 22 i 17 minuta).",
+     "Protiv Pariza se skače: dozvoljavaju dosta odbijenih lopti."
+    ]
+   },
+   {
+    "k": "rokas jokubaitis",
+    "ime": "Rokas Jokubaitis",
+    "tim": "MUN",
+    "pos": "G",
+    "s": "P",
+    "l": 8.5,
+    "strana": "u",
+    "pp": 0.542,
+    "neodl": false,
+    "pm": 0.408,
+    "fer": 0.5,
+    "mu": 7.84,
+    "q": [
+     2,
+     5,
+     8,
+     12,
+     17
+    ],
+    "min": 19.0,
+    "pros": 7.77,
+    "p5": 7.4,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 8,5 je viša od onoga što realno očekujemo, a to je oko osam poena, iz ovih razloga:",
+     "Ove sezone daje oko osam poena po utakmici; ispod 8,5 je ostao u 8 od 13 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Washington i Obst."
+    ],
+    "protiv": [
+     "Protiv Pariza bekovi postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
+    ]
+   },
+   {
+    "k": "rokas jokubaitis",
+    "ime": "Rokas Jokubaitis",
+    "tim": "MUN",
+    "pos": "G",
+    "s": "A",
+    "l": 5.5,
+    "strana": "u",
+    "pp": 0.654,
+    "neodl": false,
+    "pm": 0.188,
+    "fer": 0.45,
+    "mu": 4.41,
+    "q": [
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "min": 19.0,
+    "pros": 4.0,
+    "p5": 4.8,
+    "u": 1.68,
+    "o": 2.05,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 5,5 je viša od onoga što realno očekujemo, a to je četiri do pet asistencija: u većini utakmica ostaje ispod ove granice."
+    ],
+    "protiv": [
+     "Prvi je organizator igre Bajerna: lopta je najčešće u njegovim rukama.",
+     "Protiv Pariza lopta dobro kruži; dozvoljavaju dosta asistencija."
+    ]
+   },
+   {
+    "k": "oscar da silva",
+    "ime": "Oscar Da Silva",
+    "tim": "MUN",
+    "pos": "F",
+    "s": "P",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.519,
+    "neodl": true,
+    "pm": 0.419,
+    "fer": 0.528,
+    "mu": 7.16,
+    "q": [
+     2,
+     4,
+     7,
+     11,
+     16
+    ],
+    "min": 18.4,
+    "pros": 8.17,
+    "p5": 8.4,
+    "u": 2.04,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 7,5 je viša od onoga što realno očekujemo, a to je oko sedam poena, iz ovih razloga:",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Washington i Obst.",
+     "Dolazi sa klupe i igra 18 do 19 minuta."
+    ],
+    "protiv": [
+     "Ove sezone daje oko osam poena po utakmici i granicu od 7,5 prebacio je u 6 od 12 utakmica.",
+     "Protiv Pariza krila postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
+    ]
+   },
+   {
+    "k": "oscar da silva",
+    "ime": "Oscar Da Silva",
+    "tim": "MUN",
+    "pos": "F",
+    "s": "S",
+    "l": 3.5,
+    "strana": "o",
+    "pp": 0.568,
+    "neodl": false,
+    "pm": 0.541,
+    "fer": 0.599,
+    "mu": 4.0,
+    "q": [
+     1,
+     2,
+     4,
+     6,
+     8
+    ],
+    "min": 18.4,
+    "pros": 3.83,
+    "p5": 6.2,
+    "u": 2.3,
+    "o": 1.55,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 3,5 je niža od onoga što realno očekujemo, a to je oko četiri skoka, iz ovih razloga:",
+     "Ove sezone daje oko četiri skoka po utakmici i granicu od 3,5 prebacio je u 6 od 12 utakmica.",
+     "U poslednje tri utakmice: 12, 5 i 4 skoka, više nego inače."
+    ],
+    "protiv": [
+     "Glavni skakač Bajerna je Wiley, pa za njega ostaje manje odbijenih lopti.",
+     "Dolazi sa klupe i igra 18 do 19 minuta."
+    ]
+   },
+   {
+    "k": "justinian jessup",
+    "ime": "Justinian Jessup",
+    "tim": "MUN",
+    "pos": "G",
+    "s": "P",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.536,
+    "neodl": false,
+    "pm": 0.496,
+    "fer": 0.47,
+    "mu": 6.93,
+    "q": [
+     2,
+     4,
+     7,
+     11,
+     16
+    ],
+    "min": 16.1,
+    "pros": 8.54,
+    "p5": 11.0,
+    "u": 1.8,
+    "o": 2.02,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 7,5 je viša od onoga što realno očekujemo, a to je oko sedam poena, iz ovih razloga:",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Washington i Obst.",
+     "Dolazi sa klupe i igra oko 16 minuta."
+    ],
+    "protiv": [
+     "Ove sezone daje osam do devet poena po utakmici i granicu od 7,5 prebacio je u 7 od 13 utakmica.",
+     "Protiv Pariza bekovi postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
+    ]
+   },
+   {
+    "k": "justinian jessup",
+    "ime": "Justinian Jessup",
+    "tim": "MUN",
+    "pos": "G",
+    "s": "A",
+    "l": 1.5,
+    "strana": "u",
+    "pp": 0.546,
+    "neodl": false,
+    "pm": 0.482,
+    "fer": 0.461,
+    "mu": 1.32,
+    "q": [
+     0,
+     1,
+     1,
+     2,
+     3
+    ],
+    "min": 16.1,
+    "pros": 1.46,
+    "p5": 1.8,
+    "u": 1.72,
+    "o": 2,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Ove sezone daje jedna do dve asistencije po utakmici; ispod 1,5 je ostao u 7 od 13 utakmica.",
+     "Nije glavni organizator; loptu kod Bajerna uglavnom vode Jokubaitis i Washington.",
+     "Dolazi sa klupe i igra oko 16 minuta."
+    ],
+    "protiv": [
+     "U poslednjim utakmicama igra više nego ranije (26, 19 i 17 minuta).",
+     "Protiv Pariza lopta dobro kruži; dozvoljavaju dosta asistencija."
+    ]
+   },
+   {
+    "k": "nadir hifi",
+    "ime": "Nadir Hifi",
+    "tim": "PRS",
+    "pos": "G",
+    "s": "P",
+    "l": 20.5,
+    "strana": "u",
+    "pp": 0.527,
+    "neodl": true,
+    "pm": 0.457,
+    "fer": 0.5,
+    "mu": 19.71,
+    "q": [
+     10,
+     14,
+     20,
+     27,
+     35
+    ],
+    "min": 25.4,
+    "pros": 20.36,
+    "p5": 19.4,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 20,5 je viša od onoga što realno očekujemo, a to je 19 do 20 poena: češće ostaje ispod nego preko ove granice."
+    ],
+    "protiv": [
+     "Jedna je od prvih opcija u napadu Pariza.",
+     "Protiv Bajerna bekovi postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
+    ]
+   },
+   {
+    "k": "nadir hifi",
+    "ime": "Nadir Hifi",
+    "tim": "PRS",
+    "pos": "G",
+    "s": "S",
+    "l": 2.5,
+    "strana": "o",
+    "pp": 0.543,
+    "neodl": false,
+    "pm": 0.497,
+    "fer": 0.582,
+    "mu": 2.74,
+    "q": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "min": 25.4,
+    "pros": 2.55,
+    "p5": 3.6,
+    "u": 2.2,
+    "o": 1.6,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje dva do tri skoka po utakmici i granicu od 2,5 prebacio je u 7 od 11 utakmica.",
+     "Protiv Bajerna se skače: dozvoljavaju dosta odbijenih lopti."
+    ],
+    "protiv": [
+     "Kao bek retko ide u skok; odbijene lopte kod Pariza uglavnom hvataju Dokossi i Johnson."
+    ]
+   },
+   {
+    "k": "nadir hifi",
+    "ime": "Nadir Hifi",
+    "tim": "PRS",
+    "pos": "G",
+    "s": "A",
+    "l": 3.5,
+    "strana": "o",
+    "pp": 0.57,
+    "neodl": false,
+    "pm": 0.685,
+    "fer": 0.537,
+    "mu": 3.85,
+    "q": [
+     1,
+     2,
+     4,
+     6,
+     7
+    ],
+    "min": 25.4,
+    "pros": 4.18,
+    "p5": 6.0,
+    "u": 2,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 3,5 je niža od onoga što realno očekujemo, a to je oko četiri asistencije, iz ovih razloga:",
+     "Ove sezone daje oko četiri asistencije po utakmici i granicu od 3,5 prebacio je u 7 od 11 utakmica.",
+     "Prvi je organizator igre Pariza: lopta je najčešće u njegovim rukama."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "jared rhoden",
+    "ime": "Jared Rhoden",
+    "tim": "PRS",
+    "pos": "G",
+    "s": "P",
+    "l": 12.5,
+    "strana": "u",
+    "pp": 0.53,
+    "neodl": true,
+    "pm": 0.499,
+    "fer": 0.478,
+    "mu": 11.85,
+    "q": [
+     4,
+     7,
+     12,
+     17,
+     24
+    ],
+    "min": 21.1,
+    "pros": 13.42,
+    "p5": 13.8,
+    "u": 1.83,
+    "o": 2,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 12,5 je viša od onoga što realno očekujemo, a to je oko 12 poena: dolazi sa klupe."
+    ],
+    "protiv": [
+     "Ove sezone daje 13 do 14 poena po utakmici i granicu od 12,5 prebacio je u 7 od 12 utakmica.",
+     "Jedna je od prvih opcija u napadu Pariza."
+    ]
+   },
+   {
+    "k": "jared rhoden",
+    "ime": "Jared Rhoden",
+    "tim": "PRS",
+    "pos": "G",
+    "s": "S",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.576,
+    "neodl": false,
+    "pm": 0.303,
+    "fer": 0.5,
+    "mu": 3.1,
+    "q": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "min": 21.1,
+    "pros": 3.17,
+    "p5": 2.6,
+    "u": 1.85,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 3,5 je viša od onoga što realno očekujemo, a to je oko tri skoka, iz ovih razloga:",
+     "Ove sezone daje oko tri skoka po utakmici; ispod 3,5 je ostao u 8 od 12 utakmica.",
+     "Kao bek retko ide u skok; odbijene lopte kod Pariza uglavnom hvataju Dokossi i Johnson."
+    ],
+    "protiv": [
+     "Protiv Bajerna se skače: dozvoljavaju dosta odbijenih lopti."
+    ]
+   },
+   {
+    "k": "sebastian herrera",
+    "ime": "Sebastian Herrera",
+    "tim": "PRS",
+    "pos": "G",
+    "s": "P",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.501,
+    "neodl": true,
+    "pm": 0.601,
+    "fer": 0.475,
+    "mu": 7.41,
+    "q": [
+     2,
+     4,
+     7,
+     12,
+     16
+    ],
+    "min": 20.3,
+    "pros": 9.36,
+    "p5": 8.6,
+    "u": 1.82,
+    "o": 2.01,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Hifi i Rhoden."
+    ],
+    "protiv": [
+     "Ove sezone daje devet do deset poena po utakmici i granicu od 7,5 prebacio je u 10 od 14 utakmica.",
+     "Protiv Bajerna bekovi postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
+    ]
+   },
+   {
+    "k": "sebastian herrera",
+    "ime": "Sebastian Herrera",
+    "tim": "PRS",
+    "pos": "G",
+    "s": "A",
+    "l": 1.5,
+    "strana": "o",
+    "pp": 0.585,
+    "neodl": false,
+    "pm": 0.57,
+    "fer": 0.61,
+    "mu": 1.79,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "min": 20.3,
+    "pros": 2.07,
+    "p5": 1.8,
+    "u": 2.35,
+    "o": 1.5,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko dve asistencije po utakmici i granicu od 1,5 prebacio je u 7 od 14 utakmica.",
+     "Protiv Bajerna lopta dobro kruži; dozvoljavaju dosta asistencija."
+    ],
+    "protiv": [
+     "Nije glavni organizator; loptu kod Pariza uglavnom vode Hifi i Ntilikina.",
+     "U poslednje tri utakmice: 1, 1 i 1 asistencija, manje nego inače."
+    ]
+   },
+   {
+    "k": "tyson etienne",
+    "ime": "Tyson Etienne",
+    "tim": "PRS",
+    "pos": "G",
+    "s": "P",
+    "l": 10.5,
+    "strana": "u",
+    "pp": 0.513,
+    "neodl": true,
+    "pm": 0.457,
+    "fer": 0.52,
+    "mu": 10.19,
+    "q": [
+     4,
+     6,
+     10,
+     15,
+     21
+    ],
+    "min": 19.8,
+    "pros": 13.25,
+    "p5": 10.4,
+    "u": 2,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 10,5 je viša od onoga što realno očekujemo, a to je oko deset poena, iz ovih razloga:",
+     "Dolazi sa klupe i igra oko 20 minuta.",
+     "U poslednje tri utakmice: 11, 10 i 6 poena, manje nego inače."
+    ],
+    "protiv": [
+     "Ove sezone daje oko 13 poena po utakmici i granicu od 10,5 prebacio je u 7 od 12 utakmica.",
+     "Protiv Bajerna bekovi postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
+    ]
+   },
+   {
+    "k": "tyson etienne",
+    "ime": "Tyson Etienne",
+    "tim": "PRS",
+    "pos": "G",
+    "s": "A",
+    "l": 1.5,
+    "strana": "o",
+    "pp": 0.627,
+    "neodl": false,
+    "pm": 0.706,
+    "fer": 0.61,
+    "mu": 1.99,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "min": 19.8,
+    "pros": 2.17,
+    "p5": 1.0,
+    "u": 2.35,
+    "o": 1.5,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 1,5 je niža od onoga što realno očekujemo, a to je oko dve asistencije, iz ovih razloga:",
+     "Ove sezone daje oko dve asistencije po utakmici i granicu od 1,5 prebacio je u 6 od 12 utakmica.",
+     "Protiv Bajerna lopta dobro kruži; dozvoljavaju dosta asistencija."
+    ],
+    "protiv": [
+     "Nije glavni organizator; loptu kod Pariza uglavnom vode Hifi i Ntilikina.",
+     "Dolazi sa klupe i igra oko 20 minuta."
+    ]
+   },
+   {
+    "k": "allan dokossi",
+    "ime": "Allan Dokossi",
+    "tim": "PRS",
+    "pos": "C",
+    "s": "P",
+    "l": 5.5,
+    "strana": "o",
+    "pp": 0.515,
+    "neodl": true,
+    "pm": 0.53,
+    "fer": 0.528,
+    "mu": 5.6,
+    "q": [
+     1,
+     3,
+     6,
+     9,
+     13
+    ],
+    "min": 18.8,
+    "pros": 5.86,
+    "p5": 5.6,
+    "u": 2.04,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko šest poena po utakmici i granicu od 5,5 prebacio je u 7 od 14 utakmica.",
+     "Protiv Bajerna centri postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
+    ],
+    "protiv": [
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Hifi i Rhoden.",
+     "Dolazi sa klupe i igra oko 19 minuta."
+    ]
+   },
+   {
+    "k": "allan dokossi",
+    "ime": "Allan Dokossi",
+    "tim": "PRS",
+    "pos": "C",
+    "s": "S",
+    "l": 5.5,
+    "strana": "u",
+    "pp": 0.515,
+    "neodl": true,
+    "pm": 0.498,
+    "fer": 0.5,
+    "mu": 5.4,
+    "q": [
+     2,
+     4,
+     5,
+     8,
+     10
+    ],
+    "min": 18.8,
+    "pros": 5.57,
+    "p5": 5.8,
+    "u": 1.85,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje pet do šest skokova po utakmici; ispod 5,5 je ostao u 8 od 14 utakmica.",
+     "Dolazi sa klupe i igra oko 19 minuta."
+    ],
+    "protiv": [
+     "Glavni je skakač Pariza: niko u timu ne hvata više odbijenih lopti.",
+     "Protiv Bajerna se skače: dozvoljavaju dosta odbijenih lopti."
+    ]
+   },
+   {
+    "k": "allan dokossi",
+    "ime": "Allan Dokossi",
+    "tim": "PRS",
+    "pos": "C",
+    "s": "A",
+    "l": 1.5,
+    "strana": "o",
+    "pp": 0.5,
+    "neodl": true,
+    "pm": 0.485,
+    "fer": 0.527,
+    "mu": 1.47,
+    "q": [
+     0,
+     1,
+     1,
+     2,
+     4
+    ],
+    "min": 18.8,
+    "pros": 2.07,
+    "p5": 1.8,
+    "u": 1.95,
+    "o": 1.75,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko dve asistencije po utakmici i granicu od 1,5 prebacio je u 8 od 14 utakmica."
+    ],
+    "protiv": [
+     "Nije glavni organizator; loptu kod Pariza uglavnom vode Hifi i Ntilikina.",
+     "Dolazi sa klupe i igra oko 19 minuta."
+    ]
+   },
+   {
+    "k": "mouhamed faye",
+    "ime": "Mouhamed Faye",
+    "tim": "PRS",
+    "pos": "C",
+    "s": "P",
+    "l": 6.5,
+    "strana": "u",
+    "pp": 0.559,
+    "neodl": false,
+    "pm": 0.409,
+    "fer": 0.475,
+    "mu": 5.74,
+    "q": [
+     1,
+     3,
+     6,
+     9,
+     14
+    ],
+    "min": 17.0,
+    "pros": 6.43,
+    "p5": 7.4,
+    "u": 1.82,
+    "o": 2.01,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 6,5 je viša od onoga što realno očekujemo, a to je pet do šest poena: nije među prvim opcijama u napadu."
+    ],
+    "protiv": [
+     "Ove sezone daje šest do sedam poena po utakmici i granicu od 6,5 prebacio je u 9 od 14 utakmica.",
+     "Protiv Bajerna centri postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
+    ]
+   },
+   {
+    "k": "mouhamed faye",
+    "ime": "Mouhamed Faye",
+    "tim": "PRS",
+    "pos": "C",
+    "s": "S",
+    "l": 4.5,
+    "strana": "o",
+    "pp": 0.534,
+    "neodl": false,
+    "pm": 0.483,
+    "fer": 0.576,
+    "mu": 4.78,
+    "q": [
+     2,
+     3,
+     5,
+     7,
+     9
+    ],
+    "min": 17.0,
+    "pros": 4.36,
+    "p5": 4.6,
+    "u": 2.2,
+    "o": 1.6,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje četiri do pet skokova po utakmici i granicu od 4,5 prebacio je u 8 od 14 utakmica.",
+     "U poslednje tri utakmice: 7, 8 i 3 skoka, više nego inače.",
+     "Protiv Bajerna se skače: dozvoljavaju dosta odbijenih lopti."
+    ],
+    "protiv": [
+     "U gostima hvata manje skokova nego kod kuće (tri do četiri skoka naspram oko pet skokova), a sada igra u gostima."
+    ]
+   },
+   {
+    "k": "alize johnson",
+    "ime": "Alize Johnson",
+    "tim": "PRS",
+    "pos": "F",
+    "s": "P",
+    "l": 5.5,
+    "strana": "u",
+    "pp": 0.537,
+    "neodl": false,
+    "pm": 0.481,
+    "fer": 0.475,
+    "mu": 5.01,
+    "q": [
+     1,
+     2,
+     5,
+     9,
+     13
+    ],
+    "min": 15.3,
+    "pros": 5.42,
+    "p5": 4.8,
+    "u": 1.82,
+    "o": 2.01,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 5,5 je viša od onoga što realno očekujemo, a to je oko pet poena, iz ovih razloga:",
+     "Ove sezone daje pet do šest poena po utakmici; ispod 5,5 je ostao u 6 od 12 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Hifi i Rhoden."
+    ],
+    "protiv": [
+     "Protiv Bajerna krila postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi.",
+     "U poslednje tri utakmice: 4, 7 i 12 poena, više nego inače."
+    ]
+   }
+  ],
+  "145": [
+   {
+    "k": "andres feliz",
+    "ime": "Andres Feliz",
+    "tim": "MAD",
+    "pos": "G",
+    "s": "P",
+    "l": 13.5,
+    "strana": "u",
+    "pp": 0.541,
+    "neodl": false,
+    "pm": 0.456,
+    "fer": 0.48,
+    "mu": 12.61,
+    "q": [
+     5,
+     8,
+     13,
+     18,
+     25
+    ],
+    "min": 24.3,
+    "pros": 13.29,
+    "p5": 15.4,
+    "u": 1.84,
+    "o": 1.99,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 13,5 je viša od onoga što realno očekujemo, a to je 12 do 13 poena, iz ovih razloga:",
+     "Vraća se Facundo Campazzo, koji je propustio poslednje tri utakmice. Ove sezone, kad je Campazzo igrao, Feliz je imao oko 20 minuta i 12,1 poena; bez njega oko 24 minuta i 15,4.",
+     "Ove sezone daje 13 do 14 poena po utakmici; ispod 13,5 je ostao u 9 od 14 utakmica."
+    ],
+    "protiv": [
+     "Kod Reala ne igraju Theo Maledon i Alberto Abalde, pa ostaje više minuta i lopti za ostale.",
+     "Jedna je od prvih opcija u napadu Reala."
+    ]
+   },
+   {
+    "k": "andres feliz",
+    "ime": "Andres Feliz",
+    "tim": "MAD",
+    "pos": "G",
+    "s": "S",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.502,
+    "neodl": true,
+    "pm": 0.485,
+    "fer": 0.523,
+    "mu": 3.5,
+    "q": [
+     1,
+     2,
+     4,
+     5,
+     7
+    ],
+    "min": 24.3,
+    "pros": 3.5,
+    "p5": 4.2,
+    "u": 1.95,
+    "o": 1.77,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Vraća se Facundo Campazzo, koji je propustio poslednje tri utakmice. Ove sezone, kad je Campazzo igrao, Feliz je imao oko 20 minuta i 3,1 skoka; bez njega oko 24 minuta i 4,2.",
+     "Kao bek retko ide u skok; odbijene lopte kod Reala uglavnom hvataju Tavares i Pradilla.",
+     "Barselona dobro zatvara skok: protiv njih se hvata malo odbijenih lopti."
+    ],
+    "protiv": [
+     "Kod Reala ne igraju Theo Maledon i Alberto Abalde, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje tri do četiri skoka po utakmici i granicu od 3,5 prebacio je u 8 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "andres feliz",
+    "ime": "Andres Feliz",
+    "tim": "MAD",
+    "pos": "G",
+    "s": "A",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.624,
+    "neodl": false,
+    "pm": 0.273,
+    "fer": 0.444,
+    "mu": 3.7,
+    "q": [
+     1,
+     2,
+     4,
+     5,
+     7
+    ],
+    "min": 24.3,
+    "pros": 3.71,
+    "p5": 4.0,
+    "u": 1.65,
+    "o": 2.1,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 4,5 je viša od onoga što realno očekujemo, a to je tri do četiri asistencije, iz ovih razloga:",
+     "Ove sezone daje tri do četiri asistencije po utakmici; ispod 4,5 je ostao u 9 od 14 utakmica.",
+     "Nije glavni organizator; loptu kod Reala uglavnom vode Campazzo i Llull."
+    ],
+    "protiv": [
+     "Kod Reala ne igraju Theo Maledon i Alberto Abalde, pa ostaje više minuta i lopti za ostale.",
+     "Obe ekipe vole brz ritam, pa će biti više napada nego obično."
+    ]
+   },
+   {
+    "k": "facundo campazzo",
+    "ime": "Facundo Campazzo",
+    "tim": "MAD",
+    "pos": "G",
+    "s": "P",
+    "l": 10.5,
+    "strana": "u",
+    "pp": 0.512,
+    "neodl": true,
+    "pm": 0.506,
+    "fer": 0.5,
+    "mu": 10.21,
+    "q": [
+     4,
+     6,
+     10,
+     15,
+     21
+    ],
+    "min": 22.2,
+    "pros": 9.67,
+    "p5": 10.0,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje devet do deset poena po utakmici; ispod 10,5 je ostao u 5 od 9 utakmica.",
+     "Dolazi sa klupe i igra oko 20 minuta."
+    ],
+    "protiv": [
+     "Kod Reala ne igraju Theo Maledon i Alberto Abalde, pa ostaje više minuta i lopti za ostale.",
+     "Protiv Barselone bekovi postižu više nego protiv većine ekipa."
+    ]
+   },
+   {
+    "k": "facundo campazzo",
+    "ime": "Facundo Campazzo",
+    "tim": "MAD",
+    "pos": "G",
+    "s": "S",
+    "l": 2.5,
+    "strana": "u",
+    "pp": 0.579,
+    "neodl": false,
+    "pm": 0.351,
+    "fer": 0.473,
+    "mu": 2.17,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "min": 22.2,
+    "pros": 2.33,
+    "p5": 2.8,
+    "u": 1.75,
+    "o": 1.95,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 2,5 je viša od onoga što realno očekujemo, a to je oko dva skoka, iz ovih razloga:",
+     "Ove sezone daje dva do tri skoka po utakmici; ispod 2,5 je ostao u 5 od 9 utakmica.",
+     "Kao bek retko ide u skok; odbijene lopte kod Reala uglavnom hvataju Tavares i Feliz."
+    ],
+    "protiv": [
+     "Kod Reala ne igraju Theo Maledon i Alberto Abalde, pa ostaje više minuta i lopti za ostale."
+    ]
+   },
+   {
+    "k": "facundo campazzo",
+    "ime": "Facundo Campazzo",
+    "tim": "MAD",
+    "pos": "G",
+    "s": "A",
+    "l": 5.5,
+    "strana": "u",
+    "pp": 0.52,
+    "neodl": true,
+    "pm": 0.446,
+    "fer": 0.516,
+    "mu": 5.29,
+    "q": [
+     2,
+     4,
+     5,
+     7,
+     10
+    ],
+    "min": 22.2,
+    "pros": 4.89,
+    "p5": 5.8,
+    "u": 1.9,
+    "o": 1.8,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko pet asistencija po utakmici; ispod 5,5 je ostao u 6 od 9 utakmica.",
+     "Dolazi sa klupe i igra oko 20 minuta.",
+     "Barselona ne dozvoljava laku igru dodavanjem; protiv njih se deli malo asistencija."
+    ],
+    "protiv": [
+     "Kod Reala ne igraju Theo Maledon i Alberto Abalde, pa ostaje više minuta i lopti za ostale.",
+     "Prvi je organizator igre Reala: lopta je najčešće u njegovim rukama."
+    ]
+   },
+   {
+    "k": "walter tavares",
+    "ime": "Walter Tavares",
+    "tim": "MAD",
+    "pos": "C",
+    "s": "P",
+    "l": 9.5,
+    "strana": "u",
+    "pp": 0.524,
+    "neodl": true,
+    "pm": 0.408,
+    "fer": 0.525,
+    "mu": 9.05,
+    "q": [
+     3,
+     5,
+     9,
+     14,
+     19
+    ],
+    "min": 21.8,
+    "pros": 9.43,
+    "p5": 8.0,
+    "u": 2.02,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 9,5 je viša od onoga što realno očekujemo, a to je oko devet poena, iz ovih razloga:",
+     "Ove sezone daje devet do deset poena po utakmici; ispod 9,5 je ostao u 7 od 14 utakmica.",
+     "Barselona dobro brani centre."
+    ],
+    "protiv": [
+     "Kod Reala ne igraju Theo Maledon i Alberto Abalde, pa ostaje više minuta i lopti za ostale.",
+     "Vraća se Facundo Campazzo, koji je propustio poslednje tri utakmice. Ove sezone, kad je Campazzo igrao, Tavares je imao oko 21 minuta i 10,2 poena; bez njega oko 20 minuta i 8."
+    ]
+   },
+   {
+    "k": "walter tavares",
+    "ime": "Walter Tavares",
+    "tim": "MAD",
+    "pos": "C",
+    "s": "S",
+    "l": 6.5,
+    "strana": "o",
+    "pp": 0.526,
+    "neodl": true,
+    "pm": 0.442,
+    "fer": 0.582,
+    "mu": 6.78,
+    "q": [
+     3,
+     5,
+     7,
+     9,
+     12
+    ],
+    "min": 21.8,
+    "pros": 6.86,
+    "p5": 5.8,
+    "u": 2.2,
+    "o": 1.6,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Kod Reala ne igraju Theo Maledon i Alberto Abalde, pa ostaje više minuta i lopti za ostale.",
+     "Vraća se Facundo Campazzo, koji je propustio poslednje tri utakmice. Ove sezone, kad je Campazzo igrao, Tavares je imao oko 21 minuta i 7,4 skokova; bez njega oko 20 minuta i 5,8.",
+     "Ove sezone daje oko sedam skokova po utakmici i granicu od 6,5 prebacio je u 7 od 14 utakmica."
+    ],
+    "protiv": [
+     "Barselona dobro zatvara skok: protiv njih se hvata malo odbijenih lopti.",
+     "Kod kuće hvata manje skokova nego u gostima (oko šest skokova naspram sedam do osam skokova), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "timothe luwawu cabarrot",
+    "ime": "Timothe Luwawu-Cabarrot",
+    "tim": "MAD",
+    "pos": "F",
+    "s": "P",
+    "l": 11.5,
+    "strana": "u",
+    "pp": 0.536,
+    "neodl": false,
+    "pm": 0.491,
+    "fer": 0.472,
+    "mu": 10.78,
+    "q": [
+     4,
+     7,
+     11,
+     16,
+     22
+    ],
+    "min": 20.9,
+    "pros": 9.79,
+    "p5": 11.0,
+    "u": 1.81,
+    "o": 2.02,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 11,5 je viša od onoga što realno očekujemo, a to je oko 11 poena, iz ovih razloga:",
+     "Ove sezone daje oko deset poena po utakmici; ispod 11,5 je ostao u 9 od 14 utakmica.",
+     "Dolazi sa klupe i igra oko 19 minuta."
+    ],
+    "protiv": [
+     "Kod Reala ne igraju Theo Maledon i Alberto Abalde, pa ostaje više minuta i lopti za ostale.",
+     "Obe ekipe vole brz ritam, pa će biti više napada nego obično."
+    ]
+   },
+   {
+    "k": "chuma okeke",
+    "ime": "Chuma Okeke",
+    "tim": "MAD",
+    "pos": "C",
+    "s": "P",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.58,
+    "neodl": false,
+    "pm": 0.358,
+    "fer": 0.467,
+    "mu": 6.39,
+    "q": [
+     2,
+     3,
+     6,
+     10,
+     15
+    ],
+    "min": 19.0,
+    "pros": 7.15,
+    "p5": 7.0,
+    "u": 1.79,
+    "o": 2.04,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 7,5 je viša od onoga što realno očekujemo, a to je šest do sedam poena, iz ovih razloga:",
+     "Ove sezone daje oko sedam poena po utakmici; ispod 7,5 je ostao u 7 od 13 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Feliz i Luwawu-Cabarrot."
+    ],
+    "protiv": [
+     "Kod Reala ne igraju Theo Maledon i Alberto Abalde, pa ostaje više minuta i lopti za ostale.",
+     "Kod Barselone na njegovoj poziciji ne igra Josh Nebo, pa manje je onih koji ga čuvaju."
+    ]
+   },
+   {
+    "k": "chuma okeke",
+    "ime": "Chuma Okeke",
+    "tim": "MAD",
+    "pos": "C",
+    "s": "S",
+    "l": 3.5,
+    "strana": "o",
+    "pp": 0.565,
+    "neodl": false,
+    "pm": 0.525,
+    "fer": 0.601,
+    "mu": 3.96,
+    "q": [
+     1,
+     2,
+     4,
+     6,
+     8
+    ],
+    "min": 19.0,
+    "pros": 3.0,
+    "p5": 3.4,
+    "u": 2.3,
+    "o": 1.55,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 3,5 je niža od onoga što realno očekujemo, a to je oko četiri skoka, iz ovih razloga:",
+     "Kod Reala ne igraju Theo Maledon i Alberto Abalde, pa ostaje više minuta i lopti za ostale.",
+     "Kod Barselone na njegovoj poziciji ne igra Josh Nebo, pa manje je visokih koji se bore za skok."
+    ],
+    "protiv": [
+     "Ove sezone daje oko tri skoka po utakmici; ispod 3,5 je ostao u 8 od 13 utakmica.",
+     "Glavni skakač Reala je Tavares, pa za njega ostaje manje odbijenih lopti."
+    ]
+   },
+   {
+    "k": "jaime pradilla",
+    "ime": "Jaime Pradilla",
+    "tim": "MAD",
+    "pos": "F",
+    "s": "P",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.511,
+    "neodl": true,
+    "pm": 0.509,
+    "fer": 0.5,
+    "mu": 4.34,
+    "q": [
+     1,
+     2,
+     4,
+     8,
+     11
+    ],
+    "min": 16.4,
+    "pros": 4.71,
+    "p5": 4.2,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Feliz i Luwawu-Cabarrot."
+    ],
+    "protiv": [
+     "Kod Reala ne igraju Theo Maledon i Alberto Abalde, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje četiri do pet poena po utakmici i granicu od 4,5 prebacio je u 7 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "jaime pradilla",
+    "ime": "Jaime Pradilla",
+    "tim": "MAD",
+    "pos": "F",
+    "s": "S",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.554,
+    "neodl": false,
+    "pm": 0.449,
+    "fer": 0.465,
+    "mu": 3.21,
+    "q": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "min": 16.4,
+    "pros": 3.29,
+    "p5": 4.0,
+    "u": 1.75,
+    "o": 2,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Vraća se Facundo Campazzo, koji je propustio poslednje tri utakmice. Ove sezone, kad je Campazzo igrao, Pradilla je imao oko 13 minuta i 2,9 skoka; bez njega oko 18 minuta i 4.",
+     "Ove sezone daje tri do četiri skoka po utakmici; ispod 3,5 je ostao u 7 od 14 utakmica.",
+     "Glavni skakač Reala je Tavares, pa za njega ostaje manje odbijenih lopti."
+    ],
+    "protiv": [
+     "Kod Reala ne igraju Theo Maledon i Alberto Abalde, pa ostaje više minuta i lopti za ostale."
+    ]
+   },
+   {
+    "k": "gabriele procida",
+    "ime": "Gabriele Procida",
+    "tim": "MAD",
+    "pos": "F",
+    "s": "P",
+    "l": 5.5,
+    "strana": "u",
+    "pp": 0.526,
+    "neodl": true,
+    "pm": 0.46,
+    "fer": 0.5,
+    "mu": 5.15,
+    "q": [
+     1,
+     3,
+     5,
+     9,
+     13
+    ],
+    "min": 14.8,
+    "pros": 5.7,
+    "p5": 7.6,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 5,5 je viša od onoga što realno očekujemo, a to je oko pet poena, iz ovih razloga:",
+     "Vraća se Facundo Campazzo, koji je propustio poslednje tri utakmice. Ove sezone, kad je Campazzo igrao, Procida je imao oko 10 minuta i 3,8 poena; bez njega oko 17 minuta i 7,6.",
+     "Ove sezone daje pet do šest poena po utakmici; ispod 5,5 je ostao u 6 od 10 utakmica."
+    ],
+    "protiv": [
+     "Kod Reala ne igraju Theo Maledon i Alberto Abalde, pa ostaje više minuta i lopti za ostale.",
+     "Obe ekipe vole brz ritam, pa će biti više napada nego obično."
+    ]
+   },
+   {
+    "k": "damian jones",
+    "ime": "Damian Jones",
+    "tim": "MAD",
+    "pos": "C",
+    "s": "P",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.569,
+    "neodl": false,
+    "pm": 0.323,
+    "fer": 0.5,
+    "mu": 6.49,
+    "q": [
+     2,
+     3,
+     6,
+     11,
+     15
+    ],
+    "min": 14.3,
+    "pros": 7.21,
+    "p5": 7.8,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 7,5 je viša od onoga što realno očekujemo, a to je šest do sedam poena, iz ovih razloga:",
+     "Ove sezone daje oko sedam poena po utakmici; ispod 7,5 je ostao u 8 od 14 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Feliz i Luwawu-Cabarrot."
+    ],
+    "protiv": [
+     "Kod Reala ne igraju Theo Maledon i Alberto Abalde, pa ostaje više minuta i lopti za ostale.",
+     "Kod Barselone na njegovoj poziciji ne igra Josh Nebo, pa manje je onih koji ga čuvaju."
+    ]
+   },
+   {
+    "k": "joel parra",
+    "ime": "Joel Parra",
+    "tim": "BAR",
+    "pos": "F",
+    "s": "P",
+    "l": 7.5,
+    "strana": "o",
+    "pp": 0.513,
+    "neodl": true,
+    "pm": 0.569,
+    "fer": 0.51,
+    "mu": 7.61,
+    "q": [
+     2,
+     4,
+     8,
+     12,
+     17
+    ],
+    "min": 25.1,
+    "pros": 8.92,
+    "p5": 8.0,
+    "u": 1.97,
+    "o": 1.9,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko devet poena po utakmici i granicu od 7,5 prebacio je u 7 od 13 utakmica.",
+     "U poslednje tri utakmice: 11, 20 i 4 poena, više nego inače."
+    ],
+    "protiv": [
+     "U gostima postiže manje poena nego kod kuće (šest do sedam poena naspram 10 do 11 poena), a sada igra u gostima."
+    ]
+   },
+   {
+    "k": "joel parra",
+    "ime": "Joel Parra",
+    "tim": "BAR",
+    "pos": "F",
+    "s": "S",
+    "l": 3.5,
+    "strana": "o",
+    "pp": 0.536,
+    "neodl": false,
+    "pm": 0.579,
+    "fer": 0.537,
+    "mu": 3.76,
+    "q": [
+     1,
+     2,
+     4,
+     6,
+     8
+    ],
+    "min": 25.1,
+    "pros": 3.54,
+    "p5": 3.0,
+    "u": 2,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+     "Kod Reala na njegovoj poziciji ne igra Alberto Abalde, pa manje je visokih koji se bore za skok."
+    ],
+    "protiv": [
+     "Ove sezone daje tri do četiri skoka po utakmici; ispod 3,5 je ostao u 7 od 13 utakmica.",
+     "Real dobro zatvara skok: protiv njih se hvata malo odbijenih lopti."
+    ]
+   },
+   {
+    "k": "joel parra",
+    "ime": "Joel Parra",
+    "tim": "BAR",
+    "pos": "F",
+    "s": "A",
+    "l": 1.5,
+    "strana": "u",
+    "pp": 0.568,
+    "neodl": false,
+    "pm": 0.415,
+    "fer": 0.46,
+    "mu": 1.26,
+    "q": [
+     0,
+     0,
+     1,
+     2,
+     3
+    ],
+    "min": 25.1,
+    "pros": 1.31,
+    "p5": 1.2,
+    "u": 1.7,
+    "o": 2,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Ove sezone daje jedna do dve asistencije po utakmici; ispod 1,5 je ostao u 8 od 13 utakmica.",
+     "Nije glavni organizator; loptu kod Barselone uglavnom vode Robinson i Gibson."
+    ],
+    "protiv": [
+     "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+     "Protiv Reala lopta dobro kruži; dozvoljavaju dosta asistencija."
+    ]
+   },
+   {
+    "k": "tyrese martin",
+    "ime": "Tyrese Martin",
+    "tim": "BAR",
+    "pos": "F",
+    "s": "P",
+    "l": 8.5,
+    "strana": "u",
+    "pp": 0.502,
+    "neodl": true,
+    "pm": 0.539,
+    "fer": 0.5,
+    "mu": 8.38,
+    "q": [
+     3,
+     5,
+     8,
+     13,
+     18
+    ],
+    "min": 24.9,
+    "pros": 9.0,
+    "p5": 9.6,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [],
+    "protiv": [
+     "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko devet poena po utakmici i granicu od 8,5 prebacio je u 7 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "tyrese martin",
+    "ime": "Tyrese Martin",
+    "tim": "BAR",
+    "pos": "F",
+    "s": "S",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.507,
+    "neodl": true,
+    "pm": 0.45,
+    "fer": 0.532,
+    "mu": 4.47,
+    "q": [
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "min": 24.9,
+    "pros": 4.64,
+    "p5": 5.2,
+    "u": 1.98,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Real dobro zatvara skok: protiv njih se hvata malo odbijenih lopti."
+    ],
+    "protiv": [
+     "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje četiri do pet skokova po utakmici i granicu od 4,5 prebacio je u 8 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "justin robinson",
+    "ime": "Justin Robinson",
+    "tim": "BAR",
+    "pos": "G",
+    "s": "P",
+    "l": 15.5,
+    "strana": "u",
+    "pp": 0.506,
+    "neodl": true,
+    "pm": 0.493,
+    "fer": 0.514,
+    "mu": 15.24,
+    "q": [
+     7,
+     10,
+     15,
+     22,
+     28
+    ],
+    "min": 23.0,
+    "pros": 14.93,
+    "p5": 18.4,
+    "u": 1.99,
+    "o": 1.9,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko 15 poena po utakmici; ispod 15,5 je ostao u 8 od 14 utakmica."
+    ],
+    "protiv": [
+     "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+     "Jedna je od prvih opcija u napadu Barselone."
+    ]
+   },
+   {
+    "k": "justin robinson",
+    "ime": "Justin Robinson",
+    "tim": "BAR",
+    "pos": "G",
+    "s": "A",
+    "l": 4.5,
+    "strana": "o",
+    "pp": 0.528,
+    "neodl": true,
+    "pm": 0.517,
+    "fer": 0.553,
+    "mu": 4.62,
+    "q": [
+     2,
+     3,
+     5,
+     7,
+     9
+    ],
+    "min": 23.0,
+    "pros": 4.36,
+    "p5": 5.2,
+    "u": 2.1,
+    "o": 1.67,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+     "Prvi je organizator igre Barselone: lopta je najčešće u njegovim rukama.",
+     "U poslednje tri utakmice: 7, 9 i 3 asistencije, više nego inače."
+    ],
+    "protiv": [
+     "Ove sezone daje četiri do pet asistencija po utakmici; ispod 4,5 je ostao u 7 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "dario brizuela",
+    "ime": "Dario Brizuela",
+    "tim": "BAR",
+    "pos": "G",
+    "s": "P",
+    "l": 10.5,
+    "strana": "u",
+    "pp": 0.52,
+    "neodl": true,
+    "pm": 0.426,
+    "fer": 0.524,
+    "mu": 10.08,
+    "q": [
+     3,
+     6,
+     10,
+     15,
+     21
+    ],
+    "min": 20.1,
+    "pros": 9.46,
+    "p5": 11.6,
+    "u": 2.02,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 10,5 je viša od onoga što realno očekujemo, a to je oko deset poena, iz ovih razloga:",
+     "Ove sezone daje devet do deset poena po utakmici; ispod 10,5 je ostao u 8 od 13 utakmica.",
+     "Dolazi sa klupe i igra 19 do 20 minuta."
+    ],
+    "protiv": [
+     "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+     "Kod Reala na njegovoj poziciji ne igra Theo Maledon, pa manje je onih koji ga čuvaju."
+    ]
+   },
+   {
+    "k": "dario brizuela",
+    "ime": "Dario Brizuela",
+    "tim": "BAR",
+    "pos": "G",
+    "s": "S",
+    "l": 1.5,
+    "strana": "o",
+    "pp": 0.603,
+    "neodl": false,
+    "pm": 0.567,
+    "fer": 0.637,
+    "mu": 1.97,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "min": 20.1,
+    "pros": 2.31,
+    "p5": 3.4,
+    "u": 2.55,
+    "o": 1.45,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 1,5 je niža od onoga što realno očekujemo, a to je oko dva skoka, iz ovih razloga:",
+     "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje dva do tri skoka po utakmici i granicu od 1,5 prebacio je u 8 od 13 utakmica."
+    ],
+    "protiv": [
+     "Kao bek retko ide u skok; odbijene lopte kod Barselone uglavnom hvataju Martin i Evbuomwan.",
+     "Dolazi sa klupe i igra 19 do 20 minuta."
+    ]
+   },
+   {
+    "k": "dario brizuela",
+    "ime": "Dario Brizuela",
+    "tim": "BAR",
+    "pos": "G",
+    "s": "A",
+    "l": 2.5,
+    "strana": "u",
+    "pp": 0.513,
+    "neodl": true,
+    "pm": 0.451,
+    "fer": 0.523,
+    "mu": 2.4,
+    "q": [
+     0,
+     1,
+     2,
+     4,
+     5
+    ],
+    "min": 20.1,
+    "pros": 2.38,
+    "p5": 3.8,
+    "u": 1.95,
+    "o": 1.77,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje dve do tri asistencije po utakmici; ispod 2,5 je ostao u 8 od 13 utakmica.",
+     "Nije glavni organizator; loptu kod Barselone uglavnom vode Robinson i Gibson.",
+     "Dolazi sa klupe i igra 19 do 20 minuta."
+    ],
+    "protiv": [
+     "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+     "U poslednje tri utakmice: 9, 4 i 2 asistencije, više nego inače."
+    ]
+   },
+   {
+    "k": "olek balcerowski",
+    "ime": "Olek Balcerowski",
+    "tim": "BAR",
+    "pos": "C",
+    "s": "P",
+    "l": 8.5,
+    "strana": "u",
+    "pp": 0.526,
+    "neodl": true,
+    "pm": 0.403,
+    "fer": 0.525,
+    "mu": 8.04,
+    "q": [
+     2,
+     5,
+     8,
+     13,
+     18
+    ],
+    "min": 17.8,
+    "pros": 7.36,
+    "p5": 8.2,
+    "u": 2.02,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 8,5 je viša od onoga što realno očekujemo, a to je oko osam poena, iz ovih razloga:",
+     "Ove sezone daje sedam do osam poena po utakmici; ispod 8,5 je ostao u 8 od 14 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Robinson i Brizuela."
+    ],
+    "protiv": [
+     "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+     "U poslednje tri utakmice: 17, 11 i 6 poena, više nego inače."
+    ]
+   },
+   {
+    "k": "stanley umude",
+    "ime": "Stanley Umude",
+    "tim": "BAR",
+    "pos": "F",
+    "s": "P",
+    "l": 5.5,
+    "strana": "o",
+    "pp": 0.573,
+    "neodl": false,
+    "pm": 0.556,
+    "fer": 0.526,
+    "mu": 6.33,
+    "q": [
+     2,
+     3,
+     6,
+     10,
+     15
+    ],
+    "min": 17.0,
+    "pros": 6.07,
+    "p5": 8.2,
+    "u": 2.0,
+    "o": 1.8,
+    "knjiga": 1,
+    "pred": "o",
+    "za": [
+     "Granica od 5,5 je niža od onoga što realno očekujemo, a to je šest do sedam poena, iz ovih razloga:",
+     "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko šest poena po utakmici i granicu od 5,5 prebacio je u 9 od 14 utakmica."
+    ],
+    "protiv": [
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Robinson i Brizuela.",
+     "Dolazi sa klupe i igra oko 16 minuta."
+    ]
+   },
+   {
+    "k": "stanley umude",
+    "ime": "Stanley Umude",
+    "tim": "BAR",
+    "pos": "F",
+    "s": "S",
+    "l": 2.5,
+    "strana": "o",
+    "pp": 0.561,
+    "neodl": false,
+    "pm": 0.497,
+    "fer": 0.607,
+    "mu": 2.87,
+    "q": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "min": 17.0,
+    "pros": 2.43,
+    "p5": 3.2,
+    "u": 2.35,
+    "o": 1.55,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 2,5 je niža od onoga što realno očekujemo, a to je oko tri skoka, iz ovih razloga:",
+     "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+     "Kod Reala na njegovoj poziciji ne igra Alberto Abalde, pa manje je visokih koji se bore za skok."
+    ],
+    "protiv": [
+     "Ove sezone daje dva do tri skoka po utakmici; ispod 2,5 je ostao u 7 od 14 utakmica.",
+     "Glavni skakač Barselone je Martin, pa za njega ostaje manje odbijenih lopti."
+    ]
+   },
+   {
+    "k": "olivier nkamhoua",
+    "ime": "Olivier Nkamhoua",
+    "tim": "BAR",
+    "pos": "F",
+    "s": "P",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.52,
+    "neodl": true,
+    "pm": 0.439,
+    "fer": 0.518,
+    "mu": 4.25,
+    "q": [
+     1,
+     2,
+     4,
+     8,
+     11
+    ],
+    "min": 14.8,
+    "pros": 4.5,
+    "p5": 4.0,
+    "u": 2.01,
+    "o": 1.9,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Robinson i Brizuela.",
+     "Dolazi sa klupe i igra oko 14 minuta.",
+     "U poslednje tri utakmice: 5, 0 i 3 poena, manje nego inače."
+    ],
+    "protiv": [
+     "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+     "Kod Reala na njegovoj poziciji ne igra Alberto Abalde, pa manje je onih koji ga čuvaju."
+    ]
+   },
+   {
+    "k": "olivier nkamhoua",
+    "ime": "Olivier Nkamhoua",
+    "tim": "BAR",
+    "pos": "F",
+    "s": "S",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.542,
+    "neodl": false,
+    "pm": 0.327,
+    "fer": 0.537,
+    "mu": 3.27,
+    "q": [
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "min": 14.8,
+    "pros": 3.0,
+    "p5": 4.8,
+    "u": 2,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko tri skoka po utakmici; ispod 3,5 je ostao u 9 od 14 utakmica.",
+     "Glavni skakač Barselone je Martin, pa za njega ostaje manje odbijenih lopti.",
+     "Dolazi sa klupe i igra oko 14 minuta."
+    ],
+    "protiv": [
+     "Kod Barselone ne igra Josh Nebo, pa ostaje više minuta i lopti za ostale.",
+     "U poslednje tri utakmice: 8, 3 i 4 skoka, više nego inače."
+    ]
+   }
+  ],
+  "149": [
+   {
+    "k": "trent frazier",
+    "ime": "Trent Frazier",
+    "tim": "VIR",
+    "pos": "G",
+    "s": "P",
+    "l": 9.5,
+    "strana": "u",
+    "pp": 0.552,
+    "neodl": false,
+    "pm": 0.443,
+    "fer": 0.471,
+    "mu": 8.67,
+    "q": [
+     3,
+     5,
+     9,
+     13,
+     18
+    ],
+    "min": 23.1,
+    "pros": 9.5,
+    "p5": 10.8,
+    "u": 1.8,
+    "o": 2.02,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 9,5 je viša od onoga što realno očekujemo, a to je osam do devet poena, iz ovih razloga:",
+     "Virtus ima pojačanje na njegovoj poziciji (Achille Lonati) koje može da debituje; to može da mu uzme deo minuta.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Diarra i Carr."
+    ],
+    "protiv": [
+     "Kod Virtusa ne igra Bo Klintman, pa ostaje više minuta i lopti za ostale.",
+     "U poslednje tri utakmice: 10, 12 i 11 poena, više nego inače."
+    ]
+   },
+   {
+    "k": "trent frazier",
+    "ime": "Trent Frazier",
+    "tim": "VIR",
+    "pos": "G",
+    "s": "A",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.696,
+    "neodl": false,
+    "pm": 0.392,
+    "fer": 0.463,
+    "mu": 2.47,
+    "q": [
+     1,
+     1,
+     2,
+     4,
+     5
+    ],
+    "min": 23.1,
+    "pros": 3.21,
+    "p5": 4.6,
+    "u": 1.75,
+    "o": 2,
+    "knjiga": 4,
+    "pred": "u",
+    "za": [
+     "Granica od 3,5 je viša od onoga što realno očekujemo, a to je dve do tri asistencije, iz ovih razloga:",
+     "Ove sezone daje oko tri asistencije po utakmici; ispod 3,5 je ostao u 10 od 14 utakmica.",
+     "Virtus ima pojačanje na njegovoj poziciji (Achille Lonati) koje može da debituje; to može da mu uzme deo minuta."
+    ],
+    "protiv": [
+     "Kod Virtusa ne igra Bo Klintman, pa ostaje više minuta i lopti za ostale."
+    ]
+   },
+   {
+    "k": "wendell moore",
+    "ime": "Wendell Moore",
+    "tim": "VIR",
+    "pos": "G",
+    "s": "P",
+    "l": 9.5,
+    "strana": "u",
+    "pp": 0.544,
+    "neodl": false,
+    "pm": 0.469,
+    "fer": 0.471,
+    "mu": 8.75,
+    "q": [
+     3,
+     5,
+     9,
+     13,
+     19
+    ],
+    "min": 22.9,
+    "pros": 10.93,
+    "p5": 9.6,
+    "u": 1.8,
+    "o": 2.02,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 9,5 je viša od onoga što realno očekujemo, a to je oko devet poena, iz ovih razloga:",
+     "Virtus ima pojačanje na njegovoj poziciji (Achille Lonati) koje može da debituje; to može da mu uzme deo minuta.",
+     "Partizan dobro brani bekove; to je i jedna od najboljih odbrana u ligi."
+    ],
+    "protiv": [
+     "Kod Virtusa ne igra Bo Klintman, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko 11 poena po utakmici i granicu od 9,5 prebacio je u 9 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "wendell moore",
+    "ime": "Wendell Moore",
+    "tim": "VIR",
+    "pos": "G",
+    "s": "S",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.549,
+    "neodl": false,
+    "pm": 0.385,
+    "fer": 0.5,
+    "mu": 3.24,
+    "q": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "min": 22.9,
+    "pros": 4.43,
+    "p5": 4.4,
+    "u": 1.85,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Virtus ima pojačanje na njegovoj poziciji (Achille Lonati) koje može da debituje; to može da mu uzme deo minuta.",
+     "Kao bek retko ide u skok; odbijene lopte kod Virtusa uglavnom hvataju Diarra i Edwards."
+    ],
+    "protiv": [
+     "Kod Virtusa ne igra Bo Klintman, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje četiri do pet skokova po utakmici i granicu od 3,5 prebacio je u 9 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "marcus carr",
+    "ime": "Marcus Carr",
+    "tim": "VIR",
+    "pos": "G",
+    "s": "P",
+    "l": 10.5,
+    "strana": "u",
+    "pp": 0.531,
+    "neodl": false,
+    "pm": 0.444,
+    "fer": 0.5,
+    "mu": 9.92,
+    "q": [
+     4,
+     6,
+     10,
+     15,
+     20
+    ],
+    "min": 22.4,
+    "pros": 11.93,
+    "p5": 9.8,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 10,5 je viša od onoga što realno očekujemo, a to je oko deset poena, iz ovih razloga:",
+     "Virtus ima pojačanje na njegovoj poziciji (Achille Lonati) koje može da debituje; to može da mu uzme deo minuta.",
+     "Partizan dobro brani bekove; to je i jedna od najboljih odbrana u ligi."
+    ],
+    "protiv": [
+     "Kod Virtusa ne igra Bo Klintman, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko 12 poena po utakmici i granicu od 10,5 prebacio je u 9 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "marcus carr",
+    "ime": "Marcus Carr",
+    "tim": "VIR",
+    "pos": "G",
+    "s": "A",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.577,
+    "neodl": false,
+    "pm": 0.3,
+    "fer": 0.5,
+    "mu": 3.99,
+    "q": [
+     1,
+     3,
+     4,
+     6,
+     7
+    ],
+    "min": 22.4,
+    "pros": 4.86,
+    "p5": 4.4,
+    "u": 1.85,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 4,5 je viša od onoga što realno očekujemo, a to je oko četiri asistencije, iz ovih razloga:",
+     "Virtus ima pojačanje na njegovoj poziciji (Achille Lonati) koje može da debituje; to može da mu uzme deo minuta.",
+     "Partizan ne dozvoljava laku igru dodavanjem; protiv njih se deli malo asistencija."
+    ],
+    "protiv": [
+     "Kod Virtusa ne igra Bo Klintman, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko pet asistencija po utakmici i granicu od 4,5 prebacio je u 7 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "derrick alston",
+    "ime": "Derrick Alston Jr.",
+    "tim": "VIR",
+    "pos": "F",
+    "s": "P",
+    "l": 10.5,
+    "strana": "u",
+    "pp": 0.558,
+    "neodl": false,
+    "pm": 0.407,
+    "fer": 0.478,
+    "mu": 9.44,
+    "q": [
+     3,
+     6,
+     9,
+     15,
+     20
+    ],
+    "min": 21.7,
+    "pros": 11.86,
+    "p5": 8.0,
+    "u": 1.83,
+    "o": 2,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 10,5 je viša od onoga što realno očekujemo, a to je devet do deset poena, iz ovih razloga:",
+     "Partizan dobro brani krila; to je i jedna od najboljih odbrana u ligi.",
+     "U poslednje tri utakmice: 0, 8 i 15 poena, manje nego inače."
+    ],
+    "protiv": [
+     "Kod Virtusa ne igra Bo Klintman, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko 12 poena po utakmici i granicu od 10,5 prebacio je u 8 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "aliou diarra",
+    "ime": "Aliou Diarra",
+    "tim": "VIR",
+    "pos": "C",
+    "s": "P",
+    "l": 11.5,
+    "strana": "u",
+    "pp": 0.574,
+    "neodl": false,
+    "pm": 0.309,
+    "fer": 0.5,
+    "mu": 10.24,
+    "q": [
+     4,
+     6,
+     10,
+     15,
+     20
+    ],
+    "min": 20.0,
+    "pros": 12.14,
+    "p5": 13.2,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 11,5 je viša od onoga što realno očekujemo, a to je oko deset poena, iz ovih razloga:",
+     "Partizan dobro brani centre; to je i jedna od najboljih odbrana u ligi.",
+     "Dolazi sa klupe i igra 19 do 20 minuta."
+    ],
+    "protiv": [
+     "Kod Virtusa ne igra Bo Klintman, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko 12 poena po utakmici i granicu od 11,5 prebacio je u 8 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "aliou diarra",
+    "ime": "Aliou Diarra",
+    "tim": "VIR",
+    "pos": "C",
+    "s": "S",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.594,
+    "neodl": false,
+    "pm": 0.304,
+    "fer": 0.473,
+    "mu": 6.69,
+    "q": [
+     3,
+     5,
+     7,
+     9,
+     11
+    ],
+    "min": 20.0,
+    "pros": 7.29,
+    "p5": 7.8,
+    "u": 1.75,
+    "o": 1.95,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 7,5 je viša od onoga što realno očekujemo, a to je šest do sedam skokova, iz ovih razloga:",
+     "Ove sezone daje sedam do osam skokova po utakmici; ispod 7,5 je ostao u 8 od 14 utakmica.",
+     "Dolazi sa klupe i igra 19 do 20 minuta."
+    ],
+    "protiv": [
+     "Kod Virtusa ne igra Bo Klintman, pa ostaje više minuta i lopti za ostale.",
+     "Glavni je skakač Virtusa: niko u timu ne hvata više odbijenih lopti."
+    ]
+   },
+   {
+    "k": "rasheed bello",
+    "ime": "Rasheed Bello",
+    "tim": "VIR",
+    "pos": "G",
+    "s": "P",
+    "l": 6.5,
+    "strana": "u",
+    "pp": 0.553,
+    "neodl": false,
+    "pm": 0.428,
+    "fer": 0.475,
+    "mu": 5.82,
+    "q": [
+     1,
+     3,
+     6,
+     9,
+     14
+    ],
+    "min": 14.7,
+    "pros": 6.79,
+    "p5": 8.8,
+    "u": 1.82,
+    "o": 2.01,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 6,5 je viša od onoga što realno očekujemo, a to je oko šest poena, iz ovih razloga:",
+     "Virtus ima pojačanje na njegovoj poziciji (Achille Lonati) koje može da debituje; to može da mu uzme deo minuta.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Diarra i Carr."
+    ],
+    "protiv": [
+     "Kod Virtusa ne igra Bo Klintman, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko sedam poena po utakmici i granicu od 6,5 prebacio je u 7 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "rasheed bello",
+    "ime": "Rasheed Bello",
+    "tim": "VIR",
+    "pos": "G",
+    "s": "A",
+    "l": 2.5,
+    "strana": "u",
+    "pp": 0.579,
+    "neodl": false,
+    "pm": 0.294,
+    "fer": 0.5,
+    "mu": 2.14,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "min": 14.7,
+    "pros": 2.29,
+    "p5": 2.4,
+    "u": 1.85,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 2,5 je viša od onoga što realno očekujemo, a to je oko dve asistencije, iz ovih razloga:",
+     "Ove sezone daje dve do tri asistencije po utakmici; ispod 2,5 je ostao u 7 od 14 utakmica.",
+     "Virtus ima pojačanje na njegovoj poziciji (Achille Lonati) koje može da debituje; to može da mu uzme deo minuta."
+    ],
+    "protiv": [
+     "Kod Virtusa ne igra Bo Klintman, pa ostaje više minuta i lopti za ostale.",
+     "Kod kuće deli više asistencija nego u gostima (oko tri asistencije naspram jedna do dve asistencije), a sada igra kod kuće."
+    ]
+   },
+   {
+    "k": "mouhamet diouf",
+    "ime": "Mouhamet Diouf",
+    "tim": "VIR",
+    "pos": "C",
+    "s": "P",
+    "l": 6.5,
+    "strana": "u",
+    "pp": 0.586,
+    "neodl": false,
+    "pm": 0.34,
+    "fer": 0.467,
+    "mu": 5.41,
+    "q": [
+     1,
+     3,
+     5,
+     9,
+     13
+    ],
+    "min": 13.6,
+    "pros": 6.0,
+    "p5": 8.6,
+    "u": 1.79,
+    "o": 2.04,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 6,5 je viša od onoga što realno očekujemo, a to je pet do šest poena, iz ovih razloga:",
+     "Ove sezone daje oko šest poena po utakmici; ispod 6,5 je ostao u 9 od 14 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Diarra i Carr."
+    ],
+    "protiv": [
+     "Kod Virtusa ne igra Bo Klintman, pa ostaje više minuta i lopti za ostale.",
+     "U poslednje tri utakmice: 15, 5 i 10 poena, više nego inače."
+    ]
+   },
+   {
+    "k": "mouhamet diouf",
+    "ime": "Mouhamet Diouf",
+    "tim": "VIR",
+    "pos": "C",
+    "s": "S",
+    "l": 3.5,
+    "strana": "o",
+    "pp": 0.545,
+    "neodl": false,
+    "pm": 0.399,
+    "fer": 0.626,
+    "mu": 3.82,
+    "q": [
+     1,
+     2,
+     4,
+     6,
+     7
+    ],
+    "min": 13.6,
+    "pros": 3.5,
+    "p5": 3.8,
+    "u": 2.45,
+    "o": 1.47,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 3,5 je niža od onoga što realno očekujemo, a to je oko četiri skoka, iz ovih razloga:",
+     "Kod Virtusa ne igra Bo Klintman, pa ostaje više minuta i lopti za ostale.",
+     "U poslednje tri utakmice: 7, 3 i 5 skokova, više nego inače."
+    ],
+    "protiv": [
+     "Glavni skakač Virtusa je Diarra, pa za njega ostaje manje odbijenih lopti."
+    ]
+   },
+   {
+    "k": "carlik jones",
+    "ime": "Carlik Jones",
+    "tim": "PAR",
+    "pos": "G",
+    "s": "P",
+    "l": 16.5,
+    "strana": "u",
+    "pp": 0.518,
+    "neodl": true,
+    "pm": 0.485,
+    "fer": 0.5,
+    "mu": 15.99,
+    "q": [
+     7,
+     11,
+     16,
+     22,
+     29
+    ],
+    "min": 30.2,
+    "pros": 15.36,
+    "p5": 17.2,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 16,5 je viša od onoga što realno očekujemo, a to je oko 16 poena, iz ovih razloga:",
+     "Vraća se Ethan Thompson, koji je propustio poslednje tri utakmice. Ove sezone, kad je Thompson igrao, Jones je imao oko 27 minuta i 13,8 poena; bez njega oko 32 minuta i 21.",
+     "Ove sezone daje 15 do 16 poena po utakmici; ispod 16,5 je ostao u 7 od 14 utakmica."
+    ],
+    "protiv": [
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "Otkad se vratio Hayes (2 utakmice), igra oko 32 minuta i daje 21 poen po utakmici, naspram 14,4 ranije; procena to uzima u obzir."
+    ]
+   },
+   {
+    "k": "carlik jones",
+    "ime": "Carlik Jones",
+    "tim": "PAR",
+    "pos": "G",
+    "s": "S",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.623,
+    "neodl": false,
+    "pm": 0.459,
+    "fer": 0.362,
+    "mu": 2.85,
+    "q": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "min": 30.2,
+    "pros": 3.07,
+    "p5": 3.2,
+    "u": 1.45,
+    "o": 2.55,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 3,5 je viša od onoga što realno očekujemo, a to je oko tri skoka, iz ovih razloga:",
+     "Ove sezone daje oko tri skoka po utakmici; ispod 3,5 je ostao u 7 od 14 utakmica.",
+     "Kao bek retko ide u skok; odbijene lopte kod Partizana uglavnom hvataju Hayes i Franks."
+    ],
+    "protiv": [
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "Otkad se vratio Hayes (2 utakmice), igra oko 32 minuta i daje 4 skoka po utakmici, naspram 2,9 ranije; procena to uzima u obzir."
+    ]
+   },
+   {
+    "k": "carlik jones",
+    "ime": "Carlik Jones",
+    "tim": "PAR",
+    "pos": "G",
+    "s": "A",
+    "l": 5.5,
+    "strana": "u",
+    "pp": 0.542,
+    "neodl": false,
+    "pm": 0.378,
+    "fer": 0.513,
+    "mu": 5.15,
+    "q": [
+     2,
+     3,
+     5,
+     7,
+     9
+    ],
+    "min": 30.2,
+    "pros": 5.79,
+    "p5": 5.6,
+    "u": 1.9,
+    "o": 1.8,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 5,5 je viša od onoga što realno očekujemo, a to je oko pet asistencija, iz ovih razloga:",
+     "Otkad se vratio Hayes (2 utakmice), igra oko 32 minuta i daje 5 asistencija po utakmici, naspram 5,9 ranije; procena to uzima u obzir.",
+     "Ove sezone daje oko šest asistencija po utakmici; ispod 5,5 je ostao u 8 od 14 utakmica."
+    ],
+    "protiv": [
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "Vraća se Ethan Thompson, koji je propustio poslednje tri utakmice. Ove sezone, kad je Thompson igrao, Jones je imao oko 27 minuta i 6 asistencija; bez njega oko 32 minuta i 5."
+    ]
+   },
+   {
+    "k": "alessandro pajola",
+    "ime": "Alessandro Pajola",
+    "tim": "PAR",
+    "pos": "G",
+    "s": "P",
+    "l": 4.5,
+    "strana": "o",
+    "pp": 0.536,
+    "neodl": false,
+    "pm": 0.662,
+    "fer": 0.5,
+    "mu": 4.83,
+    "q": [
+     1,
+     2,
+     5,
+     8,
+     12
+    ],
+    "min": 23.6,
+    "pros": 5.36,
+    "p5": 7.8,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 4,5 je niža od onoga što realno očekujemo, a to je oko pet poena, iz ovih razloga:",
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "Otkad se vratio Hayes (2 utakmice), igra oko 26 minuta i daje 11 poena po utakmici, naspram 4,4 ranije; procena to uzima u obzir."
+    ],
+    "protiv": [
+     "Vraća se Ethan Thompson, koji je propustio poslednje tri utakmice. Ove sezone, kad je Thompson igrao, Pajola je imao oko 20 minuta i 4,5 poena; bez njega oko 25 minuta i 8,3.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Jones i Jekiri."
+    ]
+   },
+   {
+    "k": "alessandro pajola",
+    "ime": "Alessandro Pajola",
+    "tim": "PAR",
+    "pos": "G",
+    "s": "A",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.688,
+    "neodl": false,
+    "pm": 0.42,
+    "fer": 0.425,
+    "mu": 3.28,
+    "q": [
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "min": 23.6,
+    "pros": 4.07,
+    "p5": 4.2,
+    "u": 1.6,
+    "o": 2.2,
+    "knjiga": 4,
+    "pred": "u",
+    "za": [
+     "Granica od 4,5 je viša od onoga što realno očekujemo, a to je tri do četiri asistencije, iz ovih razloga:",
+     "Ove sezone daje oko četiri asistencije po utakmici; ispod 4,5 je ostao u 8 od 14 utakmica.",
+     "Nije glavni organizator; loptu kod Partizana uglavnom vode Jones i Vildoza."
+    ],
+    "protiv": [
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "Otkad se vratio Hayes (2 utakmice), igra oko 26 minuta i daje 5 asistencija po utakmici, naspram 3,9 ranije; procena to uzima u obzir."
+    ]
+   },
+   {
+    "k": "robert franks",
+    "ime": "Robert Franks",
+    "tim": "PAR",
+    "pos": "F",
+    "s": "P",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.551,
+    "neodl": false,
+    "pm": 0.453,
+    "fer": 0.467,
+    "mu": 6.75,
+    "q": [
+     2,
+     4,
+     7,
+     11,
+     16
+    ],
+    "min": 22.3,
+    "pros": 7.29,
+    "p5": 8.0,
+    "u": 1.79,
+    "o": 2.04,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 7,5 je viša od onoga što realno očekujemo, a to je oko sedam poena, iz ovih razloga:",
+     "Otkad se vratio Hayes (2 utakmice), igra oko 23 minuta i daje 6 poena po utakmici, naspram 7,8 ranije; procena to uzima u obzir.",
+     "Vraća se Kevarrius Hayes, koji je propustio poslednje 1 utakmice. Ove sezone, kad je Hayes igrao, Franks je imao oko 21 minuta i 5,8 poena; bez njega oko 19 minuta i 9,3."
+    ],
+    "protiv": [
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "Kod Virtusa na njegovoj poziciji ne igra Bo Klintman, pa manje je onih koji ga čuvaju."
+    ]
+   },
+   {
+    "k": "kevarrius hayes",
+    "ime": "Kevarrius Hayes",
+    "tim": "PAR",
+    "pos": "C",
+    "s": "P",
+    "l": 9.5,
+    "strana": "u",
+    "pp": 0.569,
+    "neodl": false,
+    "pm": 0.371,
+    "fer": 0.478,
+    "mu": 8.39,
+    "q": [
+     3,
+     5,
+     8,
+     13,
+     18
+    ],
+    "min": 21.4,
+    "pros": 9.45,
+    "p5": 11.6,
+    "u": 1.83,
+    "o": 2,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 9,5 je viša od onoga što realno očekujemo, a to je osam do devet poena: u gostima postiže manje."
+    ],
+    "protiv": [
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje devet do deset poena po utakmici i granicu od 9,5 prebacio je u 6 od 11 utakmica."
+    ]
+   },
+   {
+    "k": "kevarrius hayes",
+    "ime": "Kevarrius Hayes",
+    "tim": "PAR",
+    "pos": "C",
+    "s": "S",
+    "l": 4.5,
+    "strana": "o",
+    "pp": 0.536,
+    "neodl": false,
+    "pm": 0.481,
+    "fer": 0.579,
+    "mu": 4.79,
+    "q": [
+     2,
+     3,
+     5,
+     7,
+     9
+    ],
+    "min": 21.4,
+    "pros": 4.55,
+    "p5": 6.4,
+    "u": 2.2,
+    "o": 1.6,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "Glavni je skakač Partizana: niko u timu ne hvata više odbijenih lopti.",
+     "Protiv Virtusa se skače: dozvoljavaju dosta odbijenih lopti."
+    ],
+    "protiv": [
+     "Ove sezone daje četiri do pet skokova po utakmici; ispod 4,5 je ostao u 7 od 11 utakmica."
+    ]
+   },
+   {
+    "k": "ethan thompson",
+    "ime": "Ethan Thompson",
+    "tim": "PAR",
+    "pos": "F",
+    "s": "P",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.511,
+    "neodl": true,
+    "pm": 0.494,
+    "fer": 0.507,
+    "mu": 7.25,
+    "q": [
+     2,
+     4,
+     7,
+     12,
+     17
+    ],
+    "min": 20.1,
+    "pros": 8.27,
+    "p5": 10.0,
+    "u": 1.95,
+    "o": 1.9,
+    "knjiga": 2,
+    "pred": null,
+    "za": [
+     "Ove sezone daje osam do devet poena po utakmici; ispod 7,5 je ostao u 6 od 11 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Jones i Jekiri.",
+     "Minutaža mu dosta varira od utakmice do utakmice, pa je teško računati na veliki učinak."
+    ],
+    "protiv": [
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "U poslednje tri utakmice: 15, 16 i 4 poena, više nego inače."
+    ]
+   },
+   {
+    "k": "ethan thompson",
+    "ime": "Ethan Thompson",
+    "tim": "PAR",
+    "pos": "F",
+    "s": "S",
+    "l": 2.5,
+    "strana": "o",
+    "pp": 0.514,
+    "neodl": true,
+    "pm": 0.552,
+    "fer": 0.517,
+    "mu": 2.6,
+    "q": [
+     0,
+     1,
+     3,
+     4,
+     6
+    ],
+    "min": 20.1,
+    "pros": 2.64,
+    "p5": 3.2,
+    "u": 1.92,
+    "o": 1.8,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "U poslednje tri utakmice: 6, 4 i 1 skok, više nego inače.",
+     "Protiv Virtusa se skače: dozvoljavaju dosta odbijenih lopti."
+    ],
+    "protiv": [
+     "Ove sezone daje dva do tri skoka po utakmici; ispod 2,5 je ostao u 7 od 11 utakmica.",
+     "Glavni skakač Partizana je Hayes, pa za njega ostaje manje odbijenih lopti."
+    ]
+   },
+   {
+    "k": "ethan thompson",
+    "ime": "Ethan Thompson",
+    "tim": "PAR",
+    "pos": "F",
+    "s": "A",
+    "l": 1.5,
+    "strana": "u",
+    "pp": 0.514,
+    "neodl": true,
+    "pm": 0.437,
+    "fer": 0.527,
+    "mu": 1.42,
+    "q": [
+     0,
+     1,
+     1,
+     3,
+     4
+    ],
+    "min": 20.1,
+    "pros": 1.73,
+    "p5": 2.0,
+    "u": 1.95,
+    "o": 1.75,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Ove sezone daje jedna do dve asistencije po utakmici; ispod 1,5 je ostao u 6 od 11 utakmica.",
+     "Nije glavni organizator; loptu kod Partizana uglavnom vode Jones i Pajola.",
+     "Minutaža mu dosta varira od utakmice do utakmice, pa je teško računati na veliki učinak."
+    ],
+    "protiv": [
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "Protiv Virtusa lopta dobro kruži; dozvoljavaju dosta asistencija."
+    ]
+   },
+   {
+    "k": "nikola tanaskovic",
+    "ime": "Nikola Tanaskovic",
+    "tim": "PAR",
+    "pos": "C",
+    "s": "P",
+    "l": 5.5,
+    "strana": "o",
+    "pp": 0.512,
+    "neodl": true,
+    "pm": 0.586,
+    "fer": 0.5,
+    "mu": 5.57,
+    "q": [
+     1,
+     3,
+     6,
+     9,
+     14
+    ],
+    "min": 20.0,
+    "pros": 7.64,
+    "p5": 8.0,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "Vraća se Ethan Thompson, koji je propustio poslednje tri utakmice. Ove sezone, kad je Thompson igrao, Tanaskovic je imao oko 20 minuta i 8,4 poena; bez njega oko 19 minuta i 5.",
+     "Ove sezone daje sedam do osam poena po utakmici i granicu od 5,5 prebacio je u 10 od 14 utakmica."
+    ],
+    "protiv": [
+     "Otkad se vratio Hayes (2 utakmice), igra oko 19 minuta i daje 6,5 poena po utakmici, naspram 7,8 ranije; procena to uzima u obzir.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Jones i Jekiri."
+    ]
+   },
+   {
+    "k": "nikola tanaskovic",
+    "ime": "Nikola Tanaskovic",
+    "tim": "PAR",
+    "pos": "C",
+    "s": "S",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.546,
+    "neodl": false,
+    "pm": 0.565,
+    "fer": 0.427,
+    "mu": 3.23,
+    "q": [
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "min": 20.0,
+    "pros": 3.86,
+    "p5": 4.2,
+    "u": 1.6,
+    "o": 2.15,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Otkad se vratio Hayes (2 utakmice), igra oko 19 minuta i daje 2,5 skoka po utakmici, naspram 4,1 ranije; procena to uzima u obzir.",
+     "Vraća se Kevarrius Hayes, koji je propustio poslednje 1 utakmice. Ove sezone, kad je Hayes igrao, Tanaskovic je imao oko 18 minuta i 3,5 skoka; bez njega oko 25 minuta i 5,3.",
+     "U gostima hvata manje skokova nego kod kuće (oko tri skoka naspram četiri do pet skokova), a sada igra u gostima."
+    ],
+    "protiv": [
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko četiri skoka po utakmici i granicu od 3,5 prebacio je u 9 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "vanja marinkovic",
+    "ime": "Vanja Marinkovic",
+    "tim": "PAR",
+    "pos": "F",
+    "s": "P",
+    "l": 5.5,
+    "strana": "u",
+    "pp": 0.519,
+    "neodl": true,
+    "pm": 0.437,
+    "fer": 0.52,
+    "mu": 5.22,
+    "q": [
+     1,
+     3,
+     5,
+     9,
+     13
+    ],
+    "min": 19.7,
+    "pros": 6.4,
+    "p5": 6.4,
+    "u": 2,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Otkad se vratio Hayes (2 utakmice), igra oko 17 minuta i daje 3,5 poena po utakmici, naspram 8,3 ranije; procena to uzima u obzir.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Jones i Jekiri."
+    ],
+    "protiv": [
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje šest do sedam poena po utakmici i granicu od 5,5 prebacio je u 3 od 5 utakmica."
+    ]
+   },
+   {
+    "k": "tonye jekiri",
+    "ime": "Tonye Jekiri",
+    "tim": "PAR",
+    "pos": "C",
+    "s": "P",
+    "l": 8.5,
+    "strana": "u",
+    "pp": 0.548,
+    "neodl": false,
+    "pm": 0.389,
+    "fer": 0.5,
+    "mu": 7.74,
+    "q": [
+     2,
+     4,
+     8,
+     12,
+     17
+    ],
+    "min": 18.3,
+    "pros": 10.5,
+    "p5": 9.2,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 8,5 je viša od onoga što realno očekujemo, a to je sedam do osam poena: otkad se vratio Hayes, manje učestvuje."
+    ],
+    "protiv": [
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "Vraća se Ethan Thompson, koji je propustio poslednje tri utakmice. Ove sezone, kad je Thompson igrao, Jekiri je imao oko 18 minuta i 11,1 poena; bez njega oko 19 minuta i 9."
+    ]
+   },
+   {
+    "k": "tonye jekiri",
+    "ime": "Tonye Jekiri",
+    "tim": "PAR",
+    "pos": "C",
+    "s": "S",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.544,
+    "neodl": false,
+    "pm": 0.483,
+    "fer": 0.464,
+    "mu": 4.2,
+    "q": [
+     1,
+     3,
+     4,
+     6,
+     8
+    ],
+    "min": 18.3,
+    "pros": 4.2,
+    "p5": 4.0,
+    "u": 1.75,
+    "o": 2.05,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko četiri skoka po utakmici; ispod 4,5 je ostao u 5 od 10 utakmica."
+    ],
+    "protiv": [
+     "Kod Partizana ne igra Lamar Stevens, pa ostaje više minuta i lopti za ostale.",
+     "Protiv Virtusa se skače: dozvoljavaju dosta odbijenih lopti."
+    ]
+   }
+  ],
+  "148": [
+   {
+    "k": "zacharie perrin",
+    "ime": "Zacharie Perrin",
+    "tim": "BAS",
+    "pos": "F",
+    "s": "P",
+    "l": 8.5,
+    "strana": "o",
+    "pp": 0.503,
+    "neodl": true,
+    "pm": 0.554,
+    "fer": 0.501,
+    "mu": 8.45,
+    "q": [
+     2,
+     5,
+     8,
+     14,
+     19
+    ],
+    "min": 25.2,
+    "pros": 11.0,
+    "p5": 11.0,
+    "u": 1.93,
+    "o": 1.91,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Kod Baskonije ne igra Rodions Kurucs, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko 11 poena po utakmici i granicu od 8,5 prebacio je u 1 od 1 utakmice.",
+     "Protiv Makabija krila postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
+    ],
+    "protiv": [
+     "Na raspolaganju je ponovo i Rolands Smits, pa minuti na njegovoj poziciji mogu da budu podeljeni.",
+     "Minutaža mu dosta varira od utakmice do utakmice, pa je teško računati na veliki učinak."
+    ]
+   },
+   {
+    "k": "kobi simmons",
+    "ime": "Kobi Simmons",
+    "tim": "BAS",
+    "pos": "G",
+    "s": "P",
+    "l": 10.5,
+    "strana": "u",
+    "pp": 0.515,
+    "neodl": true,
+    "pm": 0.494,
+    "fer": 0.501,
+    "mu": 10.17,
+    "q": [
+     4,
+     6,
+     10,
+     15,
+     21
+    ],
+    "min": 23.7,
+    "pros": 8.69,
+    "p5": 10.4,
+    "u": 1.93,
+    "o": 1.91,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 10,5 je viša od onoga što realno očekujemo, a to je oko deset poena: češće ostaje ispod nego preko ove granice."
+    ],
+    "protiv": [
+     "Kod Baskonije ne igra Rodions Kurucs, pa ostaje više minuta i lopti za ostale.",
+     "Otkad se vratio Kamenjas, Perrin i Smits (1 utakmice), igra oko 25 minuta i daje 12 poena po utakmici, naspram 8,4 ranije; procena to uzima u obzir."
+    ]
+   },
+   {
+    "k": "kobi simmons",
+    "ime": "Kobi Simmons",
+    "tim": "BAS",
+    "pos": "G",
+    "s": "S",
+    "l": 1.5,
+    "strana": "o",
+    "pp": 0.593,
+    "neodl": false,
+    "pm": 0.532,
+    "fer": 0.637,
+    "mu": 1.91,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "min": 23.7,
+    "pros": 2.31,
+    "p5": 2.4,
+    "u": 2.55,
+    "o": 1.45,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 1,5 je niža od onoga što realno očekujemo, a to je oko dva skoka, iz ovih razloga:",
+     "Kod Baskonije ne igra Rodions Kurucs, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje dva do tri skoka po utakmici i granicu od 1,5 prebacio je u 10 od 13 utakmica."
+    ],
+    "protiv": [
+     "Kao bek retko ide u skok; odbijene lopte kod Baskonije uglavnom hvataju Kamenjas i Santos.",
+     "Makabi dobro zatvara skok: protiv njih se hvata malo odbijenih lopti."
+    ]
+   },
+   {
+    "k": "kobi simmons",
+    "ime": "Kobi Simmons",
+    "tim": "BAS",
+    "pos": "G",
+    "s": "A",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.557,
+    "neodl": false,
+    "pm": 0.359,
+    "fer": 0.501,
+    "mu": 4.11,
+    "q": [
+     1,
+     3,
+     4,
+     6,
+     8
+    ],
+    "min": 23.7,
+    "pros": 3.46,
+    "p5": 4.8,
+    "u": 1.85,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 4,5 je viša od onoga što realno očekujemo, a to je oko četiri asistencije, iz ovih razloga:",
+     "Vraća se Marcio Santos, koji je propustio poslednje tri utakmice. Ove sezone, kad je Santos igrao, Simmons je imao oko 23 minuta i 2,3 asistencije; bez njega oko 22 minuta i 4,4.",
+     "Ove sezone daje tri do četiri asistencije po utakmici; ispod 4,5 je ostao u 8 od 13 utakmica."
+    ],
+    "protiv": [
+     "Kod Baskonije ne igra Rodions Kurucs, pa ostaje više minuta i lopti za ostale.",
+     "Otkad se vratio Kamenjas, Perrin i Smits (1 utakmice), igra oko 25 minuta i daje 4 asistencije po utakmici, naspram 3,4 ranije; procena to uzima u obzir."
+    ]
+   },
+   {
+    "k": "aj lawson",
+    "ime": "A.J. Lawson",
+    "tim": "BAS",
+    "pos": "F",
+    "s": "P",
+    "l": 10.5,
+    "strana": "u",
+    "pp": 0.587,
+    "neodl": false,
+    "pm": 0.313,
+    "fer": 0.479,
+    "mu": 9.04,
+    "q": [
+     3,
+     5,
+     9,
+     14,
+     19
+    ],
+    "min": 23.5,
+    "pros": 10.57,
+    "p5": 6.4,
+    "u": 1.84,
+    "o": 1.99,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 10,5 je viša od onoga što realno očekujemo, a to je oko devet poena, iz ovih razloga:",
+     "Otkad se vratio Kamenjas, Perrin i Smits (1 utakmice), igra oko 19 minuta i daje 5 poena po utakmici, naspram 11 ranije; procena to uzima u obzir.",
+     "Ove sezone daje 10 do 11 poena po utakmici; ispod 10,5 je ostao u 8 od 14 utakmica."
+    ],
+    "protiv": [
+     "Kod Baskonije ne igra Rodions Kurucs, pa ostaje više minuta i lopti za ostale.",
+     "Vraća se Marcio Santos, koji je propustio poslednje tri utakmice. Ove sezone, kad je Santos igrao, Lawson je imao oko 24 minuta i 11,9 poena; bez njega oko 23 minuta i 9,3."
+    ]
+   },
+   {
+    "k": "aj lawson",
+    "ime": "A.J. Lawson",
+    "tim": "BAS",
+    "pos": "F",
+    "s": "A",
+    "l": 1.5,
+    "strana": "o",
+    "pp": 0.523,
+    "neodl": true,
+    "pm": 0.428,
+    "fer": 0.583,
+    "mu": 1.55,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "min": 23.5,
+    "pros": 1.86,
+    "p5": 1.4,
+    "u": 2.2,
+    "o": 1.58,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Kod Baskonije ne igra Rodions Kurucs, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko dve asistencije po utakmici i granicu od 1,5 prebacio je u 10 od 14 utakmica.",
+     "Protiv Makabija lopta dobro kruži; dozvoljavaju dosta asistencija."
+    ],
+    "protiv": [
+     "Otkad se vratio Kamenjas, Perrin i Smits (1 utakmice), igra oko 19 minuta i daje 1 asistencija po utakmici, naspram 1,9 ranije; procena to uzima u obzir.",
+     "Nije glavni organizator; loptu kod Baskonije uglavnom vode Baugh i Simmons."
+    ]
+   },
+   {
+    "k": "dj stewart",
+    "ime": "Dj Stewart",
+    "tim": "BAS",
+    "pos": "F",
+    "s": "P",
+    "l": 9.5,
+    "strana": "u",
+    "pp": 0.52,
+    "neodl": true,
+    "pm": 0.475,
+    "fer": 0.502,
+    "mu": 9.09,
+    "q": [
+     3,
+     5,
+     9,
+     14,
+     20
+    ],
+    "min": 22.8,
+    "pros": 9.43,
+    "p5": 11.4,
+    "u": 1.93,
+    "o": 1.91,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 9,5 je viša od onoga što realno očekujemo, a to je oko devet poena, iz ovih razloga:",
+     "Otkad se vratio Kamenjas, Perrin i Smits (1 utakmice), igra oko 15 minuta i daje 7 poena po utakmici, naspram 9,6 ranije; procena to uzima u obzir.",
+     "Vraća se Marcio Santos, koji je propustio poslednje tri utakmice. Ove sezone, kad je Santos igrao, Stewart je imao oko 23 minuta i 7,6 poena; bez njega oko 24 minuta i 11,3."
+    ],
+    "protiv": [
+     "Kod Baskonije ne igra Rodions Kurucs, pa ostaje više minuta i lopti za ostale.",
+     "Protiv Makabija krila postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
+    ]
+   },
+   {
+    "k": "dj stewart",
+    "ime": "Dj Stewart",
+    "tim": "BAS",
+    "pos": "F",
+    "s": "S",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.511,
+    "neodl": true,
+    "pm": 0.512,
+    "fer": 0.5,
+    "mu": 3.45,
+    "q": [
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "min": 22.8,
+    "pros": 2.57,
+    "p5": 4.2,
+    "u": 1.85,
+    "o": 1.85,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Vraća se Marcio Santos, koji je propustio poslednje tri utakmice. Ove sezone, kad je Santos igrao, Stewart je imao oko 23 minuta i 1,7 skoka; bez njega oko 24 minuta i 3,4.",
+     "Ove sezone daje dva do tri skoka po utakmici; ispod 3,5 je ostao u 11 od 14 utakmica.",
+     "Glavni skakač Baskonije je Kamenjas, pa za njega ostaje manje odbijenih lopti."
+    ],
+    "protiv": [
+     "Kod Baskonije ne igra Rodions Kurucs, pa ostaje više minuta i lopti za ostale.",
+     "Otkad se vratio Kamenjas, Perrin i Smits (1 utakmice), igra oko 15 minuta i daje 3 skoka po utakmici, naspram 2,5 ranije; procena to uzima u obzir."
+    ]
+   },
+   {
+    "k": "dj stewart",
+    "ime": "Dj Stewart",
+    "tim": "BAS",
+    "pos": "F",
+    "s": "A",
+    "l": 1.5,
+    "strana": "u",
+    "pp": 0.537,
+    "neodl": false,
+    "pm": 0.363,
+    "fer": 0.527,
+    "mu": 1.35,
+    "q": [
+     0,
+     1,
+     1,
+     2,
+     3
+    ],
+    "min": 22.8,
+    "pros": 1.14,
+    "p5": 1.0,
+    "u": 1.95,
+    "o": 1.75,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Otkad se vratio Kamenjas, Perrin i Smits (1 utakmice), igra oko 15 minuta i daje 0 asistencija po utakmici, naspram 1,2 ranije; procena to uzima u obzir.",
+     "Ove sezone daje oko jedne asistencije po utakmici; ispod 1,5 je ostao u 9 od 14 utakmica.",
+     "Nije glavni organizator; loptu kod Baskonije uglavnom vode Baugh i Simmons."
+    ],
+    "protiv": [
+     "Kod Baskonije ne igra Rodions Kurucs, pa ostaje više minuta i lopti za ostale.",
+     "Protiv Makabija lopta dobro kruži; dozvoljavaju dosta asistencija."
+    ]
+   },
+   {
+    "k": "kenan kamenjas",
+    "ime": "Kenan Kamenjas",
+    "tim": "BAS",
+    "pos": "C",
+    "s": "P",
+    "l": 8.5,
+    "strana": "u",
+    "pp": 0.538,
+    "neodl": false,
+    "pm": 0.419,
+    "fer": 0.501,
+    "mu": 7.86,
+    "q": [
+     2,
+     4,
+     8,
+     12,
+     18
+    ],
+    "min": 20.4,
+    "pros": 12.0,
+    "p5": 12.0,
+    "u": 1.93,
+    "o": 1.91,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 8,5 je viša od onoga što realno očekujemo, a to je oko osam poena, iz ovih razloga:",
+     "Makabi dobro brani centre.",
+     "Na raspolaganju je ponovo i Marcio Santos, pa minuti na njegovoj poziciji mogu da budu podeljeni."
+    ],
+    "protiv": [
+     "Kod Baskonije ne igra Rodions Kurucs, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko 12 poena po utakmici i granicu od 8,5 prebacio je u 2 od 3 utakmice."
+    ]
+   },
+   {
+    "k": "kenan kamenjas",
+    "ime": "Kenan Kamenjas",
+    "tim": "BAS",
+    "pos": "C",
+    "s": "S",
+    "l": 5.5,
+    "strana": "o",
+    "pp": 0.553,
+    "neodl": false,
+    "pm": 0.495,
+    "fer": 0.597,
+    "mu": 6.02,
+    "q": [
+     2,
+     4,
+     6,
+     9,
+     11
+    ],
+    "min": 20.4,
+    "pros": 9.0,
+    "p5": 9.0,
+    "u": 2.3,
+    "o": 1.55,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 5,5 je niža od onoga što realno očekujemo, a to je oko šest skokova, iz ovih razloga:",
+     "Kod Baskonije ne igra Rodions Kurucs, pa ostaje više minuta i lopti za ostale.",
+     "Ove sezone daje oko devet skokova po utakmici i granicu od 5,5 prebacio je u 2 od 3 utakmice."
+    ],
+    "protiv": [
+     "Na raspolaganju je ponovo i Marcio Santos, pa minuti na njegovoj poziciji mogu da budu podeljeni.",
+     "Makabi dobro zatvara skok: protiv njih se hvata malo odbijenih lopti."
+    ]
+   },
+   {
+    "k": "chris duarte",
+    "ime": "Chris Duarte",
+    "tim": "BAS",
+    "pos": "F",
+    "s": "P",
+    "l": 10.5,
+    "strana": "u",
+    "pp": 0.541,
+    "neodl": false,
+    "pm": 0.407,
+    "fer": 0.501,
+    "mu": 9.72,
+    "q": [
+     3,
+     6,
+     10,
+     15,
+     21
+    ],
+    "min": 20.2,
+    "pros": 10.27,
+    "p5": 9.8,
+    "u": 1.93,
+    "o": 1.91,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 10,5 je viša od onoga što realno očekujemo, a to je devet do deset poena, iz ovih razloga:",
+     "Ove sezone daje 10 do 11 poena po utakmici; ispod 10,5 je ostao u 6 od 11 utakmica.",
+     "Dolazi sa klupe i igra 19 do 20 minuta."
+    ],
+    "protiv": [
+     "Kod Baskonije ne igra Rodions Kurucs, pa ostaje više minuta i lopti za ostale.",
+     "Otkad se vratio Kamenjas, Perrin i Smits (1 utakmice), igra oko 19 minuta i daje 14 poena po utakmici, naspram 9,9 ranije; procena to uzima u obzir."
+    ]
+   },
+   {
+    "k": "chris duarte",
+    "ime": "Chris Duarte",
+    "tim": "BAS",
+    "pos": "F",
+    "s": "A",
+    "l": 2.5,
+    "strana": "u",
+    "pp": 0.662,
+    "neodl": false,
+    "pm": 0.205,
+    "fer": 0.425,
+    "mu": 1.82,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "min": 20.2,
+    "pros": 1.82,
+    "p5": 1.8,
+    "u": 1.6,
+    "o": 2.2,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 2,5 je viša od onoga što realno očekujemo, a to je oko dve asistencije, iz ovih razloga:",
+     "Otkad se vratio Kamenjas, Perrin i Smits (1 utakmice), igra oko 19 minuta i daje 0 asistencija po utakmici, naspram 2 ranije; procena to uzima u obzir.",
+     "Ove sezone daje oko dve asistencije po utakmici; ispod 2,5 je ostao u 7 od 11 utakmica."
+    ],
+    "protiv": [
+     "Kod Baskonije ne igra Rodions Kurucs, pa ostaje više minuta i lopti za ostale.",
+     "Protiv Makabija lopta dobro kruži; dozvoljavaju dosta asistencija."
+    ]
+   },
+   {
+    "k": "stefan joksimovic",
+    "ime": "Stefan Joksimovic",
+    "tim": "BAS",
+    "pos": "F",
+    "s": "P",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.503,
+    "neodl": true,
+    "pm": 0.536,
+    "fer": 0.5,
+    "mu": 4.41,
+    "q": [
+     1,
+     2,
+     4,
+     8,
+     12
+    ],
+    "min": 16.3,
+    "pros": 5.5,
+    "p5": 6.6,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Kamenjas i Lawson.",
+     "Dolazi sa klupe i igra 15 do 16 minuta.",
+     "Minutaža mu dosta varira od utakmice do utakmice, pa je teško računati na veliki učinak."
+    ],
+    "protiv": [
+     "Kod Baskonije ne igra Rodions Kurucs, pa ostaje više minuta i lopti za ostale.",
+     "Otkad se vratio Kamenjas, Perrin i Smits (1 utakmice), igra oko 23 minuta i daje 12 poena po utakmici, naspram 4,9 ranije; procena to uzima u obzir."
+    ]
+   },
+   {
+    "k": "damion baugh",
+    "ime": "Damion Baugh",
+    "tim": "BAS",
+    "pos": "G",
+    "s": "P",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.522,
+    "neodl": true,
+    "pm": 0.5,
+    "fer": 0.488,
+    "mu": 4.21,
+    "q": [
+     1,
+     2,
+     4,
+     8,
+     12
+    ],
+    "min": 15.9,
+    "pros": 5.69,
+    "p5": 2.4,
+    "u": 1.95,
+    "o": 1.99,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Otkad se vratio Kamenjas, Perrin i Smits (1 utakmice), igra oko 6 minuta i daje 0 poena po utakmici, naspram 6,2 ranije; procena to uzima u obzir.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Kamenjas i Lawson.",
+     "Dolazi sa klupe i igra 15 do 16 minuta."
+    ],
+    "protiv": [
+     "Kod Baskonije ne igra Rodions Kurucs, pa ostaje više minuta i lopti za ostale.",
+     "Vraća se Marcio Santos, koji je propustio poslednje tri utakmice. Ove sezone, kad je Santos igrao, Baugh je imao oko 22 minuta i 7,6 poena; bez njega oko 14 minuta i 3,5."
+    ]
+   },
+   {
+    "k": "jaylen hoard",
+    "ime": "Jaylen Hoard",
+    "tim": "TEL",
+    "pos": "F",
+    "s": "P",
+    "l": 6.5,
+    "strana": "o",
+    "pp": 0.515,
+    "neodl": true,
+    "pm": 0.534,
+    "fer": 0.527,
+    "mu": 6.62,
+    "q": [
+     2,
+     4,
+     7,
+     11,
+     15
+    ],
+    "min": 25.1,
+    "pros": 7.5,
+    "p5": 7.0,
+    "u": 2.02,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje sedam do osam poena po utakmici i granicu od 6,5 prebacio je u 8 od 14 utakmica.",
+     "Kod Baskonije na njegovoj poziciji ne igra Rodions Kurucs, pa manje je onih koji ga čuvaju."
+    ],
+    "protiv": [
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Clark i Madar.",
+     "Baskonija dobro brani krila."
+    ]
+   },
+   {
+    "k": "jaylen hoard",
+    "ime": "Jaylen Hoard",
+    "tim": "TEL",
+    "pos": "F",
+    "s": "S",
+    "l": 4.5,
+    "strana": "o",
+    "pp": 0.537,
+    "neodl": false,
+    "pm": 0.605,
+    "fer": 0.528,
+    "mu": 4.81,
+    "q": [
+     2,
+     3,
+     5,
+     7,
+     9
+    ],
+    "min": 25.1,
+    "pros": 4.36,
+    "p5": 5.6,
+    "u": 1.97,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 4,5 je niža od onoga što realno očekujemo, a to je oko pet skokova, iz ovih razloga:",
+     "U poslednje tri utakmice: 7, 5 i 9 skokova, više nego inače.",
+     "Kod Baskonije na njegovoj poziciji ne igra Rodions Kurucs, pa manje je visokih koji se bore za skok."
+    ],
+    "protiv": [
+     "Ove sezone daje četiri do pet skokova po utakmici; ispod 4,5 je ostao u 8 od 14 utakmica."
+    ]
+   },
+   {
+    "k": "o shae j brissett",
+    "ime": "O'Shae J Brissett",
+    "tim": "TEL",
+    "pos": "F",
+    "s": "P",
+    "l": 6.5,
+    "strana": "u",
+    "pp": 0.517,
+    "neodl": true,
+    "pm": 0.489,
+    "fer": 0.5,
+    "mu": 6.23,
+    "q": [
+     2,
+     3,
+     6,
+     10,
+     14
+    ],
+    "min": 23.5,
+    "pros": 7.5,
+    "p5": 5.4,
+    "u": 1.92,
+    "o": 1.92,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Clark i Madar.",
+     "Baskonija dobro brani krila.",
+     "U poslednje tri utakmice: 4, 7 i 5 poena, manje nego inače."
+    ],
+    "protiv": [
+     "Ove sezone daje sedam do osam poena po utakmici i granicu od 6,5 prebacio je u 9 od 14 utakmica.",
+     "Kod Baskonije na njegovoj poziciji ne igra Rodions Kurucs, pa manje je onih koji ga čuvaju."
+    ]
+   },
+   {
+    "k": "o shae j brissett",
+    "ime": "O'Shae J Brissett",
+    "tim": "TEL",
+    "pos": "F",
+    "s": "S",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.515,
+    "neodl": true,
+    "pm": 0.496,
+    "fer": 0.5,
+    "mu": 4.41,
+    "q": [
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "min": 23.5,
+    "pros": 4.71,
+    "p5": 5.4,
+    "u": 1.85,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [],
+    "protiv": [
+     "Ove sezone daje četiri do pet skokova po utakmici i granicu od 4,5 prebacio je u 7 od 14 utakmica.",
+     "Glavni je skakač Makabija: niko u timu ne hvata više odbijenih lopti."
+    ]
+   },
+   {
+    "k": "jimmy clark",
+    "ime": "Jimmy Clark Iii",
+    "tim": "TEL",
+    "pos": "G",
+    "s": "P",
+    "l": 12.5,
+    "strana": "u",
+    "pp": 0.534,
+    "neodl": false,
+    "pm": 0.381,
+    "fer": 0.523,
+    "mu": 11.8,
+    "q": [
+     5,
+     8,
+     12,
+     17,
+     23
+    ],
+    "min": 22.3,
+    "pros": 13.14,
+    "p5": 11.6,
+    "u": 2.01,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 12,5 je viša od onoga što realno očekujemo, a to je oko 12 poena."
+    ],
+    "protiv": [
+     "Ove sezone daje oko 13 poena po utakmici i granicu od 12,5 prebacio je u 8 od 14 utakmica.",
+     "Jedna je od prvih opcija u napadu Makabija."
+    ]
+   },
+   {
+    "k": "jimmy clark",
+    "ime": "Jimmy Clark Iii",
+    "tim": "TEL",
+    "pos": "G",
+    "s": "A",
+    "l": 3.5,
+    "strana": "o",
+    "pp": 0.558,
+    "neodl": false,
+    "pm": 0.565,
+    "fer": 0.575,
+    "mu": 3.78,
+    "q": [
+     1,
+     2,
+     4,
+     6,
+     7
+    ],
+    "min": 22.3,
+    "pros": 3.79,
+    "p5": 4.4,
+    "u": 2.2,
+    "o": 1.6,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje oko četiri asistencije po utakmici i granicu od 3,5 prebacio je u 8 od 14 utakmica."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "yam madar",
+    "ime": "Yam Madar",
+    "tim": "TEL",
+    "pos": "G",
+    "s": "P",
+    "l": 11.5,
+    "strana": "u",
+    "pp": 0.543,
+    "neodl": false,
+    "pm": 0.404,
+    "fer": 0.499,
+    "mu": 10.65,
+    "q": [
+     4,
+     7,
+     11,
+     16,
+     22
+    ],
+    "min": 21.2,
+    "pros": 12.07,
+    "p5": 12.4,
+    "u": 1.91,
+    "o": 1.93,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 11,5 je viša od onoga što realno očekujemo, a to je 10 do 11 poena."
+    ],
+    "protiv": [
+     "Ove sezone daje oko 12 poena po utakmici i granicu od 11,5 prebacio je u 8 od 14 utakmica.",
+     "Jedna je od prvih opcija u napadu Makabija."
+    ]
+   },
+   {
+    "k": "yam madar",
+    "ime": "Yam Madar",
+    "tim": "TEL",
+    "pos": "G",
+    "s": "S",
+    "l": 1.5,
+    "strana": "o",
+    "pp": 0.571,
+    "neodl": false,
+    "pm": 0.612,
+    "fer": 0.573,
+    "mu": 1.83,
+    "q": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "min": 21.2,
+    "pros": 2.14,
+    "p5": 2.2,
+    "u": 2.15,
+    "o": 1.6,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 1,5 je niža od onoga što realno očekujemo, a to je oko dva skoka: češće je preko nego ispod ove granice."
+    ],
+    "protiv": [
+     "Kao bek retko ide u skok; odbijene lopte kod Makabija uglavnom hvataju Brissett i Hoard."
+    ]
+   },
+   {
+    "k": "yam madar",
+    "ime": "Yam Madar",
+    "tim": "TEL",
+    "pos": "G",
+    "s": "A",
+    "l": 4.5,
+    "strana": "u",
+    "pp": 0.524,
+    "neodl": true,
+    "pm": 0.32,
+    "fer": 0.566,
+    "mu": 4.29,
+    "q": [
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "min": 21.2,
+    "pros": 4.64,
+    "p5": 4.6,
+    "u": 2.15,
+    "o": 1.65,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "U gostima deli manje asistencija nego kod kuće (tri do četiri asistencije naspram oko šest asistencija), a sada igra u gostima."
+    ],
+    "protiv": [
+     "Ove sezone daje četiri do pet asistencija po utakmici i granicu od 4,5 prebacio je u 7 od 14 utakmica.",
+     "Prvi je organizator igre Makabija: lopta je najčešće u njegovim rukama."
+    ]
+   },
+   {
+    "k": "bonzie colson",
+    "ime": "Bonzie Colson",
+    "tim": "TEL",
+    "pos": "F",
+    "s": "P",
+    "l": 8.5,
+    "strana": "u",
+    "pp": 0.545,
+    "neodl": false,
+    "pm": 0.398,
+    "fer": 0.499,
+    "mu": 7.78,
+    "q": [
+     2,
+     4,
+     8,
+     12,
+     17
+    ],
+    "min": 19.7,
+    "pros": 9.64,
+    "p5": 7.8,
+    "u": 1.91,
+    "o": 1.93,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 8,5 je viša od onoga što realno očekujemo, a to je oko osam poena, iz ovih razloga:",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Clark i Madar.",
+     "Baskonija dobro brani krila."
+    ],
+    "protiv": [
+     "Ove sezone daje devet do deset poena po utakmici i granicu od 8,5 prebacio je u 8 od 14 utakmica.",
+     "Kod Baskonije na njegovoj poziciji ne igra Rodions Kurucs, pa manje je onih koji ga čuvaju."
+    ]
+   },
+   {
+    "k": "bonzie colson",
+    "ime": "Bonzie Colson",
+    "tim": "TEL",
+    "pos": "F",
+    "s": "S",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.507,
+    "neodl": true,
+    "pm": 0.437,
+    "fer": 0.537,
+    "mu": 3.47,
+    "q": [
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "min": 19.7,
+    "pros": 3.36,
+    "p5": 3.8,
+    "u": 2,
+    "o": 1.75,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Ove sezone daje tri do četiri skoka po utakmici; ispod 3,5 je ostao u 8 od 14 utakmica.",
+     "Dolazi sa klupe i igra 19 do 20 minuta."
+    ],
+    "protiv": [
+     "Kod Baskonije na njegovoj poziciji ne igra Rodions Kurucs, pa manje je visokih koji se bore za skok."
+    ]
+   },
+   {
+    "k": "daniel theis",
+    "ime": "Daniel Theis",
+    "tim": "TEL",
+    "pos": "C",
+    "s": "P",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.531,
+    "neodl": false,
+    "pm": 0.501,
+    "fer": 0.475,
+    "mu": 7.0,
+    "q": [
+     2,
+     4,
+     7,
+     11,
+     16
+    ],
+    "min": 18.8,
+    "pros": 7.58,
+    "p5": 7.8,
+    "u": 1.82,
+    "o": 2.01,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 7,5 je viša od onoga što realno očekujemo, a to je oko sedam poena, iz ovih razloga:",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Clark i Madar.",
+     "U poslednje tri utakmice: 10, 8 i 0 poena, manje nego inače."
+    ],
+    "protiv": [
+     "Ove sezone daje sedam do osam poena po utakmici i granicu od 7,5 prebacio je u 9 od 12 utakmica.",
+     "Protiv Baskonije centri postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
+    ]
+   },
+   {
+    "k": "daniel theis",
+    "ime": "Daniel Theis",
+    "tim": "TEL",
+    "pos": "C",
+    "s": "S",
+    "l": 3.5,
+    "strana": "u",
+    "pp": 0.562,
+    "neodl": false,
+    "pm": 0.516,
+    "fer": 0.425,
+    "mu": 3.15,
+    "q": [
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "min": 18.8,
+    "pros": 2.92,
+    "p5": 2.2,
+    "u": 1.6,
+    "o": 2.2,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Granica od 3,5 je viša od onoga što realno očekujemo, a to je oko tri skoka, iz ovih razloga:",
+     "Ove sezone daje oko tri skoka po utakmici; ispod 3,5 je ostao u 8 od 12 utakmica.",
+     "Glavni skakač Makabija je Brissett, pa za njega ostaje manje odbijenih lopti."
+    ],
+    "protiv": []
+   },
+   {
+    "k": "roman sorkin",
+    "ime": "Roman Sorkin",
+    "tim": "TEL",
+    "pos": "F",
+    "s": "P",
+    "l": 8.5,
+    "strana": "u",
+    "pp": 0.508,
+    "neodl": true,
+    "pm": 0.462,
+    "fer": 0.525,
+    "mu": 8.29,
+    "q": [
+     2,
+     5,
+     8,
+     13,
+     19
+    ],
+    "min": 17.1,
+    "pros": 9.86,
+    "p5": 7.8,
+    "u": 2.02,
+    "o": 1.85,
+    "knjiga": 4,
+    "pred": null,
+    "za": [
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Clark i Madar.",
+     "Baskonija dobro brani krila."
+    ],
+    "protiv": [
+     "Ove sezone daje oko deset poena po utakmici i granicu od 8,5 prebacio je u 9 od 14 utakmica.",
+     "Kod Baskonije na njegovoj poziciji ne igra Rodions Kurucs, pa manje je onih koji ga čuvaju."
+    ]
+   },
+   {
+    "k": "keaton wallace",
+    "ime": "Keaton Wallace",
+    "tim": "TEL",
+    "pos": "G",
+    "s": "P",
+    "l": 7.5,
+    "strana": "u",
+    "pp": 0.55,
+    "neodl": false,
+    "pm": 0.457,
+    "fer": 0.467,
+    "mu": 6.76,
+    "q": [
+     2,
+     4,
+     7,
+     11,
+     16
+    ],
+    "min": 16.5,
+    "pros": 6.57,
+    "p5": 9.6,
+    "u": 1.79,
+    "o": 2.04,
+    "knjiga": 3,
+    "pred": null,
+    "za": [
+     "Granica od 7,5 je viša od onoga što realno očekujemo, a to je oko sedam poena, iz ovih razloga:",
+     "Ove sezone daje šest do sedam poena po utakmici; ispod 7,5 je ostao u 10 od 14 utakmica.",
+     "Nije među prvim opcijama u napadu; više šuteva dobijaju Clark i Madar."
+    ],
+    "protiv": [
+     "Protiv Baskonije bekovi postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi.",
+     "U poslednjim utakmicama igra više nego ranije (25, 14 i 20 minuta)."
+    ]
+   }
+  ]
+ },
+ "osvezeno": "03.12.2026. 12:00",
+ "utakmice": [
+  {
+   "g": 142,
+   "dom": "IST",
+   "gost": "PAM",
+   "vreme": "03.12. 18:30",
+   "dan": "2026-12-03",
+   "pocela": false,
+   "pocetak": "2026-12-03T17:30:00+00:00",
+   "sastav": null,
+   "objava": "2026-12-03T12:00:00+01:00",
+   "rok": "2026-12-03T17:00:00+01:00",
+   "ponude": [
+    "Admiral",
+    "MaxBet",
+    "Mozzart",
+    "Soccerbet"
+   ],
+   "snimci": {
+    "Admiral": "2026-12-03T10:47:37.821Z",
+    "MaxBet": "2026-12-03T10:50:18.409Z",
+    "Mozzart": "2026-12-03T10:58:30Z",
+    "Soccerbet": "2026-12-03T11:00:49+00:00"
+   }
+  },
+  {
+   "g": 144,
+   "dom": "ULK",
+   "gost": "RED",
+   "vreme": "03.12. 18:45",
+   "dan": "2026-12-03",
+   "pocela": false,
+   "pocetak": "2026-12-03T17:45:00+00:00",
+   "sastav": null,
+   "objava": "2026-12-03T12:00:00+01:00",
+   "rok": "2026-12-03T17:00:00+01:00",
+   "ponude": [
+    "Admiral",
+    "MaxBet",
+    "Mozzart",
+    "Soccerbet"
+   ],
+   "snimci": {
+    "Admiral": "2026-12-03T10:47:37.821Z",
+    "MaxBet": "2026-12-03T10:50:18.409Z",
+    "Mozzart": "2026-12-03T10:58:30Z",
+    "Soccerbet": "2026-12-03T11:00:49+00:00"
+   }
+  },
+  {
+   "g": 141,
+   "dom": "HTA",
+   "gost": "MIL",
+   "vreme": "03.12. 19:45",
+   "dan": "2026-12-03",
+   "pocela": false,
+   "pocetak": "2026-12-03T18:45:00+00:00",
+   "sastav": null,
+   "objava": "2026-12-03T12:00:00+01:00",
+   "rok": "2026-12-03T17:00:00+01:00",
+   "ponude": [
+    "Admiral",
+    "MaxBet",
+    "Mozzart",
+    "Soccerbet"
+   ],
+   "snimci": {
+    "Admiral": "2026-12-03T10:47:37.821Z",
+    "MaxBet": "2026-12-03T10:50:18.409Z",
+    "Mozzart": "2026-12-03T10:58:30Z",
+    "Soccerbet": "2026-12-03T11:00:49+00:00"
+   }
+  },
+  {
+   "g": 143,
+   "dom": "MUN",
+   "gost": "PRS",
+   "vreme": "03.12. 20:00",
+   "dan": "2026-12-03",
+   "pocela": false,
+   "pocetak": "2026-12-03T19:00:00+00:00",
+   "sastav": null,
+   "objava": "2026-12-03T12:00:00+01:00",
+   "rok": "2026-12-03T17:00:00+01:00",
+   "ponude": [
+    "Admiral",
+    "MaxBet",
+    "Mozzart",
+    "Soccerbet"
+   ],
+   "snimci": {
+    "Admiral": "2026-12-03T10:47:37.821Z",
+    "MaxBet": "2026-12-03T10:50:18.409Z",
+    "Mozzart": "2026-12-03T10:58:30Z",
+    "Soccerbet": "2026-12-03T11:00:49+00:00"
+   }
+  },
+  {
+   "g": 145,
+   "dom": "MAD",
+   "gost": "BAR",
+   "vreme": "03.12. 20:45",
+   "dan": "2026-12-03",
+   "pocela": false,
+   "pocetak": "2026-12-03T19:45:00+00:00",
+   "sastav": null,
+   "objava": "2026-12-03T12:00:00+01:00",
+   "rok": "2026-12-03T17:00:00+01:00",
+   "ponude": [
+    "Admiral",
+    "MaxBet",
+    "Mozzart",
+    "Soccerbet"
+   ],
+   "snimci": {
+    "Admiral": "2026-12-03T10:47:37.821Z",
+    "MaxBet": "2026-12-03T10:50:18.409Z",
+    "Mozzart": "2026-12-03T10:58:30Z",
+    "Soccerbet": "2026-12-03T11:00:49+00:00"
+   }
+  },
+  {
+   "g": 149,
+   "dom": "VIR",
+   "gost": "PAR",
+   "vreme": "03.12. 21:00",
+   "dan": "2026-12-03",
+   "pocela": false,
+   "pocetak": "2026-12-03T20:00:00+00:00",
+   "sastav": null,
+   "objava": "2026-12-03T12:00:00+01:00",
+   "rok": "2026-12-03T17:00:00+01:00",
+   "ponude": [
+    "Admiral",
+    "MaxBet",
+    "Mozzart",
+    "Soccerbet"
+   ],
+   "snimci": {
+    "Admiral": "2026-12-03T10:47:37.821Z",
+    "MaxBet": "2026-12-03T10:50:18.409Z",
+    "Mozzart": "2026-12-03T10:58:30Z",
+    "Soccerbet": "2026-12-03T11:00:49+00:00"
+   }
+  },
+  {
+   "g": 148,
+   "dom": "BAS",
+   "gost": "TEL",
+   "vreme": "03.12. 21:00",
+   "dan": "2026-12-03",
+   "pocela": false,
+   "pocetak": "2026-12-03T20:00:00+00:00",
+   "sastav": null,
+   "objava": "2026-12-03T12:00:00+01:00",
+   "rok": "2026-12-03T17:00:00+01:00",
+   "ponude": [
+    "Admiral",
+    "MaxBet",
+    "Mozzart",
+    "Soccerbet"
+   ],
+   "snimci": {
+    "Admiral": "2026-12-03T10:47:37.821Z",
+    "MaxBet": "2026-12-03T10:50:18.409Z",
+    "Mozzart": "2026-12-03T10:58:30Z",
+    "Soccerbet": "2026-12-03T11:00:49+00:00"
+   }
+  },
+  {
+   "g": 146,
+   "dom": "BES",
+   "gost": "PAN",
+   "vreme": "04.12. 18:00",
+   "dan": "2026-12-04",
+   "pocela": false,
+   "pocetak": "2026-12-04T17:00:00+00:00",
+   "sastav": null,
+   "objava": "2026-12-04T12:00:00+01:00",
+   "rok": "2026-12-04T16:30:00+01:00",
+   "ponude": [],
+   "snimci": {}
+  },
+  {
+   "g": 147,
+   "dom": "ZAL",
+   "gost": "DUB",
+   "vreme": "04.12. 19:00",
+   "dan": "2026-12-04",
+   "pocela": false,
+   "pocetak": "2026-12-04T18:00:00+00:00",
+   "sastav": null,
+   "objava": "2026-12-04T12:00:00+01:00",
+   "rok": "2026-12-04T16:30:00+01:00",
+   "ponude": [],
+   "snimci": {}
+  },
+  {
+   "g": 150,
+   "dom": "OLY",
+   "gost": "ASV",
+   "vreme": "04.12. 20:15",
+   "dan": "2026-12-04",
+   "pocela": false,
+   "pocetak": "2026-12-04T19:15:00+00:00",
+   "sastav": null,
+   "objava": "2026-12-04T12:00:00+01:00",
+   "rok": "2026-12-04T16:30:00+01:00",
+   "ponude": [],
+   "snimci": {}
+  }
+ ]
+}

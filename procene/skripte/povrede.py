@@ -210,7 +210,7 @@ def main():
         buduce = sorted([u for u in U if u['utc'] > sad - dt.timedelta(hours=3)], key=lambda u: u['utc'])
         kolo = buduce[0]['r'] if buduce else max(u['r'] for u in U)
     lista = get(LISTA)
-    linkovi = sorted(set(re.findall(r'https://www\.eurohoops\.net/en/euroleague/(\d+)/([a-z0-9-]*injury-report[a-z0-9-]*)', lista)),
+    linkovi = sorted(set(re.findall(r'https://www\.eurohoops\.net/en/euroleague/(\d+)/([a-z0-9-]*injury-(?:report|update)[a-z0-9-]*)', lista)),
                      key=lambda x: int(x[0]))
     linkovi = [f'https://www.eurohoops.net/en/euroleague/{i}/{s}/' for i, s in linkovi if re.search(rf'round-{kolo}(?!\d)', s)]
     put = os.path.join(PROCENE, 'podaci', 'povrede.json')
