@@ -1,6 +1,6 @@
 {
  "kolo": 15,
- "at": "03.12.2026. 11:58",
+ "at": "03.12.2026. 17:33",
  "izvori": [
   "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/"
  ],
@@ -42,8 +42,8 @@
   },
   "bruno caboclo": {
    "tim": "HTA",
-   "stanje": "upitan",
-   "tekst": "Uncertain: DNP in Rounds 11-14 (minor calf tear). DNP in the domestic league (11.21) | Eurohoops: Bruno Caboclo last played in Round 10",
+   "stanje": "van",
+   "tekst": "Out: Ruled out for Round 15 after DNP in Rounds 11-14 (minor calf tear) | Eurohoops: Bruno Caboclo last played in Round 10",
    "izvor": "basketnews"
   },
   "tomer ginat": {
@@ -60,7 +60,7 @@
   "leandro bolmaro": {
    "tim": "MIL",
    "stanje": "igra",
-   "tekst": "Ready: DNP in Round 14 (adductor discomfort).Ready for Round 15. | Eurohoops: Leandro Bolmaro (adductor) was sidelined in Round 14, but he is listed as available for Round 15",
+   "tekst": "Expected: DNP in Round 14 (adductor discomfort). Expected to play in Round 15. | Eurohoops: Leandro Bolmaro (adductor) was sidelined in Round 14, but he is listed as available for Round 15",
    "izvor": "basketnews"
   },
   "alec peters": {
@@ -232,7 +232,7 @@
   "dovydas giedraitis": {
    "tim": "ZAL",
    "stanje": "van",
-   "tekst": "Out: Set to undergo knee surgery after an injury playing for national team. Will miss several months | Eurohoops: Deividas Sirvydis, Marek Blazevic and Dovydas Giedraitis were with the Lithuanian national team and therefore missed Round 14.",
+   "tekst": "Out: Set to undergo knee surgery after an injury playing for national team. Will miss several months (12.02) | Eurohoops: Deividas Sirvydis, Marek Blazevic and Dovydas Giedraitis were with the Lithuanian national team and therefore missed Round 14.",
    "izvor": "basketnews"
   },
   "nigel williams goss": {
@@ -255,20 +255,20 @@
   },
   "davis bertans": {
    "tim": "DUB",
-   "stanje": "upitan",
-   "tekst": "Doubtful: DNP in Rounds 10-14 and is out indefinitely (hamstring injury) | Eurohoops: Davis Bertans last played in Round 9",
+   "stanje": "van",
+   "tekst": "Out: Ruled out for Round 15 after DNP in Rounds 10-14 and is out indefinitely (hamstring injury) | Eurohoops: Davis Bertans last played in Round 9",
    "izvor": "basketnews"
   },
   "davion mintz": {
    "tim": "DUB",
    "stanje": "upitan",
-   "tekst": "Uncertain: Not included in 12-man roster in Round 14 (coach's decision) | Eurohoops: Davion Mintz was not on the gameday roster in Rounds 12, 13 or 14",
+   "tekst": "Game-time: Traveled with the team for Round 15 after DNP in Round 14 (coach's decision) | Eurohoops: Davion Mintz was not on the gameday roster in Rounds 12, 13 or 14",
    "izvor": "basketnews"
   },
   "klemen prepelic": {
    "tim": "DUB",
    "stanje": "upitan",
-   "tekst": "Uncertain: Ruled out for Round 14 (national team duties) after DNP in Rounds 8-13 (coach's decision) | Eurohoops: Klemen Prepelic has not featured in the EuroLeague so far this season",
+   "tekst": "Game-time: Traveled with the team for Round 15 after DNP in Round 14 (national team duties) and in Rounds 8-13 (coach's decision) | Eurohoops: Klemen Prepelic has not featured in the EuroLeague so far this season",
    "izvor": "basketnews"
   },
   "codi miller mcintyre": {
@@ -279,8 +279,8 @@
   },
   "tyler dorsey": {
    "tim": "OLY",
-   "stanje": "upitan",
-   "tekst": "Uncertain: Ruled out for Round 14 (national team duties) after DNP in Rounds 6-13. | Eurohoops: Tyler Dorsey last played in Round 5 after being suspended by the club",
+   "stanje": "van",
+   "tekst": "Out: Ruled out for Round 15 (coach's decision) after DNP in Rounds 6-14 | Eurohoops: Tyler Dorsey last played in Round 5 after being suspended by the club",
    "izvor": "basketnews"
   },
   "jean montero": {
@@ -340,7 +340,7 @@
   "yoan makoundou": {
    "tim": "BAR",
    "stanje": "van",
-   "tekst": "Out: Was included in 12-man roster for Round 14, but did not play because of left knee injury , as he continues recovering away from the team and will be out indefinitely",
+   "tekst": "Out: Out indefinitely, since he stepped away from team practices to improve fitness ( left knee injury )",
    "izvor": "basketnews"
   },
   "josh nebo": {
@@ -412,7 +412,7 @@
   "thomas walkup": {
    "tim": "DUB",
    "stanje": "upitan",
-   "tekst": "Uncertain: Not included in 12-man roster (back) FC Bayern Munich",
+   "tekst": "Game-time: DNP in Round 14 (back) FC Bayern Munich",
    "izvor": "basketnews"
   },
   "kilian fischer": {
@@ -604,7 +604,7 @@
   "chris jones": {
    "tim": "RED",
    "stanje": "van",
-   "tekst": "ručno 3.12. (Nikola): ne igra zbog povrede",
+   "tekst": "ručno: Nikola 3.12. 12:41: ne igra protiv Fenerbahčea zbog povrede",
    "izvor": "rucno"
   }
  },

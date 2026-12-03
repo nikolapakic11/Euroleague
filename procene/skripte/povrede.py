@@ -245,6 +245,14 @@ def main():
                     v['pos'] = POZ.get(x.get('positionName') or '', '')
         except Exception as e:
             print('pozicija novog igrača:', k, e)
+    # 3.12.2026: ručni unosi (procene/podaci/povrede_rucno.json, ključ = kolo) imaju prednost i ulaze i ovde, jer spoj i
+    # izbor minusa čitaju samo ovaj fajl (ranije ih je svako pokretanje brisalo: Chris Jones 3.12.)
+    try:
+        for k, v in (ucitaj(os.path.join(PROCENE, 'podaci', 'povrede_rucno.json')).get(str(kolo)) or {}).items():
+            out[k] = dict(tim=v.get('tim') or (out.get(k) or {}).get('tim'), stanje=v['stanje'],
+                          tekst='ručno: ' + v.get('izvor', ''), izvor='rucno')
+    except FileNotFoundError:
+        pass
     sacuvaj(put, dict(kolo=kolo, at=sad.astimezone(BG).strftime('%d.%m.%Y. %H:%M'), izvori=linkovi, igraci=out, timovi=timovi, novi=novi))
     from collections import Counter
     print(f"povrede: kolo {kolo}, članaka {len(linkovi)}, igrača {len(out)} ({dict(Counter(v['stanje'] for v in out.values()))})")
