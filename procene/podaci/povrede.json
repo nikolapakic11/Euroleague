@@ -600,6 +600,12 @@
    "stanje": "upitan",
    "tekst": "Uncertain: DNP in Round 14 (national team duties) after DNP in Round 13 (coach's decision)",
    "izvor": "basketnews"
+  },
+  "chris jones": {
+   "tim": "RED",
+   "stanje": "van",
+   "tekst": "ručno 3.12. (Nikola): ne igra zbog povrede",
+   "izvor": "rucno"
   }
  },
  "timovi": {

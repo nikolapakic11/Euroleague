@@ -49,6 +49,11 @@ if max(PMAXA)>_capi:
     PMAXA=[min(x,_capi) for x in PMAXA]; PMINA=[min(x,_capi) for x in PMINA]
 MAXU=min(MAXU,_cap)
 print('granica ponavljanja: stavka',MAXU,'| igrač',max(PMAXA),'od',len(CFG['sizes']),'tiketa (maxpct',CFG.get('maxpct',0.22),', maxpct_igrac',CFG.get('maxpct_igrac','='),')')
+# 3.12.2026: "cap_stavke" {"Ime|S": n} – posebna (niža) granica za pojedine stavke, npr. slabe stavke i dopunu iz
+# filtriranih timova najviše na 3-4 tiketa (posle 25.11: slabe stavke forsirane do granice su skupe)
+_cs=CFG.get('cap_stavke') or {}
+ICAP=[min(MAXU,_cs.get(f"{x['p']}|{x['s']}",MAXU)) for x in P]
+if _cs: print('posebna granica za',sum(1 for i in range(n) if ICAP[i]<MAXU),'stavki')
 # 20.11.2026: "maxpuno" {dužina: broj} – najviše toliko utakmica na tiketu sme da dostigne svoj gcap
 # (desetke sa gcap 3 i maxpuno 2 → tačno 3+3+2+2 na 4 utakmice, bez 3+3+3+1)
 MFG={int(k):v for k,v in CFG.get('maxpuno',{}).items()}
@@ -61,7 +66,7 @@ def legal(t,i,L,skip=-1,kk=None):
         if P[i]['u']<LOWU and any(u<OTH for u in ot): return False
         if P[i]['u']<OTH and any(u<LOWU for u in ot): return False
     if P[i]['u']<LOWU and sum(1 for k,j in enumerate(t) if k!=skip and P[j]['u']<LOWU)>=LOWMAX: return False
-    if use[i]>=MAXU or puse[pid[i]]>=PMAXA[pid[i]]: return False
+    if use[i]>=ICAP[i] or puse[pid[i]]>=PMAXA[pid[i]]: return False
     tc=gc=0
     for k,j in enumerate(t):
         if k==skip: continue

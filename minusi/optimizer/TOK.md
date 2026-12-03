@@ -129,3 +129,13 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
 - Filtrirani timovi (Real, Baskonija, Partizan) u celoj ponudi ispod 23/42 (55%), isto kao ostali (54%) – filter danas nije pomogao; pratiti.
 - Opsezi: naših 45 prošlo 22% (−13,7 jed) prema 32% cele ponude – loš dan za model opsega.
 - 26.11.: r14d2-48 isplaćen 29.728 umesto 30.590 po kvotama iz plana – verovatno pale kvote između plana i uplate (stvarna kvota ~256,3 uz bonus 16%). Bonus za osmice ostaje 16%; pravu isplatu upisivati iz naloga.
+
+## 3.12.2026 (r15d1, prvo kolo posle reprezentativne pauze)
+- Struktura (Nikola): 50 osmica × 100, 20 desetki × 50, 10 dvanaestica × 50 = 6.500; 1.500 za opsege. Bez petica i sedmica.
+- Novo u optg7: "cap_stavke" {"Ime|S": n} – posebna granica po stavci. Slabe stavke (mix 0,50–0,54) najviše 4 tiketa,
+  dopuna iz filtriranih timova najviše 3; dopuna više ne podiže težinu igrača (r15d1/b03.py).
+- 720 mesta na 87 igrača = prosek 8,3 po igraču, pa granice 10/8 nisu izvodljive (kapacitet 0,92×); uzeto igrač 12 (15%),
+  stavka 10 (12,5%), tol 0,6 → kapacitet 1,09×. Raspored je skoro ravan: 43 stavke na 10 tiketa.
+- Filtrirani timovi (≥35 min izostanaka): RED (Chris Jones ručno van + Izundu + Djurisic = 38), BAS, ULK, MAD, BAR.
+- Ručno: Jared Butler težina 0,5 i najviše 4 tiketa (2 utakmice ove sezone, bez Jonesa više minuta).
+- Seed 22, 400 s; tržište: 0,19 dobitnih tiketa, 1,6 sa jednim promašajem (model: 1,4 i 6,7).
