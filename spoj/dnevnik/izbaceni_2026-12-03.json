@@ -1,19 +1,7 @@
 {
  "dan": "2026-12-03",
- "upisano": "03.12.2026. 12:00",
+ "upisano": "03.12.2026. 17:34",
  "izbaceni": [
-  {
-   "k": "johnny juzang",
-   "ime": "Johnny Juzang",
-   "tim": "ULK",
-   "s": "P",
-   "l": 6.5,
-   "kvota": 1.79,
-   "kl": "admiral",
-   "pp": 0.6825,
-   "fer": 0.5329,
-   "msig": -0.1197
-  },
   {
    "k": "neal sako",
    "ime": "Neal Sako",
@@ -21,10 +9,10 @@
    "s": "S",
    "l": 7.5,
    "kvota": 1.85,
-   "kl": "admiral",
-   "pp": 0.6814,
-   "fer": 0.5,
-   "msig": 0.3187
+   "kl": "maxbet",
+   "pp": 0.6882,
+   "fer": 0.5128,
+   "msig": 0.3084
   },
   {
    "k": "mouhamet diouf",
@@ -39,16 +27,40 @@
    "msig": 0.1281
   },
   {
+   "k": "johnny juzang",
+   "ime": "Johnny Juzang",
+   "tim": "ULK",
+   "s": "P",
+   "l": 5.5,
+   "kvota": 2.04,
+   "kl": "admiral",
+   "pp": 0.6668,
+   "fer": 0.4706,
+   "msig": -0.131
+  },
+  {
    "k": "tai odiase",
    "ime": "Tai Odiase",
    "tim": "HTA",
    "s": "P",
    "l": 6.5,
-   "kvota": 1.82,
-   "kl": "admiral",
+   "kvota": 1.8,
+   "kl": "maxbet",
    "pp": 0.6497,
-   "fer": 0.525,
+   "fer": 0.5251,
    "msig": -0.3415
+  },
+  {
+   "k": "zach leday",
+   "ime": "Zach Leday",
+   "tim": "HTA",
+   "s": "S",
+   "l": 4.5,
+   "kvota": 1.9,
+   "kl": "maxbet",
+   "pp": 0.6408,
+   "fer": 0.506,
+   "msig": 0.2061
   },
   {
    "k": "chris duarte",
@@ -63,30 +75,6 @@
    "msig": 0.1067
   },
   {
-   "k": "semi ojeleye",
-   "ime": "Semi Ojeleye",
-   "tim": "RED",
-   "s": "P",
-   "l": 6.5,
-   "kvota": 1.92,
-   "kl": "admiral",
-   "pp": 0.6339,
-   "fer": 0.5,
-   "msig": 0.3413
-  },
-  {
-   "k": "zach leday",
-   "ime": "Zach Leday",
-   "tim": "HTA",
-   "s": "S",
-   "l": 4.5,
-   "kvota": 1.9,
-   "kl": "admiral",
-   "pp": 0.6296,
-   "fer": 0.4865,
-   "msig": 0.2214
-  },
-  {
    "k": "andreas obst",
    "ime": "Andreas Obst",
    "tim": "MUN",
@@ -99,28 +87,16 @@
    "msig": 0.3356
   },
   {
-   "k": "christian koloko",
-   "ime": "Christian Koloko",
-   "tim": "RED",
-   "s": "P",
-   "l": 7.5,
-   "kvota": 1.93,
-   "kl": "admiral",
-   "pp": 0.6227,
-   "fer": 0.4993,
-   "msig": 0.138
-  },
-  {
-   "k": "christian koloko",
-   "ime": "Christian Koloko",
-   "tim": "RED",
+   "k": "johannes thiemann",
+   "ime": "Johannes Thiemann",
+   "tim": "MUN",
    "s": "S",
    "l": 4.5,
-   "kvota": 2.2,
-   "kl": "admiral",
-   "pp": 0.6143,
-   "fer": 0.4188,
-   "msig": 0.147
+   "kvota": 1.75,
+   "kl": "maxbet",
+   "pp": 0.6104,
+   "fer": 0.5516,
+   "msig": 0.1852
   },
   {
    "k": "armoni brooks",
@@ -135,6 +111,42 @@
    "msig": 0.3466
   },
   {
+   "k": "moses wright",
+   "ime": "Moses Wright",
+   "tim": "MIL",
+   "s": "S",
+   "l": 6.5,
+   "kvota": 2.2,
+   "kl": "soccerbet",
+   "pp": 0.6052,
+   "fer": 0.4455,
+   "msig": 0.2421
+  },
+  {
+   "k": "semi ojeleye",
+   "ime": "Semi Ojeleye",
+   "tim": "RED",
+   "s": "P",
+   "l": 6.5,
+   "kvota": 1.92,
+   "kl": "admiral",
+   "pp": 0.6048,
+   "fer": 0.5,
+   "msig": 0.3413
+  },
+  {
+   "k": "neal sako",
+   "ime": "Neal Sako",
+   "tim": "PAM",
+   "s": "P",
+   "l": 8.5,
+   "kvota": 1.9,
+   "kl": "maxbet",
+   "pp": 0.6039,
+   "fer": 0.5144,
+   "msig": 0.1796
+  },
+  {
    "k": "robert franks",
    "ime": "Robert Franks",
    "tim": "PAR",
@@ -147,28 +159,16 @@
    "msig": 0.3371
   },
   {
-   "k": "semi ojeleye",
-   "ime": "Semi Ojeleye",
-   "tim": "RED",
-   "s": "S",
-   "l": 2.5,
-   "kvota": 1.85,
-   "kl": "admiral",
-   "pp": 0.5973,
-   "fer": 0.5,
-   "msig": 0.309
-  },
-  {
    "k": "kenan kamenjas",
    "ime": "Kenan Kamenjas",
    "tim": "BAS",
    "s": "P",
    "l": 8.5,
-   "kvota": 1.93,
+   "kvota": 1.92,
    "kl": "admiral",
-   "pp": 0.5971,
-   "fer": 0.4987,
-   "msig": 0.2657
+   "pp": 0.5979,
+   "fer": 0.5,
+   "msig": 0.2648
   },
   {
    "k": "duane washington",
