@@ -1,6 +1,6 @@
 {
 "v": 1,
-"savedAt": 1796337120592,
+"savedAt": 1796337365211,
 "tickets": [
 {
 "id": "adm7579167865",
@@ -119297,6 +119297,64 @@
 ]
 },
 {
+"id": "r15d1-12",
+"date": "2026-12-03",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Walter Tavares",
+"team": "Real Madrid",
+"stat": "P",
+"line": 9.5,
+"odds": 2.02
+},
+{
+"p": "Dario Saric",
+"team": "Anadolu Efes",
+"stat": "S",
+"line": 6.5,
+"odds": 1.95
+},
+{
+"p": "Facundo Campazzo",
+"team": "Real Madrid",
+"stat": "A",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Marko Guduric",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 10.5,
+"odds": 2
+},
+{
+"p": "Vanja Marinkovic",
+"team": "Partizan",
+"stat": "P",
+"line": 5.5,
+"odds": 2
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 2.1
+},
+{
+"p": "Tonye Jekiri",
+"team": "Partizan",
+"stat": "P",
+"line": 8.5,
+"odds": 1.92
+}
+]
+},
+{
 "id": "r15d1-13",
 "date": "2026-12-03",
 "round": "15",
@@ -120143,6 +120201,123 @@
 "refund": 300
 },
 {
+"id": "r15d1-26",
+"date": "2026-12-03",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "MarJon Beauchamp",
+"team": "Bayern",
+"stat": "S",
+"line": 3.5,
+"odds": 2.3
+},
+{
+"p": "Mouhamet Diouf",
+"team": "Virtus Bologna",
+"stat": "S",
+"line": 3.5,
+"odds": 2.45
+},
+{
+"p": "Chuma Okeke",
+"team": "Real Madrid",
+"stat": "P",
+"line": 6.5,
+"odds": 2.01
+},
+{
+"p": "Duane Washington",
+"team": "Bayern",
+"stat": "P",
+"line": 16.5,
+"odds": 2.01
+},
+{
+"p": "Marcus Carr",
+"team": "Virtus Bologna",
+"stat": "A",
+"line": 4.5,
+"odds": 1.85
+},
+{
+"p": "Jimmy Clark III",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 12.5,
+"odds": 2.01
+},
+{
+"p": "Dario Saric",
+"team": "Anadolu Efes",
+"stat": "S",
+"line": 6.5,
+"odds": 1.95
+}
+],
+"refund": 100
+},
+{
+"id": "r15d1-27",
+"date": "2026-12-03",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Ethan Thompson",
+"team": "Partizan",
+"stat": "A",
+"line": 1.5,
+"odds": 1.95
+},
+{
+"p": "Walter Tavares",
+"team": "Real Madrid",
+"stat": "P",
+"line": 9.5,
+"odds": 2.02
+},
+{
+"p": "Kevarrius Hayes",
+"team": "Partizan",
+"stat": "S",
+"line": 4.5,
+"odds": 2.2
+},
+{
+"p": "Talen Horton-Tucker",
+"team": "Fenerbahce",
+"stat": "A",
+"line": 2.5,
+"odds": 1.67
+},
+{
+"p": "Oscar Da Silva",
+"team": "Bayern",
+"stat": "P",
+"line": 7.5,
+"odds": 2.02
+},
+{
+"p": "Jared Rhoden",
+"team": "Paris",
+"stat": "S",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 10.5,
+"odds": 1.93
+}
+]
+},
+{
 "id": "r15d1-28",
 "date": "2026-12-03",
 "round": "15",
@@ -120399,6 +120574,64 @@
 "stat": "P",
 "line": 10.5,
 "odds": 1.92
+}
+]
+},
+{
+"id": "r15d1-32",
+"date": "2026-12-03",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Armoni Brooks",
+"team": "Valencia",
+"stat": "P",
+"line": 14.5,
+"odds": 1.92
+},
+{
+"p": "Kevarrius Hayes",
+"team": "Partizan",
+"stat": "S",
+"line": 4.5,
+"odds": 2.2
+},
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 10.5,
+"odds": 1.93
+},
+{
+"p": "Walter Tavares",
+"team": "Real Madrid",
+"stat": "P",
+"line": 9.5,
+"odds": 2.02
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 15.5,
+"odds": 1.84
+},
+{
+"p": "Trent Frazier",
+"team": "Virtus Bologna",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Dario Brizuela",
+"team": "Barcelona",
+"stat": "P",
+"line": 10.5,
+"odds": 2.02
 }
 ]
 },
@@ -257371,7 +257604,7 @@
 "Kolo 14, dan 2 (25.11.2026; Dubai – Partizan 71:84, Baskonija – Efes 86:81, Real – Žalgiris 108:93, Olimpijakos – Hapoel 104:79): 65 minus tiketa (6.195). Prošla osmica r14d2-48 (Ndiaye P, Malcolm S, Oturu S, Edwards A, Stewart P, Joseph A, Šarić P, Tubelis S; kvota 263,7, isplata 30.590 sa 16%). Tačno jedan promašaj na 7+ parova: r14d2-11 (Ward, 339), -12 (Ward, 339), -21 (Tavares; Miller-McIntyre nije igrao, 200), -28 (Sleva, 100), -29 (Tavares, 500), -50 (Yusta, 300) – povraćaj po pravilu ukupno 1.778, potvrditi sa naloga. Cela Admiral ponuda ispod 62/114 (54%, ravnomerno +5,3 jed); naš izbor stavke 43/76 (57%), po mestima 283/508 (56%). Po proceni: ≥0,62 62%, 0,58–0,62 57%, 0,54–0,58 59%, <0,54 samo 38% (91 mesto). Raspodela: stavka najviše 9 tiketa (14%), igrač 13 (20%); 1 čist i 6 sa jednim promašajem, više nego nasumičan raspored istih parova (0,74 i 4,4) – 20.11. i 24.11. (veća zastupljenost) bili su ispod nasumičnog. Najteži padovi (po 9 tiketa): Tavares P 9,5 (16), Mičić P 13,5 (16), Ward S 3,5 (4), Vezenkov P 20,5 (21), Fournier P 17,5 (23), Saben Lee A 2,5 (8).",
 "Kolo 14, 25.11.2026, opsezi: 26 tiketa (2.600, od toga 100 dodatni tiket sa 3 opsega), nijedan dobitan. Naših 45 opsega: prošlo 10 (22%), ravnomerno −13,7 jed; cela ponuda 124 opsega, prošlo 40 (32%), −1,1. Kabengele 5–10 pao sa 11 poena. Dan ukupno: uloženo 8.695 (u aplikaciji 8.795 – jedan planirani tiket od 100 nije odigran, još nepoznato koji), vraćeno ~32.368 (30.590 + 1.778).",
 "25.11.2026 uveče: na računu 31.506 posle kola. Dobitni r14d2-48 isplaćen 29.728 (Nikola, 26.11.), a ne 30.590 po kvotama iz plana – verovatno su kvote pale do uplate (uz bonus 16% stvarna kvota ~256,3 umesto 263,7), pa su povraćaji tačno 1.778 kao po pravilu (29.728 + 1.778 = 31.506). Nikola povlači 30.000; ostatak 1.506 ide van igre i ne računa se za sledeći budžet.",
-"Kolo 15, 3.12.2026 (prvo posle pauze): 76 tiketa (50 osmica × 100, 20 desetki × 50, 10 dvanaestica × 50, bez 4 neodigrana sa Payneom; Payne P 13,5 @1,92 na 6), uloženo 6.100, nijedan dobitan. Povraćaji po pravilu ~600: r15d1-25 300, r15d1-42 200 i r15d1-50 100 (kod 42 i 50 po jedan igrač nije igrao – Marinković, Beauchamp – pa je preostala kvota niža); čeka potvrdu iznosa. Opsezi 15 × 100 = 1.500, nijedan dobitan (naš bazen 21% prema 34% cele ponude). Cela ponuda minusa 53%, naš izbor po mestima 55%."
+"Kolo 15, 3.12.2026 (prvo posle pauze): 80 tiketa (50 osmica × 100, 20 desetki × 50, 10 dvanaestica × 50; Payne P spušten na 13,5 @1,92 na 6 tiketa, a na 4 (12, 26, 27, 32) odigran bez Paynea, pa su to sedmice), uloženo 6.500, nijedan dobitan. Povraćaji po pravilu ~700: r15d1-25 300, -42 200, -50 100, -26 100 (kod 42, 50 i 26 po jedan igrač nije igrao – Marinković, Beauchamp – pa je preostala kvota niža; za 26 nije sigurno da Admiral daje povraćaj); čeka potvrdu iznosa. Opsezi 15 × 100 = 1.500, nijedan dobitan (naš bazen 21% prema 34% cele ponude). Cela ponuda minusa 53%, naš izbor po mestima 55%."
 ]
 },
 "offerSnaps": [
