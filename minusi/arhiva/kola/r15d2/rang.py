@@ -3,7 +3,7 @@ kalibrisana verovatnoća iz provere modela: logit p = 0,071 + 0,83·logit(trži�
 import json,math,sys
 D='minusi/arhiva/kola/r15d2'
 lg=lambda p: math.log(p/(1-p)); sg=lambda z: 1/(1+math.exp(-z))
-S=json.load(open(f'{D}/sel_sve.json'))
+S=json.load(open(f'{D}/'+(sys.argv[1] if len(sys.argv)>1 and not sys.argv[1].startswith('-') else 'sel_sve.json')))
 pool={(x['p'],x['s']):x for x in json.load(open(f'{D}/pool.json'))['pool']} if isinstance(json.load(open(f'{D}/pool.json')),dict) else {}
 out=[]
 for x in S:
@@ -12,7 +12,7 @@ for x in S:
     pc=sg(0.071+0.83*lg(x['fair'])+0.412*(lg(m)-lg(x['fair'])))
     z=dict(x); z['mix']=round(m,4); z['pcal']=round(pc,4); out.append(z)
 out.sort(key=lambda z:-z['mix'])
-json.dump(out,open(f'{D}/rang.json','w'),ensure_ascii=False)
+json.dump(out,open(f'{D}/'+('rang_b.json' if len(sys.argv)>1 and sys.argv[1]=='sel_sve_b.json' else 'rang.json'),'w'),ensure_ascii=False)
 if '-v' in sys.argv:
     for i,z in enumerate(out,1):
         if z['s']=='S' and '-s' not in sys.argv: continue
