@@ -141,12 +141,36 @@ def razlozi(i, s, l, u, moja, tudja, K):
         pros = sum(r[s] for r in g) / n
         n_o, n_u = sum(r[s] > l for r in g), sum(r[s] < l for r in g)
         d = sg(n_o - n_u) or sg(pros - l)
-        if d > 0:
+        vrh = sorted((r[s] for r in g), reverse=True)
+        if d > 0 and pros < l:
+            # 4.12.2026: prosek ispod granice, a češće je preko -> prosek spuštaju pojedinačne slabe utakmice
+            slabe = sorted(v for v in vrh if v <= l - max(3, 0.3 * l))[:2]
+            T.append(dict(p=2, d=1, t=f"Ove sezone u proseku daje {oko(pros, s)}, ali taj prosek spuštaju pojedinačne slabe utakmice"
+                                      + (f" ({spisak([str(v) for v in slabe])})" if slabe else '') + f"; granicu od {zr(l)} prebacio je u {n_o} od {n} {utak(n)}.",
+                          kr='češće je preko nego ispod ove granice'))
+        elif d > 0:
             T.append(dict(p=2, d=1, t=f"Ove sezone daje {oko(pros, s)} po utakmici i granicu od {zr(l)} prebacio je u {n_o} od {n} {utak(n)}.",
                           kr='redovno prebacuje ovu granicu' if n_o * 3 >= n * 2 else 'češće je preko nego ispod ove granice'))
+        elif d < 0 and pros > l:
+            # 4.12.2026: prosek iznad granice, a češće je ispod -> prosek podižu pojedinačne velike utakmice (Edwards: 32)
+            velike = [v for v in vrh if v >= l + max(3, 0.3 * l)][:2]
+            T.append(dict(p=2, d=-1, t=f"Ove sezone u proseku daje {oko(pros, s)}, ali taj prosek podižu pojedinačne velike utakmice"
+                                       + (f" ({spisak([str(v) for v in velike])})" if velike else '') + f"; ispod {zr(l)} je ostao u {n_u} od {n} {utak(n)}.",
+                          kr='češće ostaje ispod nego preko ove granice'))
         elif d < 0:
             T.append(dict(p=2, d=-1, t=f"Ove sezone daje {oko(pros, s)} po utakmici; ispod {zr(l)} je ostao u {n_u} od {n} {utak(n)}.",
                           kr='u većini utakmica ostaje ispod ove granice' if n_u * 3 >= n * 2 else 'češće ostaje ispod nego preko ove granice'))
+        # 4.12.2026: jedna izuzetna utakmica pomera prosek preko granice (Edwards 15,9 sa utakmicom od 32, bez nje 14,7)
+        if n >= 6:
+            vals = [r[s] for r in g]
+            mx, mn = max(vals), min(vals)
+            bez_mx, bez_mn = (sum(vals) - mx) / (n - 1), (sum(vals) - mn) / (n - 1)
+            if pros > l and mx >= 1.7 * pros and bez_mx <= l + 0.3:
+                T.append(dict(p=3, d=-1, t=f"Prosek mu podiže jedna utakmica od {mx} {imenica(mx, s)}; bez nje daje {oko(bez_mx, s)} po utakmici.",
+                              kr=f"prosek mu podiže jedna utakmica od {mx} {imenica(mx, s)}"))
+            elif pros < l and pros >= 3 and mn <= 0.3 * pros and bez_mn >= l - 0.3:
+                T.append(dict(p=3, d=1, t=f"Prosek mu spušta jedna utakmica od {mn} {imenica(mn, s)}; bez nje daje {oko(bez_mn, s)} po utakmici.",
+                              kr=f"prosek mu spušta jedna utakmica od {mn} {imenica(mn, s)}"))
         # forma
         if n >= 4:
             l3 = [r[s] for r in g[-3:]]
@@ -217,9 +241,14 @@ def razlozi(i, s, l, u, moja, tudja, K):
         m3 = sum(pm[-3:]) / 3
         m_baza = (i.get('odsustvo') or {}).get('min_staro', i['min'])
         if abs(m3 - m_baza) >= 3 and not i.get('odsustvo'):
+            # 4.12.2026: smer kao u naučenom spoju (osobina mt, kola 4-14): posle tri utakmice sa više minuta nego inače
+            # igrač češće ostaje ispod granice (minutaža se vraća ka uobičajenoj), posle manje minuta češće prebacuje
             vise = m3 > m_baza
-            T.append(dict(p=4, d=1 if vise else -1, t=f"U poslednjim utakmicama igra {'više' if vise else 'manje'} nego ranije ({spisak([str(m) for m in pm[-3:]])} minuta).",
-                          kr=f"u poslednje vreme igra {'više' if vise else 'manje'}"))
+            T.append(dict(p=4, d=-1 if vise else 1,
+                          t=f"U poslednje tri utakmice igrao je {'više' if vise else 'manje'} nego inače ({spisak([str(m) for m in pm[-3:]])} minuta, "
+                            f"a obično igra {oko(m_baza, 'min')}); "
+                            + ('takav skok minutaže se najčešće ne zadrži.' if vise else 'minutaža se posle takvog pada najčešće vrati na uobičajenu.'),
+                          kr=f"u poslednje tri utakmice igrao je {'više' if vise else 'manje'} nego inače"))
     if i.get('min_cv', 0) >= 0.35:
         T.append(dict(p=8, d=-1, t='Minutaža mu dosta varira od utakmice do utakmice, pa je teško računati na veliki učinak.', kr='minutaža mu varira'))
     # 3) protivnik
@@ -258,6 +287,12 @@ def razlozi(i, s, l, u, moja, tudja, K):
     # 5) saigrači: odsutni i povratak
     # odsutni saigrači: potvrđeno (izveštaj o povredama, sastav) ili samo pretpostavka (nema ih ni kod jedne kladionice)
     ned = [j for j in moja.get('nedostaju', []) if j['k'] != i['k']]
+    # 4.12.2026: i igrači rotacije koji ne igraju po izveštaju (Mitoglou), ako izostanak nije star (do 2 propuštene utakmice);
+    # dugi izostanci su već u brojkama ostalih
+    _uk = {j['k'] for j in ned}
+    _od = {j['k']: j.get('odsutan', 0) for j in moja['igraci']}
+    ned = [j for j in ned if _od.get(j['k'], 0) <= 2] + [dict(k=j['k'], ime=j['ime'], min=j['min'], pos=j['pos'], zasto='van igre')
+           for j in moja['igraci'] if j.get('ne_igra') and j['k'] != i['k'] and j['k'] not in _uk and j.get('min', 0) >= 10 and j.get('odsutan', 0) <= 2]
     pot = [j for j in ned if j.get('zasto') != 'nije u ponudi kladionica']
     pre = [j for j in ned if j.get('zasto') == 'nije u ponudi kladionica']
     if pot:
@@ -328,7 +363,7 @@ def razlozi(i, s, l, u, moja, tudja, K):
     return T
 
 
-def analiza(i, s, pr, u, moja, tudja, K, najvise=6, protiv=0):
+def analiza(i, s, pr, u, moja, tudja, K, najvise=6, protiv=0, rizik=False):
     """Rečenice u prilog strani pr['strana'] na granici pr['l'] (najviše `najvise`, prva je zaključak ako ga ima);
     sa protiv>0 vraća (za, protiv) sa do `protiv` rečenica koje govore protiv."""
     smer = 1 if pr['strana'] == 'o' else -1
@@ -346,6 +381,12 @@ def analiza(i, s, pr, u, moja, tudja, K, najvise=6, protiv=0):
                 y['t'] = y['t'][:-1] + ', iz ovih razloga:'
     za = [y['t'] for y in Z if y.get('zak')] + [y['t'] for y in ostali]
     za = za[:najvise]
+    if rizik:
+        # 4.12.2026: najjači razlog protiv, ako je važan (Tubelis ispod 12,5, a u poslednje tri 15, 17 i 21 poen)
+        pr_ = [y for y in T if y['d'] == -smer and not y.get('zak') and y['p'] <= 5]
+        if pr_:
+            t0 = pr_[0]['t']
+            za.append('Rizik: ' + t0[0].lower() + t0[1:] if not t0[:1].isupper() or t0.split(' ')[0] in ('U', 'Ove', 'Kod', 'Kao', 'Prvi', 'Glavni', 'Jedna', 'Nije', 'Igra', 'Dolazi', 'Protiv', 'Obe', 'Otkad', 'Vraća', 'Na', 'Minutaža') else 'Rizik: ' + t0)
     if not protiv:
         return za
     return za, [y['t'] for y in T if y['d'] == -smer][:protiv]

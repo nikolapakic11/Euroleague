@@ -143,3 +143,12 @@ Zakazani zadaci su isključeni (odluka 5.11.2026): ništa se ne pokreće samo. S
   od 12.11. je ukinuto: izostanke sada meri spoj.
 
 - Svako jutro: `python3 spoj/posle_kola.py` pre `dan.py --jutro`; ispisuje i učinak sajta po pravilu od 13.11. i upozorava kad padne ispod očekivanog.
+
+## 4.12.2026: pozicije i obrazloženja
+- Roster sa pozicijama (`baza/rosteri/`) bio je od 7.11.; 12 kasnijih pojačanja nije imalo poziciju, pa ih je model vodio kao krila
+  (Evans, K. Hayes, Huertas, Reeves kao bekovi, Koloko, Powell, Smits, Perrin kao centri). Osveženo (`<KOD>_2026-12-04.json`);
+  `build.py` sada upozorava kad neko nema poziciju. Evans A ispod 3,5 je posle ispravke povučen sa sajta.
+- Obrazloženja (Nikola: „neka budu smislena i logična“): očekivanje u zaključku je procena modela kad je na strani predloga
+  (ranije računato unazad iz verovatnoće: Tubelis „oko 9“ uz prosek 13); novi razlozi: jedna izuzetna utakmica koja pomera prosek,
+  skok minutaže u poslednje tri (smer kao u naučenom spoju: više minuta -> češće ispod), sveži izostanci saigrača (do 2 utakmice);
+  na kartici predloga poslednji red „Rizik:“ je najjači razlog protiv.

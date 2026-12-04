@@ -31,3 +31,6 @@ for f in glob.glob(BAZA+'/zapisnici/*.json'):
             rows.append(dict(g=gc,r=g['round'],d=g['date'],team=tm,opp=opp[0].strip() if opp else '',k=k,name=p['Player'],min=m,P=p['Points'],S=p['TotalRebounds'],A=p['Assistances'],st=p.get('IsStarter',0),pos=grp(POS.get(k,''))))
 json.dump(rows,open(BAZA+'/rows.json','w'))
 print(len(rows), collections.Counter(r['pos'] for r in rows))
+# 4.12.2026: igrači bez pozicije (pojačanja posle preuzimanja rostera) model vodi kao krila -> greška u procenama
+_bez=sorted({r['name'] for r in rows if r['pos']=='?' and r['d']>=max(x['d'] for x in rows)[:4]})
+if _bez: print('UPOZORENJE: bez pozicije (osveži baza/rosteri sa .../clubs/<kod>/people):', _bez)

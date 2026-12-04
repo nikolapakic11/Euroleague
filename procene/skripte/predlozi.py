@@ -141,7 +141,7 @@ def izaberi(tabla, K=None, sve=False):
                                 kand.append((gk, True))
                     for pr, iz_k in kand:
                         z = next((z for z in i['s'][s]['linije'] if z['kl'] == pr['kl'] and z['l'] == pr['l']), {})
-                        an = OB.analiza(i, s, pr, u, st, tudja, K, broj_tacaka(pr['pp'])) if K and not iz_k else []
+                        an = OB.analiza(i, s, pr, u, st, tudja, K, broj_tacaka(pr['pp']), rizik=True) if K and not iz_k else []
                         out.append(dict(g=u['g'], dan=u['dan'], vreme=u['vreme'], k=i['k'], ime=i['ime'], tim=st['tim'], prot=st['prot'],
                                         s=s, strana=pr['strana'], l=pr['l'], kl=pr['kl'], kvota=pr['kvota'], pp=pr['pp'], ev=pr['ev'],
                                         nivo=pr['nivo'], rang=pr['rang'], fer=pr.get('fer'), ostale=pr.get('ostale', []), knjige=pr.get('knjige', []), soft=pr.get('soft'),
@@ -313,7 +313,14 @@ def primeni_spoj(tabla, P):
                         continue
                     x = i['s'][s]
                     Z = [z for z in x['linije'] if z.get('m', 1) and z['l'] == p['l']]
-                    x['mu'], x['q'] = p['mu'], p['q']
+                    # 4.12.2026 (Nikola: „neka obrazloženja budu smislena i logična“): kad je procena modela na strani predloga,
+                    # prikazuje se ona (Tubelis: model 11,9 za granicu 12,5, a ne 9 izračunato unazad iz verovatnoće);
+                    # samo kad nije, očekivanje se računa unazad iz verovatnoće spoja, da strana i očekivanje uvek budu u skladu
+                    own = x.get('mu')
+                    if own is not None and ((p['strana'] == 'u' and own <= p['l'] - 0.3) or (p['strana'] == 'o' and own >= p['l'] + 0.3)):
+                        p['mu'], p['q'] = own, x['q']
+                    else:
+                        x['mu'], x['q'] = p['mu'], p['q']
                     x['ng_spoj'] = dict(strana=p['strana'], l=p['l'], pp=p['pp'], neodl=False,
                                         pm=round(sum(z.get('pm', z['pc']) for z in Z) / len(Z), 3) if Z else p.get('pm'),
                                         fer=round(sum(z.get('trk', z.get('tr', z['pc'])) for z in Z) / len(Z), 3) if Z else p.get('fer_o'))
@@ -566,7 +573,7 @@ def main():
             if p.get('spoj') and (p['g'], p['k']) in idx:
                 u, st_i, i = idx[(p['g'], p['k'])]
                 tudja = next(x for x in u['strane'] if x is not st_i)
-                p['analiza'] = OB.analiza(i, p['s'], i['s'][p['s']]['pred'], u, st_i, tudja, K_ob, broj_tacaka(p['pp']))
+                p['analiza'] = OB.analiza(i, p['s'], i['s'][p['s']]['pred'], u, st_i, tudja, K_ob, broj_tacaka(p['pp']), rizik=True)
         for d, L in IZBACENI_MM.items():         # dnevnik za proveru slaganja (spoj/provera.py)
             dput = os.path.join(PROCENE, '..', 'spoj', 'dnevnik', f'izbaceni_{d}.json')
             os.makedirs(os.path.dirname(dput), exist_ok=True)

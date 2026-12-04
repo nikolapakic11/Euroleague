@@ -1,7 +1,19 @@
 {
  "dan": "2026-12-04",
- "upisano": "04.12.2026. 13:44",
+ "upisano": "04.12.2026. 14:29",
  "izbaceni": [
+  {
+   "k": "guerschon yabusele",
+   "ime": "Guerschon Yabusele",
+   "tim": "PAN",
+   "s": "S",
+   "l": 5.5,
+   "kvota": 1.75,
+   "kl": "mozzart",
+   "pp": 0.6553,
+   "fer": 0.5683,
+   "msig": 0.3097
+  },
   {
    "k": "cory joseph",
    "ime": "Cory Joseph",
@@ -10,21 +22,9 @@
    "l": 3.5,
    "kvota": 1.7,
    "kl": "admiral",
-   "pp": 0.6461,
+   "pp": 0.6477,
    "fer": 0.5405,
-   "msig": -0.4584
-  },
-  {
-   "k": "scottie wilbekin",
-   "ime": "Scottie Wilbekin",
-   "tim": "BES",
-   "s": "A",
-   "l": 3.5,
-   "kvota": 1.78,
-   "kl": "soccerbet",
-   "pp": 0.6414,
-   "fer": 0.5379,
-   "msig": 0.1542
+   "msig": -0.4456
   },
   {
    "k": "dustin sleva",
@@ -34,9 +34,21 @@
    "l": 5.5,
    "kvota": 1.92,
    "kl": "admiral",
-   "pp": 0.6404,
+   "pp": 0.6381,
    "fer": 0.5,
-   "msig": 0.242
+   "msig": 0.2231
+  },
+  {
+   "k": "scottie wilbekin",
+   "ime": "Scottie Wilbekin",
+   "tim": "BES",
+   "s": "A",
+   "l": 3.5,
+   "kvota": 1.8,
+   "kl": "mozzart",
+   "pp": 0.6343,
+   "fer": 0.5318,
+   "msig": 0.132
   },
   {
    "k": "daquan jeffries",
@@ -46,33 +58,9 @@
    "l": 5.5,
    "kvota": 1.92,
    "kl": "admiral",
-   "pp": 0.6333,
+   "pp": 0.6342,
    "fer": 0.5,
-   "msig": -0.116
-  },
-  {
-   "k": "evan fournier",
-   "ime": "Evan Fournier",
-   "tim": "OLY",
-   "s": "P",
-   "l": 17.5,
-   "kvota": 1.91,
-   "kl": "admiral",
-   "pp": 0.6322,
-   "fer": 0.5013,
-   "msig": 0.272
-  },
-  {
-   "k": "evan fournier",
-   "ime": "Evan Fournier",
-   "tim": "OLY",
-   "s": "A",
-   "l": 4.5,
-   "kvota": 1.6,
-   "kl": "maxbet",
-   "pp": 0.6292,
-   "fer": 0.5733,
-   "msig": -0.2043
+   "msig": -0.1102
   },
   {
    "k": "scottie wilbekin",
@@ -82,9 +70,21 @@
    "l": 11.5,
    "kvota": 2.02,
    "kl": "admiral",
-   "pp": 0.6283,
-   "fer": 0.4715,
-   "msig": 0.2783
+   "pp": 0.6304,
+   "fer": 0.4753,
+   "msig": 0.2727
+  },
+  {
+   "k": "evan fournier",
+   "ime": "Evan Fournier",
+   "tim": "OLY",
+   "s": "P",
+   "l": 17.5,
+   "kvota": 1.95,
+   "kl": "mozzart",
+   "pp": 0.6285,
+   "fer": 0.4973,
+   "msig": 0.265
   },
   {
    "k": "daquan jeffries",
@@ -94,9 +94,9 @@
    "l": 2.5,
    "kvota": 1.75,
    "kl": "admiral",
-   "pp": 0.6272,
+   "pp": 0.6279,
    "fer": 0.527,
-   "msig": -0.0933
+   "msig": -0.0834
   },
   {
    "k": "sasha vezenkov",
@@ -104,11 +104,23 @@
    "tim": "OLY",
    "s": "P",
    "l": 22.5,
-   "kvota": 1.92,
-   "kl": "admiral",
-   "pp": 0.6265,
+   "kvota": 1.9,
+   "kl": "maxbet",
+   "pp": 0.6251,
    "fer": 0.5,
-   "msig": 0.2659
+   "msig": 0.2557
+  },
+  {
+   "k": "evan fournier",
+   "ime": "Evan Fournier",
+   "tim": "OLY",
+   "s": "A",
+   "l": 4.5,
+   "kvota": 1.75,
+   "kl": "mozzart",
+   "pp": 0.6194,
+   "fer": 0.5579,
+   "msig": -0.1961
   },
   {
    "k": "cory joseph",
@@ -118,9 +130,9 @@
    "l": 8.5,
    "kvota": 1.83,
    "kl": "admiral",
-   "pp": 0.6027,
-   "fer": 0.5232,
-   "msig": -0.4795
+   "pp": 0.6031,
+   "fer": 0.5241,
+   "msig": -0.4816
   },
   {
    "k": "sasha vezenkov",
@@ -130,9 +142,9 @@
    "l": 5.5,
    "kvota": 1.98,
    "kl": "admiral",
-   "pp": 0.6009,
-   "fer": 0.4663,
-   "msig": 0.2681
+   "pp": 0.6005,
+   "fer": 0.468,
+   "msig": 0.2475
   },
   {
    "k": "marius grigonis",
@@ -142,9 +154,21 @@
    "l": 1.5,
    "kvota": 2.05,
    "kl": "admiral",
-   "pp": 0.5981,
+   "pp": 0.5988,
    "fer": 0.4489,
-   "msig": 0.3049
+   "msig": 0.314
+  },
+  {
+   "k": "filip petrusev",
+   "ime": "Filip Petrusev",
+   "tim": "DUB",
+   "s": "P",
+   "l": 8.5,
+   "kvota": 1.78,
+   "kl": "maxbet",
+   "pp": 0.5984,
+   "fer": 0.5291,
+   "msig": 0.2316
   },
   {
    "k": "nathan sestina",
@@ -154,33 +178,9 @@
    "l": 5.5,
    "kvota": 1.8,
    "kl": "admiral",
-   "pp": 0.5948,
+   "pp": 0.5947,
    "fer": 0.529,
-   "msig": -0.3337
-  },
-  {
-   "k": "filip petrusev",
-   "ime": "Filip Petrusev",
-   "tim": "DUB",
-   "s": "P",
-   "l": 8.5,
-   "kvota": 1.8,
-   "kl": "admiral",
-   "pp": 0.5939,
-   "fer": 0.529,
-   "msig": 0.2009
-  },
-  {
-   "k": "jonas valanciunas",
-   "ime": "Jonas Valanciunas",
-   "tim": "ZAL",
-   "s": "P",
-   "l": 12.5,
-   "kvota": 2.02,
-   "kl": "admiral",
-   "pp": 0.5859,
-   "fer": 0.4724,
-   "msig": 0.3407
+   "msig": -0.335
   }
  ]
 }
