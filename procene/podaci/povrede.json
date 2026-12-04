@@ -1,6 +1,6 @@
 {
  "kolo": 15,
- "at": "04.12.2026. 14:24",
+ "at": "04.12.2026. 22:27",
  "izvori": [
   "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/"
  ],
@@ -26,37 +26,37 @@
   "eleftherios mantzoukas": {
    "tim": "PAN",
    "stanje": "van",
-   "tekst": "Out: DNP in Rounds 9-14 (coach's decision) | Eurohoops: Lefteris Mantzoukas has been ruled out for the last four rounds",
+   "tekst": "Out: Not included in 12-man roster after DNP in Rounds 9-14 (coach's decision) | Eurohoops: Lefteris Mantzoukas has been ruled out for the last four rounds",
    "izvor": "basketnews"
   },
   "kostas sloukas": {
    "tim": "PAN",
    "stanje": "igra",
-   "tekst": "Expected: DNP in Round 14 (knee swelling). Returned to team practices | Eurohoops: Kostas Sloukas was ruled out in Round 14, but he is available for Round 15",
+   "tekst": "Ready: Included in 12-man roster after DNP in Round 14 (knee swelling) | Eurohoops: Kostas Sloukas was ruled out in Round 14, but he is available for Round 15",
    "izvor": "basketnews"
   },
   "dovydas giedraitis": {
    "tim": "ZAL",
    "stanje": "van",
-   "tekst": "Out: Set to undergo knee surgery after an injury playing for national team. Will miss several months (12.02) | Eurohoops: Deividas Sirvydis, Marek Blazevic and Dovydas Giedraitis were with the Lithuanian national team and therefore missed Round 14.",
+   "tekst": "Out: Underwent knee surgery after an injury playing for national team (12.04). Will miss about five months | Eurohoops: Deividas Sirvydis, Marek Blazevic and Dovydas Giedraitis were with the Lithuanian national team and therefore missed Round 14.",
    "izvor": "basketnews"
   },
   "nigel williams goss": {
    "tim": "ZAL",
-   "stanje": "upitan",
-   "tekst": "Uncertain: Ruled out for Round 14 ( Aggravated previous hamstring injury in Round 6 ) Player status color guide Ready The player is fully ready to play. Expected The player is expected to play, but it's not confirmed. Questionable There is a 50-50 chance about the player's availability. Game-time Th | Eurohoops: Nigel Williams-Goss last played in Round 6",
+   "stanje": "van",
+   "tekst": "Out: Ruled out for Round 15 ( Aggravated previous hamstring injury in Round 6 ) Player status color guide Ready The player is fully ready to play. Expected The player is expected to play, but it's not confirmed. Questionable There is a 50-50 chance about the player's availability. Game-time The fina | Eurohoops: Nigel Williams-Goss last played in Round 6",
    "izvor": "basketnews"
   },
   "marek blazevic": {
    "tim": "ZAL",
-   "stanje": "upitan",
-   "tekst": "Uncertain: Ruled out for Round 14 (national team duties) after DNP in Rounds 8-13 (coach's decision) | Eurohoops: Deividas Sirvydis, Marek Blazevic and Dovydas Giedraitis were with the Lithuanian national team and therefore missed Round 14.",
+   "stanje": "igra",
+   "tekst": "Ready: Included in 12-man roster after DNP in Round 14 (national team duties) and Rounds 8-13 (coach's decision) | Eurohoops: Deividas Sirvydis, Marek Blazevic and Dovydas Giedraitis were with the Lithuanian national team and therefore missed Round 14.",
    "izvor": "basketnews"
   },
   "deividas sirvydis": {
    "tim": "ZAL",
-   "stanje": "upitan",
-   "tekst": "Uncertain: Ruled out for Round 14 (national team duties) after DNP in Rounds 8-13 (coach's decision) | Eurohoops: Deividas Sirvydis, Marek Blazevic and Dovydas Giedraitis were with the Lithuanian national team and therefore missed Round 14.",
+   "stanje": "van",
+   "tekst": "Out: Not included in 12-man roster after DNP in Round 14 (national team duties) and Rounds 8-13 (coach's decision) | Eurohoops: Deividas Sirvydis, Marek Blazevic and Dovydas Giedraitis were with the Lithuanian national team and therefore missed Round 14.",
    "izvor": "basketnews"
   },
   "davis bertans": {
@@ -67,14 +67,14 @@
   },
   "davion mintz": {
    "tim": "DUB",
-   "stanje": "upitan",
-   "tekst": "Game-time: Traveled with the team for Round 15 after DNP in Round 14 (coach's decision) | Eurohoops: Davion Mintz was not on the gameday roster in Rounds 12, 13 or 14",
+   "stanje": "igra",
+   "tekst": "Ready: Included in 12-man roster after DNP in Round 14 (coach's decision) | Eurohoops: Davion Mintz was not on the gameday roster in Rounds 12, 13 or 14",
    "izvor": "basketnews"
   },
   "klemen prepelic": {
    "tim": "DUB",
-   "stanje": "upitan",
-   "tekst": "Game-time: Traveled with the team for Round 15 after DNP in Round 14 (national team duties) and in Rounds 8-13 (coach's decision) | Eurohoops: Klemen Prepelic has not featured in the EuroLeague so far this season",
+   "stanje": "van",
+   "tekst": "Out: Not included in 12-man roster after travelling with the team for Round 15 following DNP in Round 14 (national team duties) and in Rounds 8-13 (coach's decision) | Eurohoops: Klemen Prepelic has not featured in the EuroLeague so far this season",
    "izvor": "basketnews"
   },
   "jean montero": {
@@ -92,7 +92,7 @@
   "codi miller mcintyre": {
    "tim": "OLY",
    "stanje": "igra",
-   "tekst": "Expected: DNP in Round 14 (Illness) | Eurohoops: Codi Miller-McIntyre was a late scratch for Round 14 due to illness, but he is back available for Round 15",
+   "tekst": "Ready: Included in 12-man roster after DNP in Round 14 (Illness) | Eurohoops: Codi Miller-McIntyre was a late scratch for Round 14 due to illness, but he is back available for Round 15",
    "izvor": "basketnews"
   },
   "mike james": {
@@ -103,50 +103,80 @@
   },
   "yagiz aksu": {
    "tim": "BES",
-   "stanje": "upitan",
-   "tekst": "Uncertain: DNP in Rounds 1-14 (coach's decision)",
+   "stanje": "van",
+   "tekst": "Out: Not included in 12-man roster after DNP in Rounds 1-14 (coach's decision)",
+   "izvor": "basketnews"
+  },
+  "furkan korkmaz": {
+   "tim": "BES",
+   "stanje": "van",
+   "tekst": "Out: Not included in 12-man roster (coach's decision)",
    "izvor": "basketnews"
   },
   "jaylen nowell": {
    "tim": "BES",
    "stanje": "igra",
-   "tekst": "Expected: Expected to return for Round 15 after undergoing surgery on his broken nose (11.10)",
+   "tekst": "Ready: Included in 12-man roster for Round 15 after undergoing surgery on his broken nose (11.10)",
    "izvor": "basketnews"
   },
   "eugene omoruyi": {
    "tim": "BES",
-   "stanje": "upitan",
-   "tekst": "Uncertain: DNP in Round 14 (undisclosed)",
+   "stanje": "igra",
+   "tekst": "Ready: Included in 12-man roster after DNP in Round 14 (undisclosed)",
+   "izvor": "basketnews"
+  },
+  "mady sissoko": {
+   "tim": "BES",
+   "stanje": "igra",
+   "tekst": "Ready: Included in 12-man roster after not playing in Round 14 despite being included in the roster",
    "izvor": "basketnews"
   },
   "thomas walkup": {
    "tim": "DUB",
-   "stanje": "upitan",
-   "tekst": "Game-time: DNP in Round 14 (back) FC Bayern Munich",
+   "stanje": "van",
+   "tekst": "Out: Not included in 12-man roster after DNP in Round 14 (back) FC Bayern Munich",
    "izvor": "basketnews"
   },
   "juhann begarin": {
    "tim": "ASV",
-   "stanje": "upitan",
-   "tekst": "Uncertain: DNP in Rounds 8-14 (undisclosed injury). DNP in the domestic cup (12.02)",
+   "stanje": "van",
+   "tekst": "Out: Not included in 12-man roster after DNP in Rounds 8-14 (undisclosed injury). DNP in the domestic cup (12.02)",
+   "izvor": "basketnews"
+  },
+  "jae crowder": {
+   "tim": "ASV",
+   "stanje": "van",
+   "tekst": "Out: Not included in 12-man roster (coach's decision)",
+   "izvor": "basketnews"
+  },
+  "mathis dossou yovo": {
+   "tim": "ASV",
+   "stanje": "van",
+   "tekst": "Out: Not included in 12-man roster (coach's decision)",
    "izvor": "basketnews"
   },
   "yves pons": {
    "tim": "ASV",
-   "stanje": "upitan",
-   "tekst": "Uncertain: DNP in Rounds 12-14 (undisclosed injury).Played in the domestic cup (12.02)",
+   "stanje": "igra",
+   "tekst": "Ready: Included in 12-man roster after DNP in Rounds 12-14 (undisclosed injury).Played in the domestic cup (12.02)",
    "izvor": "basketnews"
   },
   "lorenz sanz": {
    "tim": "ASV",
-   "stanje": "upitan",
-   "tekst": "Uncertain: DNP in Rounds 10-14 (coach's decision). DNP in the domestic cup (12.02) Maccabi Rapyd Tel Aviv",
+   "stanje": "van",
+   "tekst": "Out: Not included in 12-man roster after DNP in Rounds 10-14 (coach's decision). DNP in the domestic cup (12.02) Maccabi Rapyd Tel Aviv",
    "izvor": "basketnews"
   },
   "georgios bourneles": {
    "tim": "OLY",
-   "stanje": "upitan",
-   "tekst": "Doubtful: DNP in Rounds 1-14 (coach's decision)",
+   "stanje": "van",
+   "tekst": "Out: Not included in 12-man roster after DNP in Rounds 1-14 (coach's decision)",
+   "izvor": "basketnews"
+  },
+  "bryant dunston": {
+   "tim": "OLY",
+   "stanje": "van",
+   "tekst": "Out: Not included in 12-man roster (coach's decision)",
    "izvor": "basketnews"
   },
   "antonis karagiannidis": {
@@ -157,8 +187,8 @@
   },
   "panagiotis kalaitzakis": {
    "tim": "PAN",
-   "stanje": "upitan",
-   "tekst": "Uncertain: DNP in Rounds 13-14 (coach's decision)",
+   "stanje": "van",
+   "tekst": "Out: Not included in 12-man roster after DNP in Rounds 13-14 (coach's decision)",
    "izvor": "basketnews"
   },
   "ioannis kouzeloglou": {
@@ -169,14 +199,20 @@
   },
   "dimitris moraitis": {
    "tim": "PAN",
-   "stanje": "upitan",
-   "tekst": "Uncertain: DNP in Rounds 8-14 (coach's decision)",
+   "stanje": "van",
+   "tekst": "Out: Not included in 12-man roster after DNP in Rounds 8-14 (coach's decision)",
    "izvor": "basketnews"
   },
   "iason varvaritis": {
    "tim": "PAN",
-   "stanje": "upitan",
-   "tekst": "Uncertain: DNP in Rounds 1-14 (coach's decision) Paris Basketball",
+   "stanje": "van",
+   "tekst": "Out: Not included in 12-man roster after DNP in Rounds 1-14 (coach's decision) Paris Basketball",
+   "izvor": "basketnews"
+  },
+  "kaodirichi akobundu ehiogu": {
+   "tim": "ZAL",
+   "stanje": "van",
+   "tekst": "Out: Not included in 12-man roster (coach's decision)",
    "izvor": "basketnews"
   },
   "chris jones": {

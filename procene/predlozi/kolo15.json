@@ -654,7 +654,9 @@
    "upisano": "04.12.2026. 14:29",
    "prvi_put": "04.12.2026. 12:58",
    "zatv": 1.92,
-   "zatv_fer": 1.895
+   "zatv_fer": 1.895,
+   "ishod": 8,
+   "prosao": true
   },
   {
    "g": 147,
@@ -786,7 +788,9 @@
    "ranije": null,
    "promena_u": "04.12.2026. 14:24",
    "zatv": 1.92,
-   "zatv_fer": 1.828
+   "zatv_fer": 1.828,
+   "ishod": 22,
+   "prosao": false
   },
   {
    "g": 146,
@@ -855,7 +859,7 @@
     20,
     27
    ],
-   "mu": 13.92,
+   "mu": 14.02,
    "min": 23.1,
    "pm": 0.4663,
    "tr": 0.5026,
@@ -897,7 +901,9 @@
    "upisano": "04.12.2026. 14:29",
    "prvi_put": "04.12.2026. 12:58",
    "zatv": 1.93,
-   "zatv_fer": 1.911
+   "zatv_fer": 1.911,
+   "ishod": 9,
+   "prosao": true
   },
   {
    "g": 146,
@@ -1037,7 +1043,9 @@
    "upisano": "04.12.2026. 14:29",
    "prvi_put": "04.12.2026. 12:58",
    "zatv": 1.84,
-   "zatv_fer": 1.928
+   "zatv_fer": 1.928,
+   "ishod": 3,
+   "prosao": false
   }
  ],
  "konacno": {
@@ -1134,7 +1142,9 @@
    "od": "04.12.2026. 12:58",
    "u": "04.12.2026. 14:24",
    "vrsta": "povučen",
-   "zamena": null
+   "zamena": null,
+   "ishod": 2,
+   "prosao": true
   }
  ],
  "ponuda": {
@@ -9488,7 +9498,10 @@
     "protiv": [
      "Kod Bešiktaša ne igra Wenyen Gabriel, pa ostaje više minuta i lopti za ostale.",
      "Ove sezone daje 13 do 14 poena po utakmici i granicu od 11,5 prebacio je u 10 od 14 utakmica."
-    ]
+    ],
+    "ishod": 13,
+    "min_st": 25,
+    "prosao": false
    },
    {
     "k": "scottie wilbekin",
@@ -9524,7 +9537,10 @@
     "protiv": [
      "Vraća se Jaylen Nowell, koji je propustio poslednje tri utakmice. Ove sezone, kad je Nowell igrao, Wilbekin je imao oko 22 minuta i 1,5 skoka; bez njega oko 27 minuta i 3,5.",
      "Ove sezone u proseku daje oko dva skoka, ali taj prosek podižu pojedinačne velike utakmice (6 i 5); ispod 1,5 je ostao u 8 od 14 utakmica."
-    ]
+    ],
+    "ishod": 1,
+    "min_st": 25,
+    "prosao": false
    },
    {
     "k": "scottie wilbekin",
@@ -9561,7 +9577,10 @@
     "protiv": [
      "Kod Bešiktaša ne igra Wenyen Gabriel, pa ostaje više minuta i lopti za ostale.",
      "Prosek mu spušta jedna utakmica od 0 asistencija; bez nje daje tri do četiri asistencije po utakmici."
-    ]
+    ],
+    "ishod": 3,
+    "min_st": 25,
+    "prosao": true
    },
    {
     "k": "lonnie walker",
@@ -9598,7 +9617,10 @@
     "protiv": [
      "Kod Bešiktaša ne igra Wenyen Gabriel, pa ostaje više minuta i lopti za ostale.",
      "Ove sezone daje 16 do 17 poena po utakmici i granicu od 14,5 prebacio je u 4 od 7 utakmica."
-    ]
+    ],
+    "ishod": 9,
+    "min_st": 24,
+    "prosao": true
    },
    {
     "k": "lonnie walker",
@@ -9635,7 +9657,10 @@
     "protiv": [
      "Kod Bešiktaša ne igra Wenyen Gabriel, pa ostaje više minuta i lopti za ostale.",
      "Ove sezone u proseku daje oko tri skoka, ali taj prosek spuštaju pojedinačne slabe utakmice; granicu od 3,5 prebacio je u 4 od 7 utakmica."
-    ]
+    ],
+    "ishod": 2,
+    "min_st": 24,
+    "prosao": true
    },
    {
     "k": "lonnie walker",
@@ -9670,7 +9695,10 @@
     "protiv": [
      "Ove sezone u proseku daje oko dve asistencije, ali taj prosek podižu pojedinačne velike utakmice (5); ispod 1,5 je ostao u 4 od 7 utakmica.",
      "Prosek mu podiže jedna utakmica od 5 asistencija; bez nje daje jedna do dve asistencije po utakmici."
-    ]
+    ],
+    "ishod": 2,
+    "min_st": 24,
+    "prosao": true
    },
    {
     "k": "anthony brown",
@@ -9707,7 +9735,10 @@
     "protiv": [
      "Kod Bešiktaša ne igra Wenyen Gabriel, pa ostaje više minuta i lopti za ostale.",
      "Vraća se Jaylen Nowell, koji je propustio poslednje tri utakmice. Ove sezone, kad je Nowell igrao, Brown je imao oko 24 minuta i 9,1 poena; bez njega oko 15 minuta i 3,8."
-    ]
+    ],
+    "ishod": null,
+    "prosao": null,
+    "nije_igrao": true
    },
    {
     "k": "anthony brown",
@@ -9744,7 +9775,10 @@
     "protiv": [
      "Panatinaikos dobro zatvara skok: protiv njih se hvata malo odbijenih lopti.",
      "Minutaža mu dosta varira od utakmice do utakmice, pa je teško računati na veliki učinak."
-    ]
+    ],
+    "ishod": null,
+    "prosao": null,
+    "nije_igrao": true
    },
    {
     "k": "eugene omoruyi",
@@ -9781,7 +9815,10 @@
     "protiv": [
      "Kod Bešiktaša ne igra Wenyen Gabriel, pa ostaje više minuta i lopti za ostale.",
      "Vraća se Jaylen Nowell, koji je propustio poslednje tri utakmice. Ove sezone, kad je Nowell igrao, Omoruyi je imao oko 19 minuta i 10,3 poena; bez njega oko 24 minuta i 5,3."
-    ]
+    ],
+    "ishod": 6,
+    "min_st": 22,
+    "prosao": true
    },
    {
     "k": "eugene omoruyi",
@@ -9818,7 +9855,10 @@
     "protiv": [
      "Vraća se Jaylen Nowell, koji je propustio poslednje tri utakmice. Ove sezone, kad je Nowell igrao, Omoruyi je imao oko 19 minuta i 2,5 skoka; bez njega oko 24 minuta i 6.",
      "Ove sezone daje tri do četiri skoka po utakmici; ispod 3,5 je ostao u 7 od 13 utakmica."
-    ]
+    ],
+    "ishod": 6,
+    "min_st": 22,
+    "prosao": true
    },
    {
     "k": "eugene omoruyi",
@@ -9854,7 +9894,10 @@
     ],
     "protiv": [
      "Vraća se Jaylen Nowell, koji je propustio poslednje tri utakmice. Ove sezone, kad je Nowell igrao, Omoruyi je imao oko 19 minuta i 2,4 asistencije; bez njega oko 24 minuta i 5,3."
-    ]
+    ],
+    "ishod": 4,
+    "min_st": 22,
+    "prosao": true
    },
    {
     "k": "conor morgan",
@@ -9891,7 +9934,10 @@
     "protiv": [
      "Nije među prvim opcijama u napadu; više šuteva dobijaju Walker i Wilbekin.",
      "Dolazi sa klupe i igra oko 19 minuta."
-    ]
+    ],
+    "ishod": 3,
+    "min_st": 18,
+    "prosao": false
    },
    {
     "k": "conor morgan",
@@ -9928,7 +9974,10 @@
     "protiv": [
      "Prosek mu podiže jedna utakmica od 6 skokova; bez nje daje dva do tri skoka po utakmici.",
      "Glavni skakač Bešiktaša je Zizic, pa za njega ostaje manje odbijenih lopti."
-    ]
+    ],
+    "ishod": 3,
+    "min_st": 18,
+    "prosao": true
    },
    {
     "k": "daquan jeffries",
@@ -9965,7 +10014,10 @@
     "protiv": [
      "Kod Bešiktaša ne igra Wenyen Gabriel, pa ostaje više minuta i lopti za ostale.",
      "U poslednje tri utakmice: 20, 8 i 0 poena, više nego inače."
-    ]
+    ],
+    "ishod": 9,
+    "min_st": 18,
+    "prosao": false
    },
    {
     "k": "daquan jeffries",
@@ -10001,7 +10053,10 @@
     ],
     "protiv": [
      "Kod Bešiktaša ne igra Wenyen Gabriel, pa ostaje više minuta i lopti za ostale."
-    ]
+    ],
+    "ishod": 1,
+    "min_st": 18,
+    "prosao": true
    },
    {
     "k": "david dejulius",
@@ -10036,7 +10091,10 @@
     "protiv": [
      "Vraća se Jaylen Nowell, koji je propustio poslednje tri utakmice. Ove sezone, kad je Nowell igrao, Dejulius je imao oko 17 minuta i 5,4 poena; bez njega oko 18 minuta i 8,8.",
      "Ove sezone u proseku daje šest do sedam poena, ali taj prosek podižu pojedinačne velike utakmice (15 i 12); ispod 5,5 je ostao u 6 od 11 utakmica."
-    ]
+    ],
+    "ishod": 2,
+    "min_st": 29,
+    "prosao": false
    },
    {
     "k": "david dejulius",
@@ -10073,7 +10131,10 @@
     "protiv": [
      "Kod Bešiktaša ne igra Wenyen Gabriel, pa ostaje više minuta i lopti za ostale.",
      "Kod kuće deli više asistencija nego u gostima (oko tri asistencije naspram oko dve asistencije), a sada igra kod kuće."
-    ]
+    ],
+    "ishod": 6,
+    "min_st": 29,
+    "prosao": false
    },
    {
     "k": "ante zizic",
@@ -10110,7 +10171,10 @@
     "protiv": [
      "Kod Bešiktaša ne igra Wenyen Gabriel, pa ostaje više minuta i lopti za ostale.",
      "Vraća se Jaylen Nowell, koji je propustio poslednje tri utakmice. Ove sezone, kad je Nowell igrao, Zizic je imao oko 17 minuta i 7,3 poena; bez njega oko 14 minuta i 4,8."
-    ]
+    ],
+    "ishod": 13,
+    "min_st": 22,
+    "prosao": false
    },
    {
     "k": "ante zizic",
@@ -10147,7 +10211,10 @@
     "protiv": [
      "Kod Bešiktaša ne igra Wenyen Gabriel, pa ostaje više minuta i lopti za ostale.",
      "Glavni je skakač Bešiktaša: niko u timu ne hvata više odbijenih lopti."
-    ]
+    ],
+    "ishod": 6,
+    "min_st": 22,
+    "prosao": false
    },
    {
     "k": "nigel hayes davis",
@@ -10183,7 +10250,10 @@
     ],
     "protiv": [
      "Vraća se Kostas Sloukas, koji je propustio poslednje 1 utakmice. Ove sezone, kad je Sloukas igrao, Hayes-Davis je imao oko 30 minuta i 9 poena; bez njega oko 26 minuta i 13,4."
-    ]
+    ],
+    "ishod": 12,
+    "min_st": 26,
+    "prosao": true
    },
    {
     "k": "nigel hayes davis",
@@ -10219,7 +10289,10 @@
     "protiv": [
      "Kod Panatinaikosa ne igra Konstantinos Mitoglou, pa ostaje više minuta i lopti za ostale.",
      "Prosek mu spušta jedna utakmica od 1 skok; bez nje daje tri do četiri skoka po utakmici."
-    ]
+    ],
+    "ishod": 7,
+    "min_st": 26,
+    "prosao": false
    },
    {
     "k": "guerschon yabusele",
@@ -10256,7 +10329,10 @@
     "protiv": [
      "Kod Panatinaikosa ne igra Konstantinos Mitoglou, pa ostaje više minuta i lopti za ostale.",
      "Prosek mu spušta jedna utakmica od 2 poena; bez nje daje oko devet poena po utakmici."
-    ]
+    ],
+    "ishod": 0,
+    "min_st": 17,
+    "prosao": true
    },
    {
     "k": "guerschon yabusele",
@@ -10291,7 +10367,10 @@
     "protiv": [
      "Kod Panatinaikosa ne igra Konstantinos Mitoglou, pa ostaje više minuta i lopti za ostale.",
      "Prosek mu spušta jedna utakmica od 1 skok; bez nje daje pet do šest skokova po utakmici."
-    ]
+    ],
+    "ishod": 0,
+    "min_st": 17,
+    "prosao": true
    },
    {
     "k": "kendrick nunn",
@@ -10326,7 +10405,10 @@
     "protiv": [
      "Kod Panatinaikosa ne igra Konstantinos Mitoglou, pa ostaje više minuta i lopti za ostale.",
      "Vraća se Kostas Sloukas, koji je propustio poslednje 1 utakmice. Ove sezone, kad je Sloukas igrao, Nunn je imao oko 25 minuta i 22,2 poena; bez njega oko 23 minuta i 13,7."
-    ]
+    ],
+    "ishod": 18,
+    "min_st": 25,
+    "prosao": false
    },
    {
     "k": "kendrick nunn",
@@ -10363,7 +10445,10 @@
     "protiv": [
      "Prosek mu podiže jedna utakmica od 8 skokova; bez nje daje dva do tri skoka po utakmici.",
      "Kao bek retko ide u skok; odbijene lopte kod Panatinaikosa uglavnom hvataju Lessort i Yabusele."
-    ]
+    ],
+    "ishod": 1,
+    "min_st": 25,
+    "prosao": false
    },
    {
     "k": "kendrick nunn",
@@ -10399,7 +10484,10 @@
     "protiv": [
      "Prosek mu podiže jedna utakmica od 6 asistencija; bez nje daje dve do tri asistencije po utakmici.",
      "Nije glavni organizator; loptu kod Panatinaikosa uglavnom vode Francisco i Sloukas."
-    ]
+    ],
+    "ishod": 1,
+    "min_st": 25,
+    "prosao": false
    },
    {
     "k": "sylvain francisco",
@@ -10436,7 +10524,10 @@
     "protiv": [
      "Na raspolaganju je ponovo i Kostas Sloukas, pa minuti na njegovoj poziciji mogu da budu podeljeni.",
      "U poslednje tri utakmice: 10, 6 i 4 poena, manje nego inače."
-    ]
+    ],
+    "ishod": 21,
+    "min_st": 21,
+    "prosao": true
    },
    {
     "k": "sylvain francisco",
@@ -10472,7 +10563,10 @@
     ],
     "protiv": [
      "Kod Panatinaikosa ne igra Konstantinos Mitoglou, pa ostaje više minuta i lopti za ostale."
-    ]
+    ],
+    "ishod": 1,
+    "min_st": 21,
+    "prosao": true
    },
    {
     "k": "sylvain francisco",
@@ -10509,7 +10603,10 @@
     "protiv": [
      "Kod Panatinaikosa ne igra Konstantinos Mitoglou, pa ostaje više minuta i lopti za ostale.",
      "Prvi je organizator igre Panatinaikosa: lopta je najčešće u njegovim rukama."
-    ]
+    ],
+    "ishod": 4,
+    "min_st": 21,
+    "prosao": true
    },
    {
     "k": "mathias lessort",
@@ -10546,7 +10643,10 @@
     "protiv": [
      "Kod Panatinaikosa ne igra Konstantinos Mitoglou, pa ostaje više minuta i lopti za ostale.",
      "Ove sezone daje oko 11 poena po utakmici i granicu od 10,5 prebacio je u 7 od 14 utakmica."
-    ]
+    ],
+    "ishod": 4,
+    "min_st": 16,
+    "prosao": true
    },
    {
     "k": "mathias lessort",
@@ -10581,7 +10681,10 @@
     "protiv": [
      "Kod Panatinaikosa ne igra Konstantinos Mitoglou, pa ostaje više minuta i lopti za ostale.",
      "Ove sezone daje šest do sedam skokova po utakmici i granicu od 5,5 prebacio je u 8 od 14 utakmica."
-    ]
+    ],
+    "ishod": 3,
+    "min_st": 16,
+    "prosao": true
    },
    {
     "k": "isaac bonga",
@@ -10618,7 +10721,10 @@
     "protiv": [
      "Prosek mu podiže jedna utakmica od 10 poena; bez nje daje četiri do pet poena po utakmici.",
      "Nije među prvim opcijama u napadu; više šuteva dobijaju Nunn i Francisco."
-    ]
+    ],
+    "ishod": 14,
+    "min_st": 27,
+    "prosao": true
    },
    {
     "k": "isaac bonga",
@@ -10654,7 +10760,10 @@
     "protiv": [
      "Ove sezone daje dva do tri skoka po utakmici; ispod 2,5 je ostao u 6 od 12 utakmica.",
      "Glavni skakač Panatinaikosa je Lessort, pa za njega ostaje manje odbijenih lopti."
-    ]
+    ],
+    "ishod": 6,
+    "min_st": 27,
+    "prosao": true
    },
    {
     "k": "juancho hernangomez",
@@ -10691,7 +10800,10 @@
     "protiv": [
      "Nije među prvim opcijama u napadu; više šuteva dobijaju Nunn i Francisco.",
      "Dolazi sa klupe i igra 15 do 16 minuta."
-    ]
+    ],
+    "ishod": 3,
+    "min_st": 23,
+    "prosao": false
    },
    {
     "k": "juancho hernangomez",
@@ -10728,7 +10840,10 @@
     "protiv": [
      "Kod Panatinaikosa ne igra Konstantinos Mitoglou, pa ostaje više minuta i lopti za ostale.",
      "Ove sezone u proseku daje oko četiri skoka, ali taj prosek spuštaju pojedinačne slabe utakmice (0); granicu od 4,5 prebacio je u 6 od 11 utakmica."
-    ]
+    ],
+    "ishod": 5,
+    "min_st": 23,
+    "prosao": false
    },
    {
     "k": "jerian grant",
@@ -10765,7 +10880,10 @@
     "protiv": [
      "Vraća se Kostas Sloukas, koji je propustio poslednje 1 utakmice. Ove sezone, kad je Sloukas igrao, Grant je imao oko 10 minuta i 2,3 poena; bez njega oko 17 minuta i 7,2.",
      "Nije među prvim opcijama u napadu; više šuteva dobijaju Nunn i Francisco."
-    ]
+    ],
+    "ishod": 2,
+    "min_st": 4,
+    "prosao": false
    },
    {
     "k": "jerian grant",
@@ -10802,7 +10920,10 @@
     "protiv": [
      "Vraća se Kostas Sloukas, koji je propustio poslednje 1 utakmice. Ove sezone, kad je Sloukas igrao, Grant je imao oko 10 minuta i 0,7 asistencija; bez njega oko 17 minuta i 2,8.",
      "Nije glavni organizator; loptu kod Panatinaikosa uglavnom vode Francisco i Nunn."
-    ]
+    ],
+    "ishod": 1,
+    "min_st": 4,
+    "prosao": false
    }
   ],
   "147": [
@@ -10841,7 +10962,10 @@
     "protiv": [
      "Ove sezone daje oko 13 poena po utakmici i granicu od 12,5 prebacio je u 8 od 14 utakmica.",
      "Jedna je od prvih opcija u napadu Žalgirisa."
-    ]
+    ],
+    "ishod": 8,
+    "min_st": 21,
+    "prosao": true
    },
    {
     "k": "azuolas tubelis",
@@ -10877,7 +11001,10 @@
     ],
     "protiv": [
      "Ove sezone daje oko šest skokova po utakmici i granicu od 5,5 prebacio je u 8 od 14 utakmica."
-    ]
+    ],
+    "ishod": 3,
+    "min_st": 21,
+    "prosao": true
    },
    {
     "k": "carsen edwards",
@@ -10912,7 +11039,10 @@
     "protiv": [
      "Ove sezone daje oko 16 poena po utakmici i granicu od 15,5 prebacio je u 8 od 14 utakmica.",
      "Jedna je od prvih opcija u napadu Žalgirisa."
-    ]
+    ],
+    "ishod": 22,
+    "min_st": 26,
+    "prosao": false
    },
    {
     "k": "carsen edwards",
@@ -10946,7 +11076,10 @@
      "Prosek mu podiže jedna utakmica od 7 asistencija; bez nje daje dve do tri asistencije po utakmici.",
      "Nije glavni organizator; loptu kod Žalgirisa uglavnom vode Lee i Evans."
     ],
-    "protiv": []
+    "protiv": [],
+    "ishod": 1,
+    "min_st": 26,
+    "prosao": true
    },
    {
     "k": "jonas valanciunas",
@@ -10983,7 +11116,10 @@
     "protiv": [
      "Prosek mu spušta jedna utakmica od 2 poena; bez nje daje 12 do 13 poena po utakmici.",
      "Protiv Dubaija centri postižu više nego protiv većine ekipa."
-    ]
+    ],
+    "ishod": 18,
+    "min_st": 22,
+    "prosao": false
    },
    {
     "k": "jonas valanciunas",
@@ -11019,7 +11155,10 @@
     ],
     "protiv": [
      "Glavni je skakač Žalgirisa: niko u timu ne hvata više odbijenih lopti."
-    ]
+    ],
+    "ishod": 6,
+    "min_st": 22,
+    "prosao": true
    },
    {
     "k": "arnas butkevicius",
@@ -11055,7 +11194,10 @@
     "protiv": [
      "Nije među prvim opcijama u napadu; više šuteva dobijaju Edwards i Tubelis.",
      "Dubai dobro brani krila."
-    ]
+    ],
+    "ishod": 3,
+    "min_st": 19,
+    "prosao": false
    },
    {
     "k": "marius grigonis",
@@ -11091,7 +11233,10 @@
     ],
     "protiv": [
      "U poslednje tri utakmice: 14, 6 i 24 poena, više nego inače."
-    ]
+    ],
+    "ishod": 5,
+    "min_st": 19,
+    "prosao": true
    },
    {
     "k": "marius grigonis",
@@ -11127,7 +11272,10 @@
     "protiv": [
      "Kao bek retko ide u skok; odbijene lopte kod Žalgirisa uglavnom hvataju Valanciunas i Tubelis.",
      "Dolazi sa klupe i igra 18 do 19 minuta."
-    ]
+    ],
+    "ishod": 1,
+    "min_st": 19,
+    "prosao": false
    },
    {
     "k": "marius grigonis",
@@ -11162,7 +11310,10 @@
     "protiv": [
      "Prosek mu podiže jedna utakmica od 4 asistencije; bez nje daje jedna do dve asistencije po utakmici.",
      "Nije glavni organizator; loptu kod Žalgirisa uglavnom vode Lee i Evans."
-    ]
+    ],
+    "ishod": 3,
+    "min_st": 19,
+    "prosao": true
    },
    {
     "k": "keenan evans",
@@ -11199,7 +11350,10 @@
     "protiv": [
      "Prosek mu podiže jedna utakmica od 13 poena; bez nje daje četiri do pet poena po utakmici.",
      "Nije među prvim opcijama u napadu; više šuteva dobijaju Edwards i Tubelis."
-    ]
+    ],
+    "ishod": 2,
+    "min_st": 9,
+    "prosao": false
    },
    {
     "k": "keenan evans",
@@ -11234,7 +11388,10 @@
     ],
     "protiv": [
      "Dubai ne dozvoljava laku igru dodavanjem; protiv njih se deli malo asistencija."
-    ]
+    ],
+    "ishod": 2,
+    "min_st": 9,
+    "prosao": false
    },
    {
     "k": "dustin sleva",
@@ -11271,7 +11428,10 @@
     "protiv": [
      "Ove sezone daje šest do sedam poena po utakmici i granicu od 5,5 prebacio je u 8 od 14 utakmica.",
      "U poslednje tri utakmice: 8, 7 i 8 poena, više nego inače."
-    ]
+    ],
+    "ishod": 5,
+    "min_st": 17,
+    "prosao": true
    },
    {
     "k": "dustin sleva",
@@ -11306,7 +11466,10 @@
     "protiv": [
      "Ove sezone u proseku daje oko četiri skoka, ali taj prosek podižu pojedinačne velike utakmice (10 i 7); ispod 3,5 je ostao u 8 od 14 utakmica.",
      "Prosek mu podiže jedna utakmica od 10 skokova; bez nje daje tri do četiri skoka po utakmici."
-    ]
+    ],
+    "ishod": 4,
+    "min_st": 17,
+    "prosao": true
    },
    {
     "k": "sterling brown",
@@ -11343,7 +11506,10 @@
     "protiv": [
      "Ove sezone daje devet do deset poena po utakmici i granicu od 7,5 prebacio je u 9 od 14 utakmica.",
      "U poslednje tri utakmice igrao je manje nego inače (24, 12 i 7 minuta, a obično igra 17 do 18 minuta); minutaža se posle takvog pada najčešće vrati na uobičajenu."
-    ]
+    ],
+    "ishod": 5,
+    "min_st": 17,
+    "prosao": true
    },
    {
     "k": "sterling brown",
@@ -11380,7 +11546,10 @@
     "protiv": [
      "Ove sezone daje oko tri skoka po utakmici i granicu od 2,5 prebacio je u 8 od 14 utakmica.",
      "U poslednje tri utakmice igrao je manje nego inače (24, 12 i 7 minuta, a obično igra 17 do 18 minuta); minutaža se posle takvog pada najčešće vrati na uobičajenu."
-    ]
+    ],
+    "ishod": 0,
+    "min_st": 17,
+    "prosao": true
    },
    {
     "k": "dwayne bacon",
@@ -11415,7 +11584,10 @@
     "protiv": [
      "Ove sezone daje oko 16 poena po utakmici i granicu od 14,5 prebacio je u 7 od 14 utakmica.",
      "Jedna je od prvih opcija u napadu Dubaija."
-    ]
+    ],
+    "ishod": 15,
+    "min_st": 20,
+    "prosao": false
    },
    {
     "k": "dwayne bacon",
@@ -11448,7 +11620,10 @@
     "protiv": [
      "Ove sezone u proseku daje oko četiri skoka, ali taj prosek podižu pojedinačne velike utakmice (10 i 8); ispod 3,5 je ostao u 8 od 14 utakmica.",
      "Prosek mu podiže jedna utakmica od 10 skokova; bez nje daje tri do četiri skoka po utakmici."
-    ]
+    ],
+    "ishod": 4,
+    "min_st": 20,
+    "prosao": true
    },
    {
     "k": "elie okobo",
@@ -11485,7 +11660,10 @@
     "protiv": [
      "Ove sezone daje devet do deset poena po utakmici i granicu od 9,5 prebacio je u 7 od 14 utakmica.",
      "U poslednje tri utakmice igrao je manje nego inače (21, 23 i 24 minuta, a obično igra oko 26 minuta); minutaža se posle takvog pada najčešće vrati na uobičajenu."
-    ]
+    ],
+    "ishod": 13,
+    "min_st": 26,
+    "prosao": false
    },
    {
     "k": "elie okobo",
@@ -11519,7 +11697,10 @@
      "Prvi je organizator igre Dubaija: lopta je najčešće u njegovim rukama.",
      "U poslednje tri utakmice igrao je manje nego inače (21, 23 i 24 minuta, a obično igra oko 26 minuta); minutaža se posle takvog pada najčešće vrati na uobičajenu."
     ],
-    "protiv": []
+    "protiv": [],
+    "ishod": 6,
+    "min_st": 26,
+    "prosao": true
    },
    {
     "k": "mckinley wright",
@@ -11554,7 +11735,10 @@
     ],
     "protiv": [
      "Ove sezone daje osam do devet poena po utakmici i granicu od 7,5 prebacio je u 7 od 14 utakmica."
-    ]
+    ],
+    "ishod": 2,
+    "min_st": 20,
+    "prosao": true
    },
    {
     "k": "mckinley wright",
@@ -11588,7 +11772,10 @@
      "Prosek mu podiže jedna utakmica od 6 skokova; bez nje daje dva do tri skoka po utakmici.",
      "Kao bek retko ide u skok; odbijene lopte kod Dubaija uglavnom hvataju Kabengele i Bacon."
     ],
-    "protiv": []
+    "protiv": [],
+    "ishod": 1,
+    "min_st": 20,
+    "prosao": true
    },
    {
     "k": "mckinley wright",
@@ -11622,7 +11809,10 @@
     ],
     "protiv": [
      "Nije glavni organizator; loptu kod Dubaija uglavnom vode Okobo i Musa."
-    ]
+    ],
+    "ishod": 4,
+    "min_st": 20,
+    "prosao": true
    },
    {
     "k": "mfiondu kabengele",
@@ -11657,7 +11847,10 @@
     "protiv": [
      "Ove sezone daje oko 14 poena po utakmici i granicu od 13,5 prebacio je u 7 od 14 utakmica.",
      "Jedna je od prvih opcija u napadu Dubaija."
-    ]
+    ],
+    "ishod": 12,
+    "min_st": 23,
+    "prosao": true
    },
    {
     "k": "mfiondu kabengele",
@@ -11694,7 +11887,10 @@
     "protiv": [
      "Ove sezone daje oko devet skokova po utakmici i granicu od 8,5 prebacio je u 7 od 14 utakmica.",
      "Glavni je skakač Dubaija: niko u timu ne hvata više odbijenih lopti."
-    ]
+    ],
+    "ishod": 5,
+    "min_st": 23,
+    "prosao": true
    },
    {
     "k": "dzanan musa",
@@ -11728,7 +11924,10 @@
      "Ove sezone daje oko osam poena po utakmici; ispod 9,5 je ostao u 5 od 7 utakmica.",
      "Nije među prvim opcijama u napadu; više šuteva dobijaju Bacon i Kabengele."
     ],
-    "protiv": []
+    "protiv": [],
+    "ishod": 11,
+    "min_st": 20,
+    "prosao": false
    },
    {
     "k": "dzanan musa",
@@ -11763,7 +11962,10 @@
     "protiv": [
      "Ove sezone u proseku daje oko tri skoka, ali taj prosek podižu pojedinačne velike utakmice (7 i 6); ispod 2,5 je ostao u 4 od 7 utakmica.",
      "Prosek mu podiže jedna utakmica od 7 skokova; bez nje daje dva do tri skoka po utakmici."
-    ]
+    ],
+    "ishod": 2,
+    "min_st": 20,
+    "prosao": false
    },
    {
     "k": "dzanan musa",
@@ -11797,7 +11999,10 @@
      "Prosek mu podiže jedna utakmica od 7 asistencija; bez nje daje oko dve asistencije po utakmici.",
      "Nije glavni organizator; loptu kod Dubaija uglavnom vode Okobo i Wright."
     ],
-    "protiv": []
+    "protiv": [],
+    "ishod": 5,
+    "min_st": 20,
+    "prosao": false
    },
    {
     "k": "jaron blossomgame",
@@ -11834,7 +12039,10 @@
     "protiv": [
      "Ove sezone daje oko sedam poena po utakmici i granicu od 6,5 prebacio je u 7 od 14 utakmica.",
      "U poslednje tri utakmice: 2, 9 i 13 poena, više nego inače."
-    ]
+    ],
+    "ishod": 5,
+    "min_st": 15,
+    "prosao": true
    },
    {
     "k": "filip petrusev",
@@ -11870,7 +12078,10 @@
     ],
     "protiv": [
      "Ove sezone daje osam do devet poena po utakmici i granicu od 7,5 prebacio je u 7 od 13 utakmica."
-    ]
+    ],
+    "ishod": 12,
+    "min_st": 14,
+    "prosao": false
    },
    {
     "k": "filip petrusev",
@@ -11904,7 +12115,10 @@
      "Ove sezone daje oko tri skoka po utakmici; ispod 3,5 je ostao u 10 od 13 utakmica.",
      "Glavni skakač Dubaija je Kabengele, pa za njega ostaje manje odbijenih lopti."
     ],
-    "protiv": []
+    "protiv": [],
+    "ishod": 5,
+    "min_st": 14,
+    "prosao": false
    },
    {
     "k": "tornike shengelia",
@@ -11940,7 +12154,10 @@
     ],
     "protiv": [
      "Prosek mu spušta jedna utakmica od 0 poena; bez nje daje šest do sedam poena po utakmici."
-    ]
+    ],
+    "ishod": 18,
+    "min_st": 18,
+    "prosao": false
    }
   ],
   "150": [
@@ -11979,7 +12196,10 @@
     "protiv": [
      "Jedna je od prvih opcija u napadu Olimpijakosa.",
      "Protiv Asvela krila postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
-    ]
+    ],
+    "ishod": 14,
+    "min_st": 21,
+    "prosao": true
    },
    {
     "k": "sasha vezenkov",
@@ -12015,7 +12235,10 @@
     ],
     "protiv": [
      "U poslednje tri utakmice igrao je više nego inače (39, 26 i 31 minuta, a obično igra oko 28 minuta); takav skok minutaže se najčešće ne zadrži."
-    ]
+    ],
+    "ishod": 5,
+    "min_st": 21,
+    "prosao": false
    },
    {
     "k": "evan fournier",
@@ -12052,7 +12275,10 @@
     "protiv": [
      "Protiv Asvela krila postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi.",
      "U poslednje tri utakmice: 16, 17 i 23 poena, više nego inače."
-    ]
+    ],
+    "ishod": 18,
+    "min_st": 24,
+    "prosao": false
    },
    {
     "k": "evan fournier",
@@ -12087,7 +12313,10 @@
     "protiv": [
      "Ove sezone u proseku daje oko dva skoka, ali taj prosek podižu pojedinačne velike utakmice (7); ispod 1,5 je ostao u 6 od 11 utakmica.",
      "Prosek mu podiže jedna utakmica od 7 skokova; bez nje daje jedan do dva skoka po utakmici."
-    ]
+    ],
+    "ishod": 5,
+    "min_st": 24,
+    "prosao": true
    },
    {
     "k": "evan fournier",
@@ -12124,7 +12353,10 @@
     "protiv": [
      "Prosek mu spušta jedna utakmica od 0 asistencija; bez nje daje četiri do pet asistencija po utakmici.",
      "Protiv Asvela lopta dobro kruži; dozvoljavaju dosta asistencija."
-    ]
+    ],
+    "ishod": 9,
+    "min_st": 24,
+    "prosao": false
    },
    {
     "k": "tyson ward",
@@ -12161,7 +12393,10 @@
     "protiv": [
      "Prosek mu spušta jedna utakmica od 1 poen; bez nje daje osam do devet poena po utakmici.",
      "Protiv Asvela krila postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
-    ]
+    ],
+    "ishod": 12,
+    "min_st": 26,
+    "prosao": false
    },
    {
     "k": "tyson ward",
@@ -12196,7 +12431,10 @@
     ],
     "protiv": [
      "Glavni skakač Olimpijakosa je Vezenkov, pa za njega ostaje manje odbijenih lopti."
-    ]
+    ],
+    "ishod": 4,
+    "min_st": 26,
+    "prosao": true
    },
    {
     "k": "tyson ward",
@@ -12232,7 +12470,10 @@
     "protiv": [
      "Protiv Asvela lopta dobro kruži; dozvoljavaju dosta asistencija.",
      "U poslednje tri utakmice: 6, 3 i 2 asistencije, više nego inače."
-    ]
+    ],
+    "ishod": 3,
+    "min_st": 26,
+    "prosao": false
    },
    {
     "k": "codi miller mcintyre",
@@ -12269,7 +12510,10 @@
     "protiv": [
      "Ove sezone u proseku daje sedam do osam poena, ali taj prosek podižu pojedinačne velike utakmice (24 i 17); ispod 6,5 je ostao u 7 od 13 utakmica.",
      "Prosek mu podiže jedna utakmica od 24 poena; bez nje daje šest do sedam poena po utakmici."
-    ]
+    ],
+    "ishod": 10,
+    "min_st": 24,
+    "prosao": true
    },
    {
     "k": "codi miller mcintyre",
@@ -12306,7 +12550,10 @@
     "protiv": [
      "Ove sezone daje oko tri skoka po utakmici i granicu od 2,5 prebacio je u 7 od 13 utakmica.",
      "Protiv Asvela se skače: dozvoljavaju dosta odbijenih lopti."
-    ]
+    ],
+    "ishod": 1,
+    "min_st": 24,
+    "prosao": true
    },
    {
     "k": "codi miller mcintyre",
@@ -12341,7 +12588,10 @@
     "protiv": [
      "Prvi je organizator igre Olimpijakosa: lopta je najčešće u njegovim rukama.",
      "Protiv Asvela lopta dobro kruži; dozvoljavaju dosta asistencija."
-    ]
+    ],
+    "ishod": 7,
+    "min_st": 24,
+    "prosao": false
    },
    {
     "k": "cory joseph",
@@ -12378,7 +12628,10 @@
     "protiv": [
      "Protiv Asvela bekovi postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi.",
      "U poslednje tri utakmice: 14, 3 i 27 poena, više nego inače."
-    ]
+    ],
+    "ishod": 9,
+    "min_st": 23,
+    "prosao": false
    },
    {
     "k": "cory joseph",
@@ -12414,7 +12667,10 @@
     "protiv": [
      "Ove sezone daje oko dve asistencije po utakmici; ispod 2,5 je ostao u 9 od 13 utakmica.",
      "Nije glavni organizator; loptu kod Olimpijakosa uglavnom vode Miller-Mcintyre i Fournier."
-    ]
+    ],
+    "ishod": 4,
+    "min_st": 23,
+    "prosao": true
    },
    {
     "k": "mbaye ndiaye",
@@ -12451,7 +12707,10 @@
     "protiv": [
      "Ove sezone daje oko osam poena po utakmici i granicu od 5,5 prebacio je u 8 od 14 utakmica.",
      "Protiv Asvela krila postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi."
-    ]
+    ],
+    "ishod": 4,
+    "min_st": 19,
+    "prosao": true
    },
    {
     "k": "donta hall",
@@ -12488,7 +12747,10 @@
     "protiv": [
      "Protiv Asvela centri postižu više nego protiv većine ekipa; odbrana im je među slabijim u ligi.",
      "U poslednje tri utakmice: 4, 11 i 7 poena, više nego inače."
-    ]
+    ],
+    "ishod": 14,
+    "min_st": 15,
+    "prosao": false
    },
    {
     "k": "donta hall",
@@ -12524,7 +12786,10 @@
     "protiv": [
      "Ove sezone daje oko tri skoka po utakmici; ispod 3,5 je ostao u 8 od 13 utakmica.",
      "Glavni skakač Olimpijakosa je Vezenkov, pa za njega ostaje manje odbijenih lopti."
-    ]
+    ],
+    "ishod": 4,
+    "min_st": 15,
+    "prosao": true
    },
    {
     "k": "tyrique jones",
@@ -12561,7 +12826,10 @@
     "protiv": [
      "Ove sezone u proseku daje oko sedam poena, ali taj prosek podižu pojedinačne velike utakmice (22 i 15); ispod 5,5 je ostao u 8 od 14 utakmica.",
      "Nije među prvim opcijama u napadu; više šuteva dobijaju Vezenkov i Fournier."
-    ]
+    ],
+    "ishod": 6,
+    "min_st": 11,
+    "prosao": true
    },
    {
     "k": "jae crowder",
@@ -12595,7 +12863,10 @@
      "Ove sezone u proseku daje oko deset poena, ali taj prosek podižu pojedinačne velike utakmice (19 i 13); ispod 9,5 je ostao u 7 od 12 utakmica.",
      "Prosek mu podiže jedna utakmica od 19 poena; bez nje daje oko devet poena po utakmici."
     ],
-    "protiv": []
+    "protiv": [],
+    "ishod": null,
+    "prosao": null,
+    "nije_igrao": true
    },
    {
     "k": "jae crowder",
@@ -12630,7 +12901,10 @@
     "protiv": [
      "Prosek mu podiže jedna utakmica od 7 skokova; bez nje daje tri do četiri skoka po utakmici.",
      "Olimpijakos dobro zatvara skok: protiv njih se hvata malo odbijenih lopti."
-    ]
+    ],
+    "ishod": null,
+    "prosao": null,
+    "nije_igrao": true
    },
    {
     "k": "jae crowder",
@@ -12665,7 +12939,10 @@
     "protiv": [
      "Ove sezone daje tri do četiri asistencije po utakmici i granicu od 2,5 prebacio je u 9 od 12 utakmica.",
      "Protiv Olimpijakosa lopta dobro kruži; dozvoljavaju dosta asistencija."
-    ]
+    ],
+    "ishod": null,
+    "prosao": null,
+    "nije_igrao": true
    },
    {
     "k": "both gach",
@@ -12699,7 +12976,10 @@
      "Ove sezone u proseku daje devet do deset poena, ali taj prosek podižu pojedinačne velike utakmice (19 i 18); ispod 8,5 je ostao u 9 od 14 utakmica.",
      "Prosek mu podiže jedna utakmica od 19 poena; bez nje daje osam do devet poena po utakmici."
     ],
-    "protiv": []
+    "protiv": [],
+    "ishod": 5,
+    "min_st": 19,
+    "prosao": true
    },
    {
     "k": "both gach",
@@ -12735,7 +13015,10 @@
     ],
     "protiv": [
      "Otkad se vratio Mills i Crowder (2 utakmice), igra oko 22 minuta i daje 4 skoka po utakmici, naspram 1,8 ranije; procena to uzima u obzir."
-    ]
+    ],
+    "ishod": 2,
+    "min_st": 19,
+    "prosao": true
    },
    {
     "k": "patty mills",
@@ -12772,7 +13055,10 @@
     "protiv": [
      "Ove sezone daje oko 15 poena po utakmici i granicu od 12,5 prebacio je u 8 od 12 utakmica.",
      "Jedna je od prvih opcija u napadu Asvela."
-    ]
+    ],
+    "ishod": null,
+    "prosao": null,
+    "nije_igrao": true
    },
    {
     "k": "tyty washington",
@@ -12808,7 +13094,10 @@
     "protiv": [
      "Olimpijakos dobro brani bekove; to je i jedna od najboljih odbrana u ligi.",
      "Dolazi sa klupe i igra 20 do 21 minut."
-    ]
+    ],
+    "ishod": 9,
+    "min_st": 33,
+    "prosao": true
    },
    {
     "k": "tyty washington",
@@ -12845,7 +13134,10 @@
     "protiv": [
      "Otkad se vratio Mills i Crowder (2 utakmice), igra oko 20 minuta i daje 3,5 skoka po utakmici, naspram 2,6 ranije; procena to uzima u obzir.",
      "Ove sezone daje oko tri skoka po utakmici i granicu od 2,5 prebacio je u 6 od 10 utakmica."
-    ]
+    ],
+    "ishod": 1,
+    "min_st": 33,
+    "prosao": true
    },
    {
     "k": "tyty washington",
@@ -12882,7 +13174,10 @@
     "protiv": [
      "Ove sezone daje oko tri asistencije po utakmici i granicu od 2,5 prebacio je u 5 od 10 utakmica.",
      "Protiv Olimpijakosa lopta dobro kruži; dozvoljavaju dosta asistencija."
-    ]
+    ],
+    "ishod": 1,
+    "min_st": 33,
+    "prosao": true
    },
    {
     "k": "joel bolomboy",
@@ -12917,7 +13212,10 @@
     "protiv": [
      "Nije među prvim opcijama u napadu; više šuteva dobijaju Mills i Washington.",
      "Olimpijakos dobro brani centre; to je i jedna od najboljih odbrana u ligi."
-    ]
+    ],
+    "ishod": 7,
+    "min_st": 41,
+    "prosao": true
    },
    {
     "k": "joel bolomboy",
@@ -12953,7 +13251,10 @@
     ],
     "protiv": [
      "Olimpijakos dobro zatvara skok: protiv njih se hvata malo odbijenih lopti."
-    ]
+    ],
+    "ishod": 4,
+    "min_st": 41,
+    "prosao": false
    },
    {
     "k": "hugo besson",
@@ -12990,7 +13291,10 @@
     "protiv": [
      "Ove sezone daje oko deset poena po utakmici i granicu od 6,5 prebacio je u 10 od 13 utakmica.",
      "Jedna je od prvih opcija u napadu Asvela."
-    ]
+    ],
+    "ishod": 22,
+    "min_st": 20,
+    "prosao": false
    },
    {
     "k": "hugo besson",
@@ -13026,7 +13330,10 @@
     "protiv": [
      "Otkad se vratio Mills i Crowder (1 utakmice), igra oko 19 minuta i daje 1 asistencija po utakmici, naspram 2,7 ranije; procena to uzima u obzir.",
      "Nije glavni organizator; loptu kod Asvela uglavnom vode Waters i Crowder."
-    ]
+    ],
+    "ishod": 2,
+    "min_st": 20,
+    "prosao": true
    },
    {
     "k": "tremont waters",
@@ -13060,7 +13367,10 @@
      "Otkad se vratio Mills i Crowder (2 utakmice), igra oko 14 minuta i daje 4,5 poena po utakmici, naspram 10,2 ranije; procena to uzima u obzir.",
      "Ove sezone u proseku daje devet do deset poena, ali taj prosek podižu pojedinačne velike utakmice (26 i 19); ispod 7,5 je ostao u 8 od 13 utakmica."
     ],
-    "protiv": []
+    "protiv": [],
+    "ishod": 6,
+    "min_st": 18,
+    "prosao": true
    },
    {
     "k": "tremont waters",
@@ -13096,7 +13406,10 @@
     "protiv": [
      "Prvi je organizator igre Asvela: lopta je najčešće u njegovim rukama.",
      "Protiv Olimpijakosa lopta dobro kruži; dozvoljavaju dosta asistencija."
-    ]
+    ],
+    "ishod": 4,
+    "min_st": 18,
+    "prosao": false
    },
    {
     "k": "nathan sestina",
@@ -13133,7 +13446,10 @@
     "protiv": [
      "Otkad se vratio Mills i Crowder (2 utakmice), igra oko 17 minuta i daje 10,5 poena po utakmici, naspram 5,1 ranije; procena to uzima u obzir.",
      "U poslednje tri utakmice: 5, 16 i 5 poena, više nego inače."
-    ]
+    ],
+    "ishod": 2,
+    "min_st": 19,
+    "prosao": true
    },
    {
     "k": "nathan sestina",
@@ -13168,11 +13484,14 @@
     "protiv": [
      "Glavni skakač Asvela je Bolomboy, pa za njega ostaje manje odbijenih lopti.",
      "Dolazi sa klupe i igra oko 15 minuta."
-    ]
+    ],
+    "ishod": 6,
+    "min_st": 19,
+    "prosao": true
    }
   ]
  },
- "osvezeno": "04.12.2026. 14:29",
+ "osvezeno": "04.12.2026. 22:27",
  "utakmice": [
   {
    "g": 142,
@@ -13348,7 +13667,7 @@
    "gost": "PAN",
    "vreme": "04.12. 18:00",
    "dan": "2026-12-04",
-   "pocela": false,
+   "pocela": true,
    "pocetak": "2026-12-04T17:00:00+00:00",
    "sastav": null,
    "objava": "2026-12-04T12:00:00+01:00",
@@ -13372,7 +13691,7 @@
    "gost": "DUB",
    "vreme": "04.12. 19:00",
    "dan": "2026-12-04",
-   "pocela": false,
+   "pocela": true,
    "pocetak": "2026-12-04T18:00:00+00:00",
    "sastav": null,
    "objava": "2026-12-04T12:00:00+01:00",
@@ -13396,7 +13715,7 @@
    "gost": "ASV",
    "vreme": "04.12. 20:15",
    "dan": "2026-12-04",
-   "pocela": false,
+   "pocela": true,
    "pocetak": "2026-12-04T19:15:00+00:00",
    "sastav": null,
    "objava": "2026-12-04T12:00:00+01:00",
