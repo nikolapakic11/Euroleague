@@ -168,3 +168,13 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
 - 4.12. greška: 12 kasnijih pojačanja bez pozicije (roster od 7.11.) -> model ih vodio kao krila; Evans A ispod 2,5 precenjen
   (mix 0,713, posle ispravke 0,554) i bio na 18 od 42 tiketa. Zaštita: izbor.py staje (izlaz 3) ako ijedan izabrani igrač
   ima utakmice u bazi, a nema poziciju; predlozi.py takve predloge ne objavljuje; build.py upozorava.
+- 4.12. ishod (r15d2, analiza: arhiva/kola/r15d2/analiza04.py): 0 od 42 čistih, jedan promašaj samo r15d2-03 (8 nogu, 2 vraćene)
+  i četvorka #42. Stavke iz izbora 11/24 (46%; pcal očekivao 13,5, tržište 11,9); cela ponuda: A ispod 35% (tržište 48%),
+  P 51% (50%), S 59% (48%). Šest stavki sa po 17 od 39 tiketa palo (Valančiunas 18, Edwards 22, Fournier 18, Wilbekin 13,
+  Nunn 18, Joseph A 4). Pre utakmica očekivano 0,62 dobitna tiketa: na danu sa 3 utakmice nula je najverovatniji ishod.
+  Mills i Crowder nisu bili među 12 ASVEL-a (sastav se objavljuje sat pred utakmicu) -> parovi vraćeni, kvota 1;
+  povraćaj r15d2-03 (100) je procena dok Admiral ne potvrdi da broji tiket sa 6 važećih parova. Opsezi 0/3 (3.12. 0/15).
+  Presek: igrač kog nema među 12 u objavljenom zapisniku = vraćen; 40,0 min i nije nerešeno = kraj (dok API piše Live).
+  Novac 3.12.-4.12.: uloženo 12.699 (minusi 10.899 + opsezi 1.800), vraćeno ~800 (povraćaji). Od 27.10. minusi -34%,
+  a noge od 17.11. prolaze 54,9% uz kvotu 1,92 (+5% po nozi): gubitak je raspored ishoda osmica, ne slab izbor nogu.
+  Predlog: na danima sa 3 utakmice manji budžet (do ~1.500), bez opsega dok se ne pokaže da izbor opsega prati meni.
