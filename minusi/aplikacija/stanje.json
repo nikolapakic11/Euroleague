@@ -1,6 +1,6 @@
 {
 "v": 1,
-"savedAt": 1796337365211,
+"savedAt": 1796389663287,
 "tickets": [
 {
 "id": "adm7579167865",
@@ -124314,6 +124314,2793 @@
 "stat": "P",
 "line": 5.5,
 "odds": 2
+}
+]
+},
+{
+"id": "r15d2-01",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+},
+{
+"p": "Dwayne Bacon",
+"team": "Dubai",
+"stat": "P",
+"line": 14.5,
+"odds": 1.99
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+}
+]
+},
+{
+"id": "r15d2-02",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+}
+]
+},
+{
+"id": "r15d2-03",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+},
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 1.95
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+}
+]
+},
+{
+"id": "r15d2-04",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "P",
+"line": 9.5,
+"odds": 2
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+}
+]
+},
+{
+"id": "r15d2-05",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+},
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "P",
+"line": 9.5,
+"odds": 2
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.98
+}
+]
+},
+{
+"id": "r15d2-06",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+}
+]
+},
+{
+"id": "r15d2-07",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "Codi Miller-McIntyre",
+"team": "Olympiacos",
+"stat": "A",
+"line": 6.5,
+"odds": 1.7
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+}
+]
+},
+{
+"id": "r15d2-08",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.98
+},
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Tornike Shengelia",
+"team": "Dubai",
+"stat": "P",
+"line": 6.5,
+"odds": 1.92
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+}
+]
+},
+{
+"id": "r15d2-09",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+},
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+}
+]
+},
+{
+"id": "r15d2-10",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 1.95
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Nathan Sestina",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 5.5,
+"odds": 1.8
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+}
+]
+},
+{
+"id": "r15d2-11",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+},
+{
+"p": "Dwayne Bacon",
+"team": "Dubai",
+"stat": "P",
+"line": 14.5,
+"odds": 1.99
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+}
+]
+},
+{
+"id": "r15d2-12",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+},
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+},
+{
+"p": "Dwayne Bacon",
+"team": "Dubai",
+"stat": "P",
+"line": 14.5,
+"odds": 1.99
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+}
+]
+},
+{
+"id": "r15d2-13",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "DaQuan Jeffries",
+"team": "Besiktas",
+"stat": "P",
+"line": 5.5,
+"odds": 1.92
+},
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+}
+]
+},
+{
+"id": "r15d2-14",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Nathan Sestina",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 5.5,
+"odds": 1.8
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+}
+]
+},
+{
+"id": "r15d2-15",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "P",
+"line": 9.5,
+"odds": 2
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Codi Miller-McIntyre",
+"team": "Olympiacos",
+"stat": "A",
+"line": 6.5,
+"odds": 1.7
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.98
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+}
+]
+},
+{
+"id": "r15d2-16",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+},
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Ante Zizic",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.83
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+}
+]
+},
+{
+"id": "r15d2-17",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Tornike Shengelia",
+"team": "Dubai",
+"stat": "P",
+"line": 6.5,
+"odds": 1.92
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
+}
+]
+},
+{
+"id": "r15d2-18",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
+}
+]
+},
+{
+"id": "r15d2-19",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+}
+]
+},
+{
+"id": "r15d2-20",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+}
+]
+},
+{
+"id": "r15d2-21",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+},
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+}
+]
+},
+{
+"id": "r15d2-22",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "DaQuan Jeffries",
+"team": "Besiktas",
+"stat": "P",
+"line": 5.5,
+"odds": 1.92
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+},
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "P",
+"line": 9.5,
+"odds": 2
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+}
+]
+},
+{
+"id": "r15d2-23",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+}
+]
+},
+{
+"id": "r15d2-24",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "DaQuan Jeffries",
+"team": "Besiktas",
+"stat": "P",
+"line": 5.5,
+"odds": 1.92
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+}
+]
+},
+{
+"id": "r15d2-25",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "novi",
+"legs": [
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Ante Zizic",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.83
+},
+{
+"p": "Codi Miller-McIntyre",
+"team": "Olympiacos",
+"stat": "A",
+"line": 6.5,
+"odds": 1.7
+}
+]
+},
+{
+"id": "r15d2-26",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.98
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "P",
+"line": 9.5,
+"odds": 2
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+}
+]
+},
+{
+"id": "r15d2-27",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "DaQuan Jeffries",
+"team": "Besiktas",
+"stat": "P",
+"line": 5.5,
+"odds": 1.92
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+}
+]
+},
+{
+"id": "r15d2-28",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.98
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+},
+{
+"p": "Ante Zizic",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.83
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+}
+]
+},
+{
+"id": "r15d2-29",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r15d2-30",
+"date": "2026-12-04",
+"round": "15",
+"stake": 50,
+"fund": "novi",
+"legs": [
+{
+"p": "Ante Zizic",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.83
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Codi Miller-McIntyre",
+"team": "Olympiacos",
+"stat": "A",
+"line": 6.5,
+"odds": 1.7
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.98
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
+}
+]
+},
+{
+"id": "r15d2-31",
+"date": "2026-12-04",
+"round": "15",
+"stake": 50,
+"fund": "novi",
+"legs": [
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Tornike Shengelia",
+"team": "Dubai",
+"stat": "P",
+"line": 6.5,
+"odds": 1.92
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.98
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
+}
+]
+},
+{
+"id": "r15d2-32",
+"date": "2026-12-04",
+"round": "15",
+"stake": 50,
+"fund": "novi",
+"legs": [
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "DaQuan Jeffries",
+"team": "Besiktas",
+"stat": "P",
+"line": 5.5,
+"odds": 1.92
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
+},
+{
+"p": "Dustin Sleva",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 5.5,
+"odds": 1.92
+},
+{
+"p": "Dwayne Bacon",
+"team": "Dubai",
+"stat": "P",
+"line": 14.5,
+"odds": 1.99
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.98
+},
+{
+"p": "Codi Miller-McIntyre",
+"team": "Olympiacos",
+"stat": "A",
+"line": 6.5,
+"odds": 1.7
+}
+]
+},
+{
+"id": "r15d2-33",
+"date": "2026-12-04",
+"round": "15",
+"stake": 50,
+"fund": "novi",
+"legs": [
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Codi Miller-McIntyre",
+"team": "Olympiacos",
+"stat": "A",
+"line": 6.5,
+"odds": 1.7
+},
+{
+"p": "Dustin Sleva",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 5.5,
+"odds": 1.92
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "Nathan Sestina",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 5.5,
+"odds": 1.8
+},
+{
+"p": "Ante Zizic",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.83
+}
+]
+},
+{
+"id": "r15d2-34",
+"date": "2026-12-04",
+"round": "15",
+"stake": 50,
+"fund": "novi",
+"legs": [
+{
+"p": "Jae Crowder",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Dustin Sleva",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 5.5,
+"odds": 1.92
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "Dwayne Bacon",
+"team": "Dubai",
+"stat": "P",
+"line": 14.5,
+"odds": 1.99
+},
+{
+"p": "Ante Zizic",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.83
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+}
+]
+},
+{
+"id": "r15d2-35",
+"date": "2026-12-04",
+"round": "15",
+"stake": 50,
+"fund": "novi",
+"legs": [
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.98
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Codi Miller-McIntyre",
+"team": "Olympiacos",
+"stat": "A",
+"line": 6.5,
+"odds": 1.7
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Ante Zizic",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.83
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
+}
+]
+},
+{
+"id": "r15d2-36",
+"date": "2026-12-04",
+"round": "15",
+"stake": 50,
+"fund": "novi",
+"legs": [
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+},
+{
+"p": "Codi Miller-McIntyre",
+"team": "Olympiacos",
+"stat": "A",
+"line": 6.5,
+"odds": 1.7
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
+},
+{
+"p": "Tornike Shengelia",
+"team": "Dubai",
+"stat": "P",
+"line": 6.5,
+"odds": 1.92
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "Ante Zizic",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.83
+}
+]
+},
+{
+"id": "r15d2-37",
+"date": "2026-12-04",
+"round": "15",
+"stake": 50,
+"fund": "novi",
+"legs": [
+{
+"p": "Dustin Sleva",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 5.5,
+"odds": 1.92
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Tornike Shengelia",
+"team": "Dubai",
+"stat": "P",
+"line": 6.5,
+"odds": 1.92
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.98
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+}
+]
+},
+{
+"id": "r15d2-38",
+"date": "2026-12-04",
+"round": "15",
+"stake": 50,
+"fund": "novi",
+"legs": [
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Nathan Sestina",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 5.5,
+"odds": 1.8
+},
+{
+"p": "Ante Zizic",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.83
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.98
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Codi Miller-McIntyre",
+"team": "Olympiacos",
+"stat": "A",
+"line": 6.5,
+"odds": 1.7
+},
+{
+"p": "Dustin Sleva",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 5.5,
+"odds": 1.92
+}
+]
+},
+{
+"id": "r15d2-39",
+"date": "2026-12-04",
+"round": "15",
+"stake": 50,
+"fund": "novi",
+"legs": [
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "A",
+"line": 2.5,
+"odds": 1.85
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.98
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
+},
+{
+"p": "Codi Miller-McIntyre",
+"team": "Olympiacos",
+"stat": "A",
+"line": 6.5,
+"odds": 1.7
+},
+{
+"p": "Cory Joseph",
+"team": "Olympiacos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.92
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Nathan Sestina",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 5.5,
+"odds": 1.8
+}
+]
+},
+{
+"id": "r15d2-40",
+"date": "2026-12-04",
+"round": "15",
+"stake": 333,
+"fund": "novi",
+"legs": [
+{
+"p": "Keenan Evans",
+"team": "Zalgiris Kaunas",
+"stat": "A",
+"line": 2.5,
+"odds": 2
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 11.5,
+"odds": 2.02
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"stat": "P",
+"line": 12.5,
+"odds": 1.99
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.98
+}
+]
+},
+{
+"id": "r15d2-41",
+"date": "2026-12-04",
+"round": "15",
+"stake": 333,
+"fund": "novi",
+"legs": [
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.93
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"stat": "P",
+"line": 17.5,
+"odds": 1.91
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 3.5,
+"odds": 1.84,
+"d": "O"
+}
+]
+},
+{
+"id": "r15d2-42",
+"date": "2026-12-04",
+"round": "15",
+"stake": 333,
+"fund": "novi",
+"legs": [
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 1.92
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 15.5,
+"odds": 1.92
+},
+{
+"p": "Sasha Vezenkov",
+"team": "Olympiacos",
+"stat": "P",
+"line": 21.5,
+"odds": 1.9
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 10.5,
+"odds": 1.92
 }
 ]
 }
@@ -257604,7 +260391,8 @@
 "Kolo 14, dan 2 (25.11.2026; Dubai – Partizan 71:84, Baskonija – Efes 86:81, Real – Žalgiris 108:93, Olimpijakos – Hapoel 104:79): 65 minus tiketa (6.195). Prošla osmica r14d2-48 (Ndiaye P, Malcolm S, Oturu S, Edwards A, Stewart P, Joseph A, Šarić P, Tubelis S; kvota 263,7, isplata 30.590 sa 16%). Tačno jedan promašaj na 7+ parova: r14d2-11 (Ward, 339), -12 (Ward, 339), -21 (Tavares; Miller-McIntyre nije igrao, 200), -28 (Sleva, 100), -29 (Tavares, 500), -50 (Yusta, 300) – povraćaj po pravilu ukupno 1.778, potvrditi sa naloga. Cela Admiral ponuda ispod 62/114 (54%, ravnomerno +5,3 jed); naš izbor stavke 43/76 (57%), po mestima 283/508 (56%). Po proceni: ≥0,62 62%, 0,58–0,62 57%, 0,54–0,58 59%, <0,54 samo 38% (91 mesto). Raspodela: stavka najviše 9 tiketa (14%), igrač 13 (20%); 1 čist i 6 sa jednim promašajem, više nego nasumičan raspored istih parova (0,74 i 4,4) – 20.11. i 24.11. (veća zastupljenost) bili su ispod nasumičnog. Najteži padovi (po 9 tiketa): Tavares P 9,5 (16), Mičić P 13,5 (16), Ward S 3,5 (4), Vezenkov P 20,5 (21), Fournier P 17,5 (23), Saben Lee A 2,5 (8).",
 "Kolo 14, 25.11.2026, opsezi: 26 tiketa (2.600, od toga 100 dodatni tiket sa 3 opsega), nijedan dobitan. Naših 45 opsega: prošlo 10 (22%), ravnomerno −13,7 jed; cela ponuda 124 opsega, prošlo 40 (32%), −1,1. Kabengele 5–10 pao sa 11 poena. Dan ukupno: uloženo 8.695 (u aplikaciji 8.795 – jedan planirani tiket od 100 nije odigran, još nepoznato koji), vraćeno ~32.368 (30.590 + 1.778).",
 "25.11.2026 uveče: na računu 31.506 posle kola. Dobitni r14d2-48 isplaćen 29.728 (Nikola, 26.11.), a ne 30.590 po kvotama iz plana – verovatno su kvote pale do uplate (uz bonus 16% stvarna kvota ~256,3 umesto 263,7), pa su povraćaji tačno 1.778 kao po pravilu (29.728 + 1.778 = 31.506). Nikola povlači 30.000; ostatak 1.506 ide van igre i ne računa se za sledeći budžet.",
-"Kolo 15, 3.12.2026 (prvo posle pauze): 80 tiketa (50 osmica × 100, 20 desetki × 50, 10 dvanaestica × 50; Payne P spušten na 13,5 @1,92 na 6 tiketa, a na 4 (12, 26, 27, 32) odigran bez Paynea, pa su to sedmice), uloženo 6.500, nijedan dobitan. Povraćaji po pravilu ~700: r15d1-25 300, -42 200, -50 100, -26 100 (kod 42, 50 i 26 po jedan igrač nije igrao – Marinković, Beauchamp – pa je preostala kvota niža; za 26 nije sigurno da Admiral daje povraćaj); čeka potvrdu iznosa. Opsezi 15 × 100 = 1.500, nijedan dobitan (naš bazen 21% prema 34% cele ponude). Cela ponuda minusa 53%, naš izbor po mestima 55%."
+"Kolo 15, 3.12.2026 (prvo posle pauze): 80 tiketa (50 osmica × 100, 20 desetki × 50, 10 dvanaestica × 50; Payne P spušten na 13,5 @1,92 na 6 tiketa, a na 4 (12, 26, 27, 32) odigran bez Paynea, pa su to sedmice), uloženo 6.500, nijedan dobitan. Povraćaji po pravilu ~700: r15d1-25 300, -42 200, -50 100, -26 100 (kod 42, 50 i 26 po jedan igrač nije igrao – Marinković, Beauchamp – pa je preostala kvota niža; za 26 nije sigurno da Admiral daje povraćaj); čeka potvrdu iznosa. Opsezi 15 × 100 = 1.500, nijedan dobitan (naš bazen 21% prema 34% cele ponude). Cela ponuda minusa 53%, naš izbor po mestima 55%.",
+"Kolo 15, 4.12.2026 (3 utakmice, prvi dan po novim pravilima iz provere modela: bez skokova, samo najbolji poeni i asistencije, do 4 noge iz utakmice i 3 iz tima, stavka do 45% tiketa): 29 osmica × 100, 10 desetki × 50, 3 četvorke × 333 (jedna sa plusom: Hernangomez P preko 3,5 @1,84; aplikacija od danas zna par „preko“, polje d: O), 3 tiketa opsega × 100 (procena samo iz tržišta). Ukupno 4.699: 4.000 svežeg + ~700 povraćaja od 3.12. (fond dobitak: opsezi i osmice 26-29). Odigrano po planu (ponuda 13:37)."
 ]
 },
 "offerSnaps": [
@@ -280949,6 +283737,96 @@
 "hi": 15,
 "odds": 4.0,
 "actual": 11
+}
+]
+},
+{
+"id": "op-r15d2-01",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Dwayne Bacon",
+"team": "Dubai",
+"lo": 5,
+"hi": 10,
+"odds": 5.5
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"lo": 10,
+"hi": 15,
+"odds": 3.8
+},
+{
+"p": "Lonnie Walker IV",
+"team": "Besiktas",
+"lo": 5,
+"hi": 10,
+"odds": 3.6
+}
+]
+},
+{
+"id": "op-r15d2-02",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"lo": 5,
+"hi": 10,
+"odds": 5.5
+},
+{
+"p": "Patty Mills",
+"team": "Lyon-Villeurbanne",
+"lo": 5,
+"hi": 10,
+"odds": 3.6
+},
+{
+"p": "Tyson Ward",
+"team": "Olympiacos",
+"lo": 0,
+"hi": 5,
+"odds": 3.4
+}
+]
+},
+{
+"id": "op-r15d2-03",
+"date": "2026-12-04",
+"round": "15",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"lo": 5,
+"hi": 10,
+"odds": 3.6
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"lo": 5,
+"hi": 10,
+"odds": 5.5
+},
+{
+"p": "Evan Fournier",
+"team": "Olympiacos",
+"lo": 10,
+"hi": 15,
+"odds": 3.8
 }
 ]
 }

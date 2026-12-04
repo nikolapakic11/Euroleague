@@ -630,15 +630,17 @@
 
   /* ---------- calculations ---------- */
   function keyOf(t, l){ return [String(t.round).trim(), l.p.trim().toLowerCase(), l.stat, l.line].join('|'); }
-  function statusFrom(r, line){
+  function statusFrom(r, line, dir){
     if (!r) return 'pending';
     if (r.dnp) return 'void';
     if (r.actual == null) return r.outcome === 'hit' || r.outcome === 'miss' || r.outcome === 'void' ? r.outcome : 'pending';
+    /* 4.12.2026: par „preko“ (l.d === 'O', kao u pomoćniku) prolazi kad je ostvareno iznad granice */
+    if (dir === 'O') return r.actual > line ? 'hit' : (r.actual < line ? 'miss' : 'void');
     if (r.actual < line) return 'hit';
     if (r.actual > line) return 'miss';
     return 'void';
   }
-  function legStatus(t, l){ return statusFrom(state.results[keyOf(t, l)], l.line); }
+  function legStatus(t, l){ return statusFrom(state.results[keyOf(t, l)], l.line, l.d); }
   function admBonusPct(n){ var T = {4: 0.03, 5: 0.04, 6: 0.07, 7: 0.11, 8: 0.16, 9: 0.21, 10: 0.26}; return n > 10 ? 0.26 + 0.05 * (n - 10) : (T[n] || 0); }
   function ticketInfo(t){
     var st = 'won', odds = 1, all = 1, nv = 0;
@@ -904,7 +906,7 @@
         body = '<div class="tk-b"><div class="scroll"><table class="sortable" data-sid="tkl"><thead><tr><th data-col="0">Igrač</th><th data-col="1">Par</th><th data-col="2" class="r">Kvota</th><th data-col="3" class="r">Ostvareno</th><th data-col="4">Status</th></tr></thead><tbody>' + t.legs.map(function(l){
           var s = legStatus(t, l), r = state.results[keyOf(t, l)];
           var act = r && r.dnp ? 'nije igrao' : (r && r.actual != null ? fmt(r.actual, r.actual % 1 ? 1 : 0) + (r.min ? ' <small style="color:var(--muted)">(' + esc(String(r.min).replace(/:\d+$/, '')) + ' min)</small>' : '') : '');
-          return '<tr><td>' + esc(l.p) + ' <small style="color:var(--muted)">' + esc(l.team || '') + '</small></td><td>' + STAT[l.stat] + ' ispod ' + fmt(l.line, 1) + '</td><td class="r">' + fmt(l.odds) + '</td><td class="r">' + act + '</td><td><span class="tag ' + s + '">' + STATUS_TXT[s] + '</span></td></tr>';
+          return '<tr><td>' + esc(l.p) + ' <small style="color:var(--muted)">' + esc(l.team || '') + '</small></td><td>' + STAT[l.stat] + (l.d === 'O' ? ' PREKO ' : ' ispod ') + fmt(l.line, 1) + '</td><td class="r">' + fmt(l.odds) + '</td><td class="r">' + act + '</td><td><span class="tag ' + s + '">' + STATUS_TXT[s] + '</span></td></tr>';
         }).join('') + '</tbody></table></div><div class="btns"><button class="btn sm" data-act="reuse" data-id="' + t.id + '">Iskoristi kao novi tiket</button><span style="display:inline-flex;gap:6px;align-items:center"><input type="text" inputmode="decimal" id="ref-' + t.id + '" placeholder="povraćaj" value="' + esc(t.refund || '') + '" style="width:100px;padding:4px 8px"><button class="btn sm" data-act="saveRefund" data-id="' + t.id + '">Sačuvaj povraćaj</button></span><button class="btn sm" data-act="fundToggle" data-id="' + t.id + '">' + (t.fund === 'dobitak' ? 'Označi kao svež novac' : 'Označi kao igrano iz dobitka') + '</button><button class="btn sm" data-act="delTicket" data-id="' + t.id + '">Obriši tiket</button></div></div>';
       }
       var miss = t.legs.filter(function(l){ return legStatus(t, l) === 'miss'; }).length;
