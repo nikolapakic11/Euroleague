@@ -1,0 +1,27 @@
+{
+ "at": "2026-12-04T11:55:12Z",
+ "src": "Admiral, kvote utakmica 24.11. u 10:30",
+ "games": {
+  "BES-PAN": {
+   "total": 167.5,
+   "hTot": 80.5,
+   "aTot": 86.5,
+   "ml1": 3.0,
+   "ml2": 1.4
+  },
+  "ZAL-DUB": {
+   "total": 173.5,
+   "hTot": 88.5,
+   "aTot": 85.5,
+   "ml1": 1.59,
+   "ml2": 2.38
+  },
+  "OLY-ASV": {
+   "total": 174.5,
+   "hTot": 94.5,
+   "aTot": 79.5,
+   "ml1": 1.07,
+   "ml2": 9.0
+  }
+ }
+}
