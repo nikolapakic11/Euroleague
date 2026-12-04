@@ -566,6 +566,11 @@ def main():
         B_dan = Baza()
         ranije = [(p['k'], p['s'], p['strana'], p['l']) for p in st['predlozi'] if p['g'] not in zamrznute]
         novi = [q for d, L in po_danu.items() for q in izbor_dana(L, B_dan, ranije)]
+        # 4.12.2026: bez pozicije u bazi procena nije pouzdana (model vodi igrača kao krilo) -> takav predlog se ne objavljuje
+        _bezp = {k for k, L in B_dan.byk.items() if L and not any(r.get('pos') in ('G', 'F', 'C') for r in L)}
+        if _bezp & {p['k'] for p in novi}:
+            print('UPOZORENJE: predlozi bez pozicije u bazi izostavljeni (osveži rostere):', sorted(_bezp & {p['k'] for p in novi}))
+            novi = [p for p in novi if p['k'] not in _bezp]
         # predlozi po spoju: tabla u memoriji dobija isti prikaz (strana, očekivanje), pa se obrazloženje piše nad tim
         idx = {(u['g'], i['k']): (u, st_i, i) for u in tabla['utakmice'] for st_i in u['strane'] for i in st_i['igraci']}
         primeni_spoj(tabla, zadrzi + novi)

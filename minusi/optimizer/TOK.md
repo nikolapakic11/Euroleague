@@ -165,3 +165,6 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
   od 27.10.: stvarno 4 čista prema 8,8, sa jednim promašajem 52 prema 52,5.
 - Predlog (čeka Nikolu): bez skokova, samo najboljih ~40 P/A, broj osmica ≈ 0,75 × broj dobrih stavki, bez dvanaestica,
   stavka/igrač do ~25%, filter izostanaka bez izbacivanja, opsezi na pauzi.
+- 4.12. greška: 12 kasnijih pojačanja bez pozicije (roster od 7.11.) -> model ih vodio kao krila; Evans A ispod 2,5 precenjen
+  (mix 0,713, posle ispravke 0,554) i bio na 18 od 42 tiketa. Zaštita: izbor.py staje (izlaz 3) ako ijedan izabrani igrač
+  ima utakmice u bazi, a nema poziciju; predlozi.py takve predloge ne objavljuje; build.py upozorava.

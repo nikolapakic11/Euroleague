@@ -94,6 +94,21 @@ svi=len(sel); nf=collections.Counter(x['filt'] for x in sel if x['filt'])
 if not a.bez_filtera: sel=[x for x in sel if not x['filt']]
 if a.vrh: sel=[x for x in sel if x['nivo']=='A' or x['r_v']<a.vrh]
 sel.sort(key=lambda x:-x['pr']*x['u'])
+# 4.12.2026 (Nikola: „molim te da se to ne dešava više“): igrač koji u bazi ima utakmice, a nema poziciju, dobija pogrešnu
+# procenu (model ga vodi kao krilo; Evans A 3.12.). Izbor se tada NE pravi dok se ne osveže rosteri i baza.
+import unicodedata as _ud
+def _nk(x):
+    t=_ud.normalize('NFD',str(x or '')); t=''.join(ch for ch in t if _ud.category(ch)!='Mn').lower().replace('đ','dj')
+    t=re.sub(r"[-.']",' ',t); t=re.sub(r'[^a-z ]','',t)
+    return ' '.join(w for w in t.split() if w not in {'jr','sr','ii','iii','iv'})
+_R=json.load(open(os.path.join(BAZA,'rows.json'),encoding='utf8')); _sez=max(r['d'] for r in _R)[:4]
+_pos={}
+for r in _R:
+    if r['d']>=_sez: _pos.setdefault(r['k'],set()).add(r['pos'])
+_bez=sorted({x['p'] for x in sel if _nk(x['p']) in _pos and not (_pos[_nk(x['p'])] & set('GFC'))})
+if _bez:
+    print('STOP: igrači bez pozicije u bazi (osveži baza/rosteri sa .../clubs/<kod>/people, pa baza/skripte/build.py):',_bez)
+    sys.exit(3)
 json.dump(sel,open(a.izlaz,'w',encoding='utf8'),ensure_ascii=False)
 print('filteri:',dict(nf),'| posle filtera i vrha:',len(sel),'od',svi,'| nivo A:',sum(x['nivo']=='A' for x in sel))
 print('izostanci po timu (min):',{t:(round(sum(v.values())),list(v)) for t,v in IZ.items()})
