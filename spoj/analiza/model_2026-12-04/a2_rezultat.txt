@@ -1,0 +1,39 @@
+TIKETI po periodu: broj, uloženo, isplate (dobitni), upisani povraćaji, čistih, sa 1 promašajem, povrat
+  do 23.10.        706    65,651   131,482   7,800  čistih   8 jedan   39  povrat +112%
+  27.10.-13.11.    504    42,242    19,260   5,200  čistih   3 jedan   29  povrat -42%
+  17.11.-3.12.     508    40,195    29,728   3,278  čistih   1 jedan   24  povrat -18%
+  UKUPNO          1718   148,088   180,471  16,278  čistih  12 jedan   92  povrat +33%
+
+PO DUŽINI (ukupno): broj, uloženo, isplate, čistih, sa 1 promašajem
+   4 nogu:    6    1,983     1,536 čistih   1 jedan   2
+   5 nogu:   14    2,000     4,125 čistih   2 jedan   2
+   6 nogu:   48    4,300         0 čistih   0 jedan   1
+   7 nogu:   57    6,189         0 čistih   0 jedan   8
+   8 nogu:  940   95,690   142,290 čistih   8 jedan  71
+   9 nogu:   61    5,750         0 čistih   0 jedan   2
+  10 nogu:  412   22,553    32,521 čistih   1 jedan   6
+  11 nogu:   11    1,105         0 čistih   0 jedan   0
+  12 nogu:  149    7,518         0 čistih   0 jedan   0
+  14 nogu:   20    1,000         0 čistih   0 jedan   0
+
+NOGE (po mestima na tiketima): n, prošlo, prosečna kvota, povrat po nozi; po periodu
+  do 23.10.      mesta        5960 prošlo 56.6% kvota 1.89 povrat +6.2%
+  do 23.10.      jedinstvene  1141 prošlo 57.9% kvota 1.90 povrat +9.3%
+  27.10.-13.11.  mesta        4267 prošlo 57.3% kvota 1.90 povrat +8.9%
+  27.10.-13.11.  jedinstvene   523 prošlo 56.0% kvota 1.93 povrat +7.7%
+  17.11.-3.12.   mesta        4540 prošlo 55.3% kvota 1.92 povrat +6.2%
+  17.11.-3.12.   jedinstvene   512 prošlo 54.9% kvota 1.91 povrat +4.9%
+
+NOGE 17.11.-3.12. po statistici (mesta): 
+  P: 2572 prošlo 56.8% kvota 1.91 povrat +8.5%
+  S: 953 prošlo 44.1% kvota 1.96 povrat -13.5%
+  A: 1015 prošlo 62.3% kvota 1.93 povrat +18.9%
+
+PO DANU (17.11.-3.12.): tiketa, noge prošle (mesta), čistih, jedan
+  2026-11-17: 170 noge 50.4% kvota 1.93  čistih 0 jedan 4 dužine {8: 50, 10: 60, 12: 40, 14: 20}
+  2026-11-18:   3 noge 53.3% kvota 1.85  čistih 0 jedan 1 dužine {5: 3}
+  2026-11-19:  74 noge 67.5% kvota 1.89  čistih 0 jedan 7 dužine {8: 46, 10: 20, 12: 8}
+  2026-11-20:  60 noge 52.2% kvota 1.91  čistih 0 jedan 0 dužine {8: 40, 10: 20}
+  2026-11-24:  56 noge 58.3% kvota 1.91  čistih 0 jedan 2 dužine {8: 36, 10: 10, 12: 10}
+  2026-11-25:  65 noge 55.7% kvota 1.99  čistih 1 jedan 6 dužine {7: 15, 8: 40, 10: 6, 9: 4}
+  2026-12-03:  80 noge 55.3% kvota 1.92  čistih 0 jedan 4 dužine {8: 46, 7: 4, 10: 20, 12: 10}

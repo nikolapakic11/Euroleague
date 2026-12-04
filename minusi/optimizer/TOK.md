@@ -156,3 +156,12 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
   ponude (25.11. 22% prema 32%); prošli su skoro samo gornji opsezi (10-15, 15-20, 20-25), a naši su uglavnom 5-10 ispod granice –
   model poena naginje ka „ispod“, pa opsezi nasleđuju tu pristrasnost.
 - Sajt 3.12.: svih 5 predloga prošlo (+3,80 jed); povučeni Carter i Nwora bi prošli, Umude ne bi.
+
+## 4.12.2026: provera modela i slaganja (spoj/analiza/model_2026-12-04/IZVESTAJ.md)
+- Skokovi: model ih bira naopako (mix ≥ 0,62 → 50%, < 0,54 → 57%); odigrani skokovi od 17.11. 44,1% (953 mesta).
+- Najboljih 40 P/A po danu 59,6% prema 50,9% za ostale P/A, svih 8 dana (12.11.–3.12.); filter izostanaka ne pomaže.
+- Ishodi nezavisni (korelacija ≈ 0 za tim, utakmicu); raspored menja samo kolebanje, ne očekivani broj dobitnih.
+- Ispravka testa rasporeda: stari nasumični test je dozvoljavao istog igrača dvaput na tiketu; pošten test (bez duplikata)
+  od 27.10.: stvarno 4 čista prema 8,8, sa jednim promašajem 52 prema 52,5.
+- Predlog (čeka Nikolu): bez skokova, samo najboljih ~40 P/A, broj osmica ≈ 0,75 × broj dobrih stavki, bez dvanaestica,
+  stavka/igrač do ~25%, filter izostanaka bez izbacivanja, opsezi na pauzi.

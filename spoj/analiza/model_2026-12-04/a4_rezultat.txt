@@ -1,0 +1,46 @@
+OČEKIVANI POVRAT PO TIKETU (nezavisne noge): dužina | šansa čistog | sa 1 promašajem | povrat na ulog (sa povraćajem)
+  kao 17.11.-3.12. (55,3% @1,92)
+     6 nogu: čist  2.86%  jedan 13.9%  povrat +53%
+     7 nogu: čist  1.58%  jedan  8.9%  povrat +87%
+     8 nogu: čist  0.87%  jedan  5.7%  povrat +116%
+     9 nogu: čist  0.48%  jedan  3.5%  povrat +125%
+    10 nogu: čist  0.27%  jedan  2.2%  povrat +140%
+    12 nogu: čist  0.08%  jedan  0.8%  povrat +179%
+  bez skokova (P+A 58,4% @1,91)
+     6 nogu: čist  3.97%  jedan 17.0%  povrat +106%
+     7 nogu: čist  2.32%  jedan 11.6%  povrat +150%
+     8 nogu: čist  1.35%  jedan  7.7%  povrat +201%
+     9 nogu: čist  0.79%  jedan  5.1%  povrat +249%
+    10 nogu: čist  0.46%  jedan  3.3%  povrat +292%
+    12 nogu: čist  0.16%  jedan  1.3%  povrat +405%
+  najboljih 30% po danu (59,6% @1,86)
+     6 nogu: čist  4.48%  jedan 18.2%  povrat +99%
+     7 nogu: čist  2.67%  jedan 12.7%  povrat +141%
+     8 nogu: čist  1.59%  jedan  8.6%  povrat +190%
+     9 nogu: čist  0.95%  jedan  5.8%  povrat +235%
+    10 nogu: čist  0.57%  jedan  3.8%  povrat +272%
+    12 nogu: čist  0.20%  jedan  1.6%  povrat +368%
+  cela ponuda ispod (54% @1,94)
+     6 nogu: čist  2.48%  jedan 12.7%  povrat +41%
+     7 nogu: čist  1.34%  jedan  8.0%  povrat +70%
+     8 nogu: čist  0.72%  jedan  4.9%  povrat +93%
+     9 nogu: čist  0.39%  jedan  3.0%  povrat +99%
+    10 nogu: čist  0.21%  jedan  1.8%  povrat +110%
+    12 nogu: čist  0.06%  jedan  0.6%  povrat +138%
+
+RASPORED PO DANU: noge prošle (mesta), čistih stvarno / očekivano nasumično, sa 1 promašajem stvarno / nasumično, najveća stavka (% tiketa)
+  2026-10-27:  92 tiketa, noge 54.2%  čistih 0 / 0.46  jedan 4 / 3.2  stavka max 22%
+  2026-10-28:  40 tiketa, noge 60.0%  čistih 0 / 1.21  jedan 6 / 5.5  stavka max 35%
+  2026-10-29:  40 tiketa, noge 44.1%  čistih 0 / 0.13  jedan 1 / 1.1  stavka max 40%
+  2026-10-30: 100 tiketa, noge 55.3%  čistih 1 / 0.81  jedan 0 / 5.0  stavka max 24%
+  2026-11-05:  45 tiketa, noge 50.3%  čistih 0 / 0.25  jedan 3 / 1.8  stavka max 27%
+  2026-11-06:  40 tiketa, noge 61.2%  čistih 0 / 0.68  jedan 5 / 3.5  stavka max 25%
+  2026-11-11:  37 tiketa, noge 59.2%  čistih 0 / 1.22  jedan 5 / 5.4  stavka max 27%
+  2026-11-12:  48 tiketa, noge 59.1%  čistih 2 / 1.04  jedan 3 / 4.6  stavka max 21%
+  2026-11-13:  62 tiketa, noge 63.2%  čistih 0 / 1.78  jedan 2 / 7.1  stavka max 39%
+  2026-11-17: 170 tiketa, noge 47.3%  čistih 0 / 0.47  jedan 4 / 3.6  stavka max 23%
+  2026-11-19:  74 tiketa, noge 67.5%  čistih 0 / 2.25  jedan 7 / 9.8  stavka max 31%
+  2026-11-20:  60 tiketa, noge 51.0%  čistih 0 / 0.34  jedan 0 / 2.1  stavka max 28%
+  2026-11-24:  56 tiketa, noge 57.5%  čistih 0 / 0.60  jedan 2 / 3.4  stavka max 18%
+  2026-11-25:  65 tiketa, noge 54.3%  čistih 1 / 0.77  jedan 6 / 4.6  stavka max 14%
+  2026-12-03:  80 tiketa, noge 53.5%  čistih 0 / 0.62  jedan 4 / 4.1  stavka max 12%

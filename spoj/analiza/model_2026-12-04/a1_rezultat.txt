@@ -1,0 +1,61 @@
+stavki 1088 dana 8 | prošlo ispod 54.0%, tržište kaže 48.9%, spoj pr 55.0%, mix 56.5%, kvota 1.94, povraćaj +4.1%
+
+PO MIX (ono po čemu biramo): n, prošlo, srednja procena, srednje tržište, kvota, povraćaj
+  0.00-0.46:   82  50.0%  0.422  0.444  2.13  +7.5%
+  0.46-0.50:  114  48.2%  0.481  0.474  2.00  -4.5%
+  0.50-0.54:  190  53.7%  0.521  0.481  1.97  +6.4%
+  0.54-0.58:  238  50.0%  0.560  0.492  1.93  -3.8%
+  0.58-0.62:  213  58.2%  0.597  0.495  1.91  +11.1%
+  0.62-0.66:  146  57.5%  0.636  0.503  1.88  +7.6%
+  0.66-1.00:  105  60.0%  0.695  0.521  1.79  +5.7%
+
+PO TRŽIŠTU (Admiral bez marže): n, prošlo, srednja procena, srednje tržište, kvota, povraćaj
+  0.00-0.46:  221  52.9%  0.422  0.422  2.19  +15.5%
+  0.46-0.50:  254  52.0%  0.476  0.476  1.99  +3.2%
+  0.50-0.54:  513  52.0%  0.511  0.511  1.86  -3.1%
+  0.54-0.58:  100  72.0%  0.559  0.559  1.64  +18.3%
+
+PO SPOJU pr: n, prošlo, srednja procena, srednje tržište, kvota, povraćaj
+  0.00-0.46:  112  54.5%  0.423  0.455  2.09  +14.4%
+  0.46-0.50:  147  51.0%  0.483  0.474  2.01  +2.2%
+  0.50-0.54:  217  48.8%  0.522  0.482  1.97  -4.2%
+  0.54-0.58:  236  52.5%  0.560  0.492  1.92  +0.9%
+  0.58-0.62:  198  54.5%  0.597  0.497  1.90  +3.1%
+  0.62-0.66:  126  61.9%  0.638  0.515  1.83  +12.7%
+  0.66-1.00:   52  69.2%  0.682  0.533  1.75  +19.6%
+
+RANGIRANJE (AUC, 0,5 = slučajno) i log-gubitak (manje bolje):
+  tržište        AUC 0.533  logloss 0.6935
+  spoj pr        AUC 0.543  logloss 0.6894
+  mix            AUC 0.544  logloss 0.6908
+  procene 1-pm   AUC 0.537  logloss 0.7011
+  stalno 0.540   logloss 0.6899
+
+REGRESIJA ishod ~ a + b·tržište + c·(mix − tržište): a=0.071 b=0.830 c=0.412
+  c po danima (bootstrap 60): medijana 0.44, 90% interval 0.24 do 0.62
+
+PO STATISTICI: n, prošlo, tržište, mix, kvota, povraćaj
+  P: 573 53.9% 0.501 0.564 1.91 +3.2%
+  S: 293 51.5% 0.472 0.556 1.99 +2.1%
+  A: 222 57.7% 0.483 0.580 1.93 +9.1%
+
+PO KVOTI ISPOD:
+  1.6-1.75: 112 prošlo 68.8% tržište 0.557 povraćaj +13.3%
+  1.75-1.9: 304 prošlo 50.0% tržište 0.517 povraćaj -8.8%
+  1.9-2.05: 499 prošlo 53.9% tržište 0.484 povraćaj +5.7%
+  2.05-9: 173 prošlo 52.0% tržište 0.411 povraćaj +16.3%
+
+FILTER IZOSTANAKA:
+  filtrirano=True: 261 prošlo 55.6% tržište 0.488 povraćaj +6.9%
+  filtrirano=False: 827 prošlo 53.6% tržište 0.490 povraćaj +3.3%
+
+PO DANU: n, prošlo, tržište, top 30% po mix prošlo, ostalo prošlo
+  2026-11-12: 149 55.7% 0.488  top 61.4%  ostalo 53.3%
+  2026-11-17: 158 46.2% 0.486  top 46.8%  ostalo 45.9%
+  2026-11-18:  29 48.3% 0.495  top 50.0%  ostalo 47.6%
+  2026-11-19: 172 59.9% 0.493  top 66.7%  ostalo 57.0%
+  2026-11-20: 109 51.4% 0.494  top 65.6%  ostalo 45.5%
+  2026-11-24: 168 57.1% 0.489  top 62.0%  ostalo 55.1%
+  2026-11-25: 109 55.0% 0.485  top 59.4%  ostalo 53.2%
+  2026-12-03: 194 53.1% 0.489  top 58.6%  ostalo 50.7%
+  UKUPNO top 30%: 322 prošlo 59.6% kvota 1.86 povraćaj +10.0% | ostalo 766 prošlo 51.7% povraćaj +1.6%

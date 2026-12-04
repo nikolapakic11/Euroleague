@@ -1,0 +1,5 @@
+povezanost ishoda (korelacija, 0 = nezavisno):
+  isti igrač, druga stat       parova    1185  korelacija +0.087
+  isti tim                     parova   12333  korelacija -0.009
+  protivnici, ista utakmica    parova   14239  korelacija -0.005
+  različite utakmice           parova  129436  korelacija -0.007
