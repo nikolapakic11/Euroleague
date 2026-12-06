@@ -173,7 +173,7 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
   P 51% (50%), S 59% (48%). Šest stavki sa po 17 od 39 tiketa palo (Valančiunas 18, Edwards 22, Fournier 18, Wilbekin 13,
   Nunn 18, Joseph A 4). Pre utakmica očekivano 0,62 dobitna tiketa: na danu sa 3 utakmice nula je najverovatniji ishod.
   Mills i Crowder nisu bili među 12 ASVEL-a (sastav se objavljuje sat pred utakmicu) -> parovi vraćeni, kvota 1;
-  povraćaj r15d2-03 (100) je procena dok Admiral ne potvrdi da broji tiket sa 6 važećih parova. Opsezi 0/3 (3.12. 0/15).
+  povraćaj r15d2-03: Admiral NIJE dao povraćaj (6.12. Nikola) -> pravilo: povraćaj traži bar 7 VAŽEĆIH parova (vraćen par se ne broji). Opsezi 0/3 (3.12. 0/15).
   Presek: igrač kog nema među 12 u objavljenom zapisniku = vraćen; 40,0 min i nije nerešeno = kraj (dok API piše Live).
   Novac 3.12.-4.12.: uloženo 12.699 (minusi 10.899 + opsezi 1.800), vraćeno ~800 (povraćaji). Od 27.10. minusi -34%,
   a noge od 17.11. prolaze 54,9% uz kvotu 1,92 (+5% po nozi): gubitak je raspored ishoda osmica, ne slab izbor nogu.
