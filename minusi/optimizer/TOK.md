@@ -178,3 +178,21 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
   Novac 3.12.-4.12.: uloženo 12.699 (minusi 10.899 + opsezi 1.800), vraćeno ~800 (povraćaji). Od 27.10. minusi -34%,
   a noge od 17.11. prolaze 54,9% uz kvotu 1,92 (+5% po nozi): gubitak je raspored ishoda osmica, ne slab izbor nogu.
   Predlog: na danima sa 3 utakmice manji budžet (do ~1.500), bez opsega dok se ne pokaže da izbor opsega prati meni.
+
+## Od 6.12.2026: ravnomeran plan iz izbora (minusi/analiza/2026-12-06/IZVESTAJ.md)
+- Nikola (6.12.): ponavljanje je glavni problem; ide se na izbor + ravnomernu raspodelu (vraćamo pravilo od 14.11.,
+  strože; pravila od 4.12. sa stavkom do 45% tiketa se ukidaju). Desetke ostaju, ali iz istog izbora.
+- Alat: `python3 minusi/optimizer/ravnomerno.py <sel_sve.json> --kolo N --osmice X --desetke Y [--ulog8 100 --ulog10 50]`
+  (izlaz `--izlaz minusi/planovi/plan_...txt`, format pomoćnika v3). Podrazumevano: P/A, kvota >= 1,65, jedan igrač
+  jedna stavka, kalibrisana procena >= 0,52, rang po vrednosti (procena × kvota), bolja polovina, ali bar 8/0,25 = 32
+  stavke za osmice i 40 za desetke (cilj: stavka na najviše ~25% tiketa), najviše jedan par ispod 1,70 po tiketu,
+  zamene između osmica da ostatak kvote posle jednog promašaja bude >= 100 (povraćaj 5×).
+- Zašto vrednost: noge prolaze isto kao po verovatnoći (17.11.-4.12.: 57,0% prema 57,6%), a osmice imaju ukupnu kvotu
+  ~200+, pa jedan promašaj daje 5× (500) umesto 3× (300); simulacija osmica 25 dana: povraćaji +35%, ukupno +239% prema +206%.
+- Desetke iz lošije polovine (van izbora): 17.11.-4.12. −39% prema +105% iz izbora (sim_desetke.py) -> ne.
+- Udeo ponavljanja pri ravnomernom rasporedu = dužina tiketa / broj stavki (ne zavisi od broja tiketa); na danu sa 3
+  utakmice ~30-40 dobrih stavki -> ~25%; manje tiketa na malim danima smanjuje novac na riziku, ne udeo.
+- Forma (m4_forma.py): manja težina (DR 0,9) bolja na svim ishodima i na najboljoj četvrtini u obe polovine, ali malo
+  slabija prema kvotama; razlike u granicama slučajnosti -> NE menja se (Nikola: samo ako se pokaže bolje); ponoviti posle kola 16.
+- Asistencije: spoj (učen na svim stavkama) bira kao tržište (59%) uz veću kvotu (1,87 prema 1,77) -> bez promene
+  (ranija tvrdnja da tržište bira bolje bila je greška: model je bio učen samo na asistencijama).

@@ -1,0 +1,24 @@
+
+kola 8-11: asistencija 226, ispod prošlo 53.1%
+  najboljih 50% po danu: tržište 61.1% uz kvotu 1.79, povrat +9.1% (n=113)
+                         naš spoj 58.4% uz kvotu 1.90, povrat +10.0% (n=113)
+                         procene  53.1% uz kvotu 1.89, povrat -0.9% (n=113)
+  najboljih 25% po danu: tržište 65.5% uz kvotu 1.71, povrat +11.6% (n=58)
+                         naš spoj 67.2% uz kvotu 1.91, povrat +27.3% (n=58)
+                         procene  51.7% uz kvotu 1.87, povrat -4.4% (n=58)
+
+kola 12-15: asistencija 233, ispod prošlo 53.6%
+  najboljih 50% po danu: tržište 57.6% uz kvotu 1.75, povrat -0.7% (n=118)
+                         naš spoj 60.2% uz kvotu 1.83, povrat +8.2% (n=118)
+                         procene  62.7% uz kvotu 1.84, povrat +14.4% (n=118)
+  najboljih 25% po danu: tržište 67.8% uz kvotu 1.65, povrat +11.6% (n=59)
+                         naš spoj 64.4% uz kvotu 1.77, povrat +13.2% (n=59)
+                         procene  59.3% uz kvotu 1.79, povrat +4.9% (n=59)
+
+kola 8-15: asistencija 459, ispod prošlo 53.4%
+  najboljih 50% po danu: tržište 59.3% uz kvotu 1.77, povrat +4.1% (n=231)
+                         naš spoj 59.3% uz kvotu 1.87, povrat +9.1% (n=231)
+                         procene  58.0% uz kvotu 1.86, povrat +6.9% (n=231)
+  najboljih 25% po danu: tržište 66.7% uz kvotu 1.68, povrat +11.6% (n=117)
+                         naš spoj 65.8% uz kvotu 1.84, povrat +20.2% (n=117)
+                         procene  55.6% uz kvotu 1.83, povrat +0.3% (n=117)
