@@ -32,3 +32,8 @@ Stvarni tiketi su računati istim pravilima.
 
 Predlog: bazen P/A (bolja polovina po proceni), svaka stavka isti broj puta (±1), nijedna na više od ~15% tiketa,
 broj osmica ≈ polovina broja stavki, bez skokova, desetke malo ili nimalo, opsezi na pauzi.
+
+Odluka (Nikola, 6.12.): fokus je čist tiket; povraćaji su nuspojava. Rang po vrednosti (G, veća kvota zbog 5× povraćaja)
+se NE koristi. Plan: najverovatnije P/A stavke (procena >= 0,55, jedan igrač jedna stavka), ravnomerno, stavka do ~22%
+tiketa, kvote izbalansirane po tiketima, desetke iz istog izbora. Alat: minusi/optimizer/ravnomerno.py (TOK.md).
+Dodatne provere: sim_desetke.py (desetke van izbora: −39% prema +105% u 17.11.-4.12.), sim_kvota_osmica.py.

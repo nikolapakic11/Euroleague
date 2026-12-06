@@ -179,20 +179,24 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
   a noge od 17.11. prolaze 54,9% uz kvotu 1,92 (+5% po nozi): gubitak je raspored ishoda osmica, ne slab izbor nogu.
   Predlog: na danima sa 3 utakmice manji budžet (do ~1.500), bez opsega dok se ne pokaže da izbor opsega prati meni.
 
-## Od 6.12.2026: ravnomeran plan iz izbora (minusi/analiza/2026-12-06/IZVESTAJ.md)
-- Nikola (6.12.): ponavljanje je glavni problem; ide se na izbor + ravnomernu raspodelu (vraćamo pravilo od 14.11.,
-  strože; pravila od 4.12. sa stavkom do 45% tiketa se ukidaju). Desetke ostaju, ali iz istog izbora.
-- Alat: `python3 minusi/optimizer/ravnomerno.py <sel_sve.json> --kolo N --osmice X --desetke Y [--ulog8 100 --ulog10 50]`
-  (izlaz `--izlaz minusi/planovi/plan_...txt`, format pomoćnika v3). Podrazumevano: P/A, kvota >= 1,65, jedan igrač
-  jedna stavka, kalibrisana procena >= 0,52, rang po vrednosti (procena × kvota), bolja polovina, ali bar 8/0,25 = 32
-  stavke za osmice i 40 za desetke (cilj: stavka na najviše ~25% tiketa), najviše jedan par ispod 1,70 po tiketu,
-  zamene između osmica da ostatak kvote posle jednog promašaja bude >= 100 (povraćaj 5×).
-- Zašto vrednost: noge prolaze isto kao po verovatnoći (17.11.-4.12.: 57,0% prema 57,6%), a osmice imaju ukupnu kvotu
-  ~200+, pa jedan promašaj daje 5× (500) umesto 3× (300); simulacija osmica 25 dana: povraćaji +35%, ukupno +239% prema +206%.
+## Od 6.12.2026: ravnomeran plan iz izbora (minusi/analiza/2026-12-06/IZVESTAJ.md, odluke Nikole 6.12.)
+- Ponavljanje je bio glavni problem; vraća se ravnomerna raspodela (pravilo od 14.11. i 19.11.); pravila od 4.12. sa
+  stavkom do 45% tiketa se ukidaju. FOKUS JE ČIST TIKET; povraćaji su nuspojava i ne jure se; bez jurenja veće kvote
+  i bez rasporeda po kvoti; kvote na tiketima izbalansirane (ni sve niske ni sve preko 2). Desetke ostaju, iz istog izbora.
+- Alat: `python3 minusi/optimizer/ravnomerno.py <sel_sve.json> --kolo N --osmice X --desetke Y [--ulog8 100 --ulog10 50]
+  [--van "Ime,..."] --izlaz minusi/planovi/plan_admiral_..._DDmes.txt` (format pomoćnika v3).
+  Pravila u alatu: P/A, kvota >= 1,65, bez 'granica podignuta', jedan igrač jedna stavka (najverovatnija), kalibrisana
+  procena >= 0,55, najverovatnije stavke ali bar 8/0,22 = 37 za osmice i 46 za desetke (stavka na najviše ~22% tiketa),
+  svaka stavka isti broj puta (±1), najviše jedan par ispod 1,70 po tiketu, pa blago izjednačavanje ukupnih kvota
+  (očekivani broj čistih se pri tome ne menja). Na malim danima (3 utakmice, ~25 jakih stavki) ponavljanje je ~33% i
+  alat to javi: tada manje tiketa (manje novca na riziku), ne slabije stavke.
+- Zašto procena >= 0,55 (spoj učen kroz vreme, kola 8-15, P/A): ispod 0,50 48%, 0,50-0,52 44%, 0,52-0,55 51%,
+  0,55-0,58 57%, 0,58-0,62 59%, 0,62+ 64%.
 - Desetke iz lošije polovine (van izbora): 17.11.-4.12. −39% prema +105% iz izbora (sim_desetke.py) -> ne.
-- Udeo ponavljanja pri ravnomernom rasporedu = dužina tiketa / broj stavki (ne zavisi od broja tiketa); na danu sa 3
-  utakmice ~30-40 dobrih stavki -> ~25%; manje tiketa na malim danima smanjuje novac na riziku, ne udeo.
+- Udeo ponavljanja pri ravnomernom rasporedu = dužina tiketa / broj stavki (ne zavisi od broja tiketa).
 - Forma (m4_forma.py): manja težina (DR 0,9) bolja na svim ishodima i na najboljoj četvrtini u obe polovine, ali malo
   slabija prema kvotama; razlike u granicama slučajnosti -> NE menja se (Nikola: samo ako se pokaže bolje); ponoviti posle kola 16.
-- Asistencije: spoj (učen na svim stavkama) bira kao tržište (59%) uz veću kvotu (1,87 prema 1,77) -> bez promene
-  (ranija tvrdnja da tržište bira bolje bila je greška: model je bio učen samo na asistencijama).
+- Asistencije: spoj (učen na svim stavkama) bira kao tržište (59%) uz veću kvotu -> bez promene.
+- Sajt bez promene: Nikola nikad ne stavlja više od 6 predloga, i to samo kad ima igrača (sada: do 4 MINUS + do 2 PLUS,
+  bez dopune do minimuma); uslov slaganja minus-modela ostaje.
+- Rang po vrednosti i guranje ostatka kvote >= 100 (5× povraćaj) su isprobani 6.12. i ODBAČENI (Nikola).

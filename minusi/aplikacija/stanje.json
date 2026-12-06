@@ -1,6 +1,6 @@
 {
 "v": 1,
-"savedAt": 1796558909428,
+"savedAt": 1796576218091,
 "tickets": [
 {
 "id": "adm7579167865",
@@ -260529,7 +260529,8 @@
 "Kolo 14, 25.11.2026, opsezi: 26 tiketa (2.600, od toga 100 dodatni tiket sa 3 opsega), nijedan dobitan. Naših 45 opsega: prošlo 10 (22%), ravnomerno −13,7 jed; cela ponuda 124 opsega, prošlo 40 (32%), −1,1. Kabengele 5–10 pao sa 11 poena. Dan ukupno: uloženo 8.695 (u aplikaciji 8.795 – jedan planirani tiket od 100 nije odigran, još nepoznato koji), vraćeno ~32.368 (30.590 + 1.778).",
 "25.11.2026 uveče: na računu 31.506 posle kola. Dobitni r14d2-48 isplaćen 29.728 (Nikola, 26.11.), a ne 30.590 po kvotama iz plana – verovatno su kvote pale do uplate (uz bonus 16% stvarna kvota ~256,3 umesto 263,7), pa su povraćaji tačno 1.778 kao po pravilu (29.728 + 1.778 = 31.506). Nikola povlači 30.000; ostatak 1.506 ide van igre i ne računa se za sledeći budžet.",
 "Kolo 15, 3.12.2026 (prvo posle pauze): 80 tiketa (50 osmica × 100, 20 desetki × 50, 10 dvanaestica × 50; Payne P spušten na 13,5 @1,92 na 6 tiketa, a na 4 (12, 26, 27, 32) odigran bez Paynea, pa su to sedmice), uloženo 6.500, nijedan dobitan. Povraćaji po pravilu ~700: r15d1-25 300, -42 200, -50 100, -26 100 (kod 42, 50 i 26 po jedan igrač nije igrao – Marinković, Beauchamp – pa je preostala kvota niža; za 26 nije sigurno da Admiral daje povraćaj); čeka potvrdu iznosa. Opsezi 15 × 100 = 1.500, nijedan dobitan (naš bazen 21% prema 34% cele ponude). Cela ponuda minusa 53%, naš izbor po mestima 55%.",
-"Kolo 15, 4.12.2026 (3 utakmice, prvi dan po novim pravilima iz provere modela: bez skokova, samo najbolji poeni i asistencije, do 4 noge iz utakmice i 3 iz tima, stavka do 45% tiketa): 29 osmica × 100, 10 desetki × 50, 3 četvorke × 333 (jedna sa plusom: Hernangomez P preko 3,5 @1,84; aplikacija od danas zna par „preko“, polje d: O), 3 tiketa opsega × 100 (procena samo iz tržišta). Ukupno 4.699: 4.000 svežeg + ~700 povraćaja od 3.12. (fond dobitak: opsezi i osmice 26-29). Odigrano po planu (ponuda 13:37)."
+"Kolo 15, 4.12.2026 (3 utakmice, prvi dan po novim pravilima iz provere modela: bez skokova, samo najbolji poeni i asistencije, do 4 noge iz utakmice i 3 iz tima, stavka do 45% tiketa): 29 osmica × 100, 10 desetki × 50, 3 četvorke × 333 (jedna sa plusom: Hernangomez P preko 3,5 @1,84; aplikacija od danas zna par „preko“, polje d: O), 3 tiketa opsega × 100 (procena samo iz tržišta). Ukupno 4.699: 4.000 svežeg + ~700 povraćaja od 3.12. (fond dobitak: opsezi i osmice 26-29). Odigrano po planu (ponuda 13:37).",
+"Stalno pravilo od 6.12.2026 (Nikola, posle analize minusi/analiza/2026-12-06): fokus je ČIST TIKET, povraćaji su nuspojava i ne jure se; bez jurenja veće kvote i bez rasporeda po kvoti. Plan: najverovatnije stavke poena i asistencija (bez skokova i opsega), kalibrisana procena bar 0,55, jedan igrač jedna stavka, ravnomerno (svaka stavka isti broj puta, najviše oko 22% tiketa), kvote na tiketima izbalansirane (ni sve niske ni sve preko 2), najviše jedan par ispod 1,70 po tiketu; desetke iz istog izbora. Pravila od 4.12. sa stavkom do 45% tiketa su ukinuta. Na malim danima (3 utakmice) ponavljanje je oko 33%, pa tada manje tiketa. Alat: minusi/optimizer/ravnomerno.py. Povraćaj traži bar 7 važećih parova (6.12: r15d2-03 sa 6 važećih nije dobio povraćaj)."
 ]
 },
 "offerSnaps": [
