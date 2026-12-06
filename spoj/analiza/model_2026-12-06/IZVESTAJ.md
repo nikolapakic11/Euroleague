@@ -25,12 +25,17 @@ Model procena već jeste „minuti × učinak po minutu × odbrana protivnika po
 
 - Greška u minutima: sezonski prosek 4,17 min, ponderisano 4,18, poslednje 3 utakmice 4,43, medijana 5 4,38;
   + naša procena izostanaka 4,4–4,5 (gore), + stvarni sastav 4,12 (jedino bolje).
-- Poeni: spoj (sada) top 25% 60,4% (+15,7%), po vrednosti 62,5% (+20,9%). Asistencije: samo tržište 66,7% (+11,6%),
-  spoj 55,6% (+4,7%) → za asistencije rangirati po tržištu. Skokovi: ništa ne pomaže.
+- Poeni: spoj (sada) top 25% 60,4% (+15,7%), po vrednosti 62,5% (+20,9%). Skokovi: ništa ne pomaže.
+- ISPRAVKA (m5_asistencije.py): u m3 je spoj za asistencije bio učen SAMO na asistencijama (malo podataka) i zato loš.
+  Učen kao u proizvodnji (sve stavke): bolja polovina asistencija po spoju 59,3% uz kvotu 1,87 (+9,1%), po tržištu 59,3%
+  uz 1,77 (+4,1%); najboljih 25%: spoj 65,8% (+20,2%), tržište 66,7% (+11,6%). Asistencije ostaju po spoju.
 - Minus-model sam od 8. kola ne dodaje (P/A −0,0003; poeni −0,0018); procene + minus gore nego samo procene.
 - Sajt: MINUS kandidati kola 8–15 sa slaganjem minus-modela 57,9%, izbačeni 58,0% (spoj/provera/izvestaj.md) → uslov
   slaganja ne pomaže.
 
-Zaključak: prosek zaista ne vredi, ali ga modeli i ne koriste; forma i skorašnji minuti su uglavnom šum (bolje manje nego
-više); najveći dobitak je tačan podatak o tome ko igra. Predlozi: asistencije po tržištu, izbaciti uslov slaganja na
-sajtu, manje težine na formi, povrede/sastav pre uplate.
+- Forma (m4_forma.py, mreža DR × K, po polovinama 8-11 / 12-15): DR 0,9 bolja verodostojnost svih ishoda i najbolja
+  četvrtina (60,1% / 62,1% prema 59,1% / 58,7%), ali malo slabije prema kvotama; razlike u granicama slučajnosti -> bez promene.
+
+Zaključak: prosek zaista ne vredi, ali ga modeli i ne koriste; forma i skorašnji minuti su uglavnom šum; najveći dobitak
+je tačan podatak o tome ko igra. Predlozi: izbaciti uslov slaganja minus-modela na sajtu, povrede/sastav pre uplate;
+forma i asistencije bez promene.
