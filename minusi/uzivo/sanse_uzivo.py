@@ -49,6 +49,8 @@ def p_leg(l):
     if st == 'pala': return 0.0, st, v, None
     if st == 'čeka': return PR.get((l['p'], l['s'], l['l']), 0.55), st, None, None
     g = b['g']; el = EL[g]; ukupno = 40 if el < 40 else 45 if el < 45 else 50
+    if el < 3:   # utakmica tek počela: važi procena pred utakmicu (10.12.2026)
+        return PR.get((l['p'], l['s'], l['l']), 0.55), 'čeka', None, None
     rem = max(0.0, ukupno - el)
     hist = by.get(SD.nk(l['p'])) or by.get({'daniel oturu': 'dan oturu'}.get(SD.nk(l['p']), '')) or []
     if hist:
