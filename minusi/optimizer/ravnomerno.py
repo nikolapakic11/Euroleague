@@ -3,16 +3,17 @@
 Fokus je ČIST TIKET (povraćaji su nuspojava): bez jurenja kvote, bez rasporeda po kvoti.
 Bazen: poeni i asistencije (bez skokova), kvota ispod >= 1,65, bez filtera 'granica podignuta', jedan igrač jedna stavka
 (najverovatnija), kalibrisana procena >= --min-p (0,55: provera kola 8-15, P/A: ispod 0,55 prolazi ~50% i manje,
-0,55-0,58 57%, 0,58-0,62 59%, 0,62+ 64%). Uzimaju se NAJVEROVATNIJE stavke, ali toliko da nijedna ne bude na više od
---cilj tiketa (0,22, pravilo od 19.11.): osmice bar 8/0,22 = 37 stavki, desetke bar 10/0,22 = 46; ako jakih stavki
-nema dovoljno, uzimaju se sve i javlja se koliko je ponavljanje.
+0,55-0,58 57%, 0,58-0,62 59%, 0,62+ 64%). Od 10.12. (Nikola: 22-25% jednog igrača je mnogo) uzimaju se SVE jake
+stavke, pa je jedan igrač na oko dužina/broj stavki tiketa (10.12.: 44 stavke -> 18% osmica). Niže ponavljanje traži
+niži prag (--min-p 0,54 -> ~15%, 0,53 -> ~12%), uz manje čistih tiketa (10.12., 25 osmica: 0,29 -> 0,24 -> 0,21).
+--cilj X (npr. 0,22) vraća stari način: samo najjačih toliko stavki da jedna bude na najviše X tiketa.
 Raspored: osmice i desetke posebno, svaka stavka isti broj puta (±1), nasumično, isti igrač najviše jednom po tiketu,
 najviše jedan par sa kvotom ispod 1,70 po tiketu (pravilo od 28.10.). Zatim blago izjednačavanje ukupnih kvota tiketa
 (zamene parova između tiketa, iste stavke i isti broj ponavljanja), da nijedan tiket nema samo niske ili samo visoke
 kvote; pregled pokazuje i očekivani broj čistih tiketa pre i posle izjednačavanja.
 
   python3 minusi/optimizer/ravnomerno.py <sel_sve.json> --kolo 16 --osmice 30 --desetke 10
-         [--ulog8 100] [--ulog10 50] [--min-p 0.55] [--cilj 0.22] [--van "Ime Prezime,..."] [--seme 1]
+         [--ulog8 100] [--ulog10 50] [--min-p 0.55] [--cilj X] [--van "Ime Prezime,..."] [--seme 1]
          [--izlaz minusi/planovi/plan_admiral_..._DDmes.txt]
 
 Ulaz je izlaz izbor.py (sel_sve*.json: c, p, t, s, l, u, fair, pr, pm, filt, g). Izlaz: plan za pomoćnik (v3).
@@ -24,7 +25,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument('sel'); ap.add_argument('--kolo', type=int, required=True)
 ap.add_argument('--osmice', type=int, default=0); ap.add_argument('--desetke', type=int, default=0)
 ap.add_argument('--ulog8', type=float, default=100); ap.add_argument('--ulog10', type=float, default=50)
-ap.add_argument('--min-p', type=float, default=0.55); ap.add_argument('--cilj', type=float, default=0.22)
+ap.add_argument('--min-p', type=float, default=0.55); ap.add_argument('--cilj', type=float, default=None)
 ap.add_argument('--niska', type=float, default=1.70); ap.add_argument('--odnos', type=float, default=1.25)
 ap.add_argument('--van', default=''); ap.add_argument('--seme', type=int, default=1); ap.add_argument('--izlaz')
 a = ap.parse_args()
@@ -102,7 +103,7 @@ plan = []; pregled = collections.Counter(); grupe = []
 for n_t, duz, ulog in ((a.osmice, 8, a.ulog8), (a.desetke, 10, a.ulog10)):
     if n_t <= 0:
         continue
-    n = min(len(M), math.ceil(duz / a.cilj))
+    n = len(M) if a.cilj is None else min(len(M), math.ceil(duz / a.cilj))
     while True:
         items = M[:n]; tk = rasporedi(items, [duz] * n_t)
         if tk or n >= len(M):
@@ -123,8 +124,8 @@ for duz, n_t, items, tk, e0, k0 in grupe:
     c = collections.Counter(i for t in tk for i in t); mx = max(c.values()); kk = [kv(t, items) for t in tk]
     print(f"  {n_t} × {duz}: {len(items)} stavki (procena {min(z['pcal'] for z in items):.3f}–{max(z['pcal'] for z in items):.3f}, "
           f"kvote {min(z['u'] for z in items):.2f}–{max(z['u'] for z in items):.2f}), svaka na {min(c.values())}–{mx} tiketa "
-          f"(najviše {mx/n_t:.0%})" + (f'  <-- jakih stavki nema dovoljno za {a.cilj:.0%}; manje ponavljanje bi tražilo slabije stavke ili kraće tikete'
-                                       if duz / len(items) > a.cilj + 0.02 else ''))
+          f"(najviše {mx/n_t:.0%}; ravnomerno {duz}/{len(items)} = {duz/len(items):.0%})"
+          + (f'  <-- iznad cilja {a.cilj:.0%}: jakih stavki nema dovoljno' if a.cilj and duz / len(items) > a.cilj + 0.02 else ''))
     print(f"      ukupne kvote tiketa: pre izjednačavanja {min(k0):.0f}–{max(k0):.0f}, posle {min(kk):.0f}–{max(kk):.0f}; "
           f"očekivano čistih tiketa {e0:.2f} -> {sum(pcis(t, items) for t in tk):.2f}")
 print('Izloženost (svi tiketi):', ', '.join(f"{p.split()[-1]} {s}{l}×{c}" for (p, s, l), c in pregled.most_common()))

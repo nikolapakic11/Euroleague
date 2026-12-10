@@ -186,7 +186,7 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
 - Alat: `python3 minusi/optimizer/ravnomerno.py <sel_sve.json> --kolo N --osmice X --desetke Y [--ulog8 100 --ulog10 50]
   [--van "Ime,..."] --izlaz minusi/planovi/plan_admiral_..._DDmes.txt` (format pomoćnika v3).
   Pravila u alatu: P/A, kvota >= 1,65, bez 'granica podignuta', jedan igrač jedna stavka (najverovatnija), kalibrisana
-  procena >= 0,55, najverovatnije stavke ali bar 8/0,22 = 37 za osmice i 46 za desetke (stavka na najviše ~22% tiketa),
+  procena >= 0,55, SVE jake stavke (od 10.12.; Nikola: 22-25% je mnogo; ranije samo najjačih 37/46 za ~22%),
   svaka stavka isti broj puta (±1), najviše jedan par ispod 1,70 po tiketu, pa blago izjednačavanje ukupnih kvota
   (očekivani broj čistih se pri tome ne menja). Na malim danima (3 utakmice, ~25 jakih stavki) ponavljanje je ~33% i
   alat to javi: tada manje tiketa (manje novca na riziku), ne slabije stavke.
@@ -200,3 +200,6 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
 - Sajt bez promene: Nikola nikad ne stavlja više od 6 predloga, i to samo kad ima igrača (sada: do 4 MINUS + do 2 PLUS,
   bez dopune do minimuma); uslov slaganja minus-modela ostaje.
 - Rang po vrednosti i guranje ostatka kvote >= 100 (5× povraćaj) su isprobani 6.12. i ODBAČENI (Nikola).
+- 10.12. (kolo 16, dan 1): 44 jake stavke -> jedan igrač na 8/44 = 18% osmica (sa 37 stavki bilo bi 22%), bez gubitka.
+  Niže ponavljanje = niži prag = slabije stavke (25 osmica, očekivano čistih po modelu / po stvarnoj prolaznosti razreda):
+  0,55 -> 18%, 0,30/0,29; 0,54 -> 15%, 0,28/0,24; 0,53 -> 12%, 0,25/0,21; 0,52 -> 10%, 0,23/0,19. Upitni (Obst, Moneke) van.
