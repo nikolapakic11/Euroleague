@@ -6,19 +6,29 @@ sys.path.insert(0, os.path.dirname(__file__))
 ap = argparse.ArgumentParser()
 ap.add_argument('--planovi', nargs='+', required=True); ap.add_argument('--sel', nargs='+', required=True)
 ap.add_argument('--utakmice', nargs='+', type=int, required=True); ap.add_argument('--dir', default='/tmp/live12')
-ap.add_argument('--jedan', action='store_true'); ap.add_argument('--gotove', nargs='*', type=int, default=[])
+ap.add_argument('--jedan', action='store_true'); ap.add_argument('--prefiks', default=''); ap.add_argument('--gotove', nargs='*', type=int, default=[])
 a = ap.parse_args()
 sys.argv = [sys.argv[0], '--planovi', *a.planovi, '--utakmice', *map(str, a.utakmice), '--dir', a.dir] + (['--gotove', *map(str, a.gotove)] if a.gotove else [])
 import io, contextlib
 with contextlib.redirect_stdout(io.StringIO()):
     import status_dan as SD
-R = json.load(open('/home/claude/Euroleague/baza/rows.json'))
+KOREN = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+R = json.load(open(os.path.join(KOREN, 'baza', 'rows.json')))
 by = collections.defaultdict(list)
 for r in R:
     if r['min'] > 0: by[SD.nk(r['k'])].append(r)
-PR = {}
+PR = {}   # 10.12.2026: par koji nije počeo nosi kalibrisanu procenu kao u ravnomerno.py (P/A), skokovi tržište + 0,05
+lg = lambda p: math.log(p / (1 - p)); sg = lambda z: 1 / (1 + math.exp(-z))
 for f in a.sel:
-    for x in json.load(open(f)): PR[(x['p'], x['s'], x['l'])] = x['pr']
+    for x in json.load(open(f)):
+        pv = x.get('pr', 0.55)
+        if x.get('fair'):
+            if x['s'] == 'S':
+                pv = min(0.75, x['fair'] + 0.05)
+            elif x.get('pr') is not None:
+                m = (x['pr'] + 1 - x['pm']) / 2 if x.get('pm') is not None else x['pr']
+                pv = sg(0.071 + 0.83 * lg(x['fair']) + 0.412 * (lg(m) - lg(x['fair'])))
+        PR[(x['p'], x['s'], x['l'])] = pv
 def elapsed(g):
     d = json.load(open(os.path.join(a.dir, f'bs_{g}.json')))
     m = [sum(SD.minute(p['Minutes']) for p in s['PlayersStats']) for s in d['Stats']]
@@ -63,7 +73,7 @@ for prob, src, i, t, ps, miss in rows:
     o = math.prod(l['u'] for l, p in zip(t['legs'], ps) if p[1] != 'vraćeno')
     n = sum(1 for p in ps if p[1] != 'vraćeno')
     bon = {7: .11, 8: .16, 9: .21, 10: .26, 11: .31, 12: .36, 13: .41, 14: .46}.get(n, 0)
-    print(f"\n{('T1' if 'talas1' in src else 'T2')}-{i} ({len(t['legs'])} parova, {t['stake']} din, isplata ~{t['stake']*o*(1+bon):,.0f}) šansa {prob*100:.1f}%" + (' [jedan promašaj, igra za povraćaj]' if miss else ''))
+    print(f"\n{(a.prefiks + format(i, '02d')) if a.prefiks else (('T1' if 'talas1' in src else 'T2') + '-' + str(i))} ({len(t['legs'])} parova, {t['stake']} din, isplata ~{t['stake']*o*(1+bon):,.0f}) šansa {prob*100:.1f}%" + (' [jedan promašaj, igra za povraćaj]' if miss else ''))
     for l, p in zip(t['legs'], ps):
         if p[1] in ('prošla', 'vraćeno', 'pala'): continue
         info = f"sada {p[2]} ({p[3][0]} min, do kraja ~{p[3][1]} min)" if p[1] == 'ide' else 'nije počelo'

@@ -97,7 +97,7 @@ for src in sorted({s for s, _ in tik}):
     print(f"{src}: {len(T)} tiketa | živih bez promašaja {raz[0]}, sa jednim promašajem {raz[1]}, sa dva {raz[2]}, sa tri i više {raz[3]}")
 if a.sajt:
     try:
-        d = json.load(open('/home/claude/Euroleague/procene/predlozi/kolo12.json'))
+        d = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'procene', 'predlozi', 'kolo12.json')))
         print('\nSAJT:')
         for x in d['predlozi']:
             if x.get('dan') == a.sajt and not x.get('povucen'):
