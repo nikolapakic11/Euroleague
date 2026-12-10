@@ -1,6 +1,6 @@
 {
  "kolo": 16,
- "at": "10.12.2026. 11:16",
+ "at": "10.12.2026. 16:53",
  "izvori": [
   "https://www.eurohoops.net/en/euroleague/2047178/injury-report-round-16-forrest-back-osmani-out/"
  ],
@@ -20,7 +20,7 @@
   "ercan osmani": {
    "tim": "IST",
    "stanje": "van",
-   "tekst": "Out: DNP in Round 15 (undisclosed). DNP in the domestic league (12.06) Armani Olimpia Milan | Eurohoops: Ercan Osmani, David Mutaf, Isaia Cordinier and Mike James are ruled out for",
+   "tekst": "Out: Ruled out for Round 16 after DNP in Round 15 (undisclosed). DNP in the domestic league (12.06) Armani Olimpia Milan | Eurohoops: Ercan Osmani, David Mutaf, Isaia Cordinier and Mike James are ruled out for",
    "izvor": "basketnews"
   },
   "mike james": {
@@ -147,7 +147,8 @@
   "marjon beauchamp": {
    "tim": "MUN",
    "stanje": "van",
-   "tekst": "MarJon Beauchamp, who missed Round 15, has undergone thumb surgery and is out indefinitely"
+   "tekst": "Out: Out indefinitely after thumb surgery (12.03) | Eurohoops: MarJon Beauchamp, who missed Round 15, has undergone thumb surgery and is out indefinitely",
+   "izvor": "basketnews"
   },
   "andreas obst": {
    "tim": "MUN",
@@ -208,13 +209,13 @@
   "thomas walkup": {
    "tim": "DUB",
    "stanje": "igra",
-   "tekst": "Expected: Not included in 12-man roster in Round 15 after DNP in Round 14 (back). Played in the domestic league (12.06) FC Bayern Munich | Eurohoops: Thomas Walkup was not on the gameday roster in Round 15, but he did feature in the ABA League this past weekend",
+   "tekst": "Expected: Practiced ahead of Round 16 and played in the domestic league (12.06) after DNP in Round 14-15 (back) FC Bayern Munich | Eurohoops: Thomas Walkup was not on the gameday roster in Round 15, but he did feature in the ABA League this past weekend",
    "izvor": "basketnews"
   },
   "davis bertans": {
    "tim": "DUB",
    "stanje": "upitan",
-   "tekst": "Doubtful: DNP in Rounds 10-15 (hamstring injury). DNP in the domestic league (12.06) | Eurohoops: Davis Bertans last played in Round 9.",
+   "tekst": "Game-time: Practiced ahead of Round 16 after DNP in Rounds 10-15 (hamstring injury). DNP in the domestic league (12.06) | Eurohoops: Davis Bertans last played in Round 9.",
    "izvor": "basketnews"
   },
   "david dejulius": {
@@ -244,6 +245,18 @@
    "tekst": "Out: Out indefinitely with undisclosed longterm injury (11.22) | Eurohoops: Wenyen Gabriel suffered an ACL injury in Round 13.",
    "izvor": "basketnews"
   },
+  "jean montero": {
+   "tim": "OLY",
+   "stanje": "van",
+   "tekst": "Out: Underwent a left knee meniscus injury, expected to be sidelined until the end of April. | Eurohoops: Tyler Dorsey and Jean Montero are ruled out for",
+   "izvor": "basketnews"
+  },
+  "tyler dorsey": {
+   "tim": "OLY",
+   "stanje": "van",
+   "tekst": "Out: Ruled out for Round 16 (coach's decision) after DNP in Rounds 6-15 | Eurohoops: Tyler Dorsey and Jean Montero are ruled out for",
+   "izvor": "basketnews"
+  },
   "jaylen hoard": {
    "tim": "TEL",
    "stanje": "upitan",
@@ -267,8 +280,8 @@
   },
   "lamar stevens": {
    "tim": "PAR",
-   "stanje": "upitan",
-   "tekst": "Uncertain: Could join the team soon (calf strain). DNP in the domestic league (12.05) | Eurohoops: Lamar Stevens (calf) has been sidelined since Round 13",
+   "stanje": "van",
+   "tekst": "Out: Ruled out for Round 16 (calf strain) | Eurohoops: Lamar Stevens (calf) has been sidelined since Round 13",
    "izvor": "basketnews"
   },
   "luca vildoza": {
@@ -305,7 +318,7 @@
   "derek willis": {
    "tim": "PAR",
    "stanje": "upitan",
-   "tekst": "Uncertain: Practiced at full strength ahead of Round 15 but DNP (ankle injury). Played in the domestic league (12.05) Real Madrid | Eurohoops: Derek Willis has been sidelined with an ankle injury he suffered in Round 1",
+   "tekst": "Game-time: Practiced at full strength ahead of Round 15 but DNP (ankle injury). Played in the domestic league (12.05) Real Madrid | Eurohoops: Derek Willis has been sidelined with an ankle injury he suffered in Round 1",
    "izvor": "basketnews"
   },
   "umoja gibson": {
@@ -338,8 +351,8 @@
   },
   "kevin punter": {
    "tim": "BAR",
-   "stanje": "upitan",
-   "tekst": "Doubtful: Suffered an ankle sprain in a domestic league game (11.08) and was set to be out for 6. Reportedly, might travel to Belgrade. Besiktas Istanbul | Eurohoops: Kevin Punter suffered a sprain to his left ankle and is expected to be out until the end of December",
+   "stanje": "van",
+   "tekst": "Out: Will remain sidelined until the end of December after suffering an ankle sprain in a domestic league game (11.08). Besiktas Istanbul | Eurohoops: Kevin Punter suffered a sprain to his left ankle and is expected to be out until the end of December",
    "izvor": "basketnews"
   },
   "yoan makoundou": {
@@ -378,16 +391,16 @@
    "tekst": "Uncertain: DNP in Rounds 2-15 (coach's decision).Played in the domestic league (12.06)",
    "izvor": "basketnews"
   },
+  "dario brizuela": {
+   "tim": "BAR",
+   "stanje": "van",
+   "tekst": "Out: Eye injury",
+   "izvor": "basketnews"
+  },
   "abdu kone": {
    "tim": "BAR",
    "stanje": "upitan",
    "tekst": "Uncertain: DNP in Round 1-15 (coach's decision). Played in the domestic league (12.08)",
-   "izvor": "basketnews"
-  },
-  "yagiz aksu": {
-   "tim": "BES",
-   "stanje": "upitan",
-   "tekst": "Doubtful: Not included in 12-man roster after DNP in Rounds 1-14 (coach's decision)",
    "izvor": "basketnews"
   },
   "furkan korkmaz": {
@@ -405,19 +418,19 @@
   "jared butler": {
    "tim": "RED",
    "stanje": "van",
-   "tekst": "Out: Out for Round 16, confirmed by coach Ibon Navarro",
+   "tekst": "Out: Out for seven days (12.10), confirmed by official team announcement (hamstring strain)",
    "izvor": "basketnews"
   },
   "nikola djurisic": {
    "tim": "RED",
    "stanje": "van",
-   "tekst": "Out: Out for around a month after suffering a quadriceps muscle injury in a national team game last week (12.02)",
+   "tekst": "Out: Out for around a month after suffering a quadriceps muscle injury in a national team game on December 2.",
    "izvor": "basketnews"
   },
   "david kramer": {
    "tim": "RED",
    "stanje": "van",
-   "tekst": "Out: Out for Round 16, confirmed by coach Ibon Navarro",
+   "tekst": "Out: Out for seven days (12.10), confirmed by official team announcement (quadriceps strain)",
    "izvor": "basketnews"
   },
   "stefan miljenovic": {
@@ -428,14 +441,14 @@
   },
   "chima moneke": {
    "tim": "RED",
-   "stanje": "upitan",
-   "tekst": "Uncertain: Exited early in Round 15 after taking blows to the rib area; DNP in the domestic league on Sunday.",
+   "stanje": "igra",
+   "tekst": "Ready: Not featured in team's injury news despite exiting early in Round 15 after taking blows to the rib area; DNP in the domestic league on Sunday.",
    "izvor": "basketnews"
   },
   "nick weiler babb": {
    "tim": "RED",
-   "stanje": "upitan",
-   "tekst": "Doubtful: DNP in the domestic league on Sunday (virus) Dubai Basketball",
+   "stanje": "igra",
+   "tekst": "Ready: Not featured in team's injury news after DNP in the domestic league on Sunday (virus) Dubai Basketball",
    "izvor": "basketnews"
   },
   "klemen prepelic": {
@@ -464,8 +477,8 @@
   },
   "trent forrest": {
    "tim": "ULK",
-   "stanje": "upitan",
-   "tekst": "Uncertain: DNP in Round 14-15 (undisclosed) DNP in the domestic league (12.06)",
+   "stanje": "igra",
+   "tekst": "Expected: Expected to return after DNP in Round 14-15 (undisclosed) and DNP in the domestic league (12.06)",
    "izvor": "basketnews"
   },
   "melih mahmutoglu": {
@@ -484,6 +497,12 @@
    "tim": "HTA",
    "stanje": "upitan",
    "tekst": "Doubtful: Joined team practices on November 19 after suffering a long-term injury in January 2026 (torn Achilles). DNP in the domestic league (12.07)",
+   "izvor": "basketnews"
+  },
+  "vasilije micic": {
+   "tim": "HTA",
+   "stanje": "upitan",
+   "tekst": "Game-time: Healthy, but not expected to play in Round 16 due to conflict with Itoudis, per Israeli media . Hapoel's members also try to change Itoudis mind, per same report.",
    "izvor": "basketnews"
   },
   "guy palatin": {
@@ -507,7 +526,7 @@
   "lorenz sanz": {
    "tim": "ASV",
    "stanje": "upitan",
-   "tekst": "Doubtful: Not included in 12-man roster in Round 15 after DNP in Rounds 10-14 (coach's decision). DNP in the domestic league (12.06) Maccabi Rapyd Tel Aviv",
+   "tekst": "Uncertain: Not included in 12-man roster in Round 15 after DNP in Rounds 10-14 (coach's decision). DNP in the domestic league (12.06) Maccabi Rapyd Tel Aviv",
    "izvor": "basketnews"
   },
   "amit ebo": {
@@ -528,34 +547,22 @@
    "tekst": "Doubtful: Not included in 12-man roster in Rounds 1-15 (coach's decision).",
    "izvor": "basketnews"
   },
-  "tyler dorsey": {
-   "tim": "OLY",
-   "stanje": "upitan",
-   "tekst": "Doubtful: Ruled out for Round 15 (coach's decision) after DNP in Rounds 6-14. DNP in the domestic league (12.06)",
-   "izvor": "basketnews"
-  },
   "bryant dunston": {
    "tim": "OLY",
    "stanje": "upitan",
-   "tekst": "Doubtful: Not included in 12-man roster in Round 15 (coach's decision). DNP in the domestic league (12.06)",
+   "tekst": "Uncertain: Not included in 12-man roster in Round 15 (coach's decision). DNP in the domestic league (12.06)",
    "izvor": "basketnews"
   },
   "tyrique jones": {
    "tim": "OLY",
    "stanje": "igra",
-   "tekst": "Expected: Injured in Round 15. DNP in the domestic league. MRI was clear, expected to return soon.",
+   "tekst": "Ready: Bartzokas confirmed he's ready for Round 16 after an injury in Round 15 and DNP in the domestic league",
    "izvor": "basketnews"
   },
   "antonis karagiannidis": {
    "tim": "OLY",
    "stanje": "upitan",
    "tekst": "Doubtful: DNP in Rounds 1-15 (coach's decision). DNP in the domestic league (12.06)",
-   "izvor": "basketnews"
-  },
-  "jean montero": {
-   "tim": "OLY",
-   "stanje": "van",
-   "tekst": "Out: Underwent a left knee meniscus injury, expected to be sidelined until the end of April.",
    "izvor": "basketnews"
   },
   "panagiotis kalaitzakis": {
@@ -572,14 +579,14 @@
   },
   "eleftherios mantzoukas": {
    "tim": "PAN",
-   "stanje": "upitan",
-   "tekst": "Uncertain: Not included in 12-man roster in Rounds 9-15 (coach's decision). DNP in the domestic league (12.06)",
+   "stanje": "van",
+   "tekst": "Out: Ruled out for Round 16 (concussion) after DNP in Rounds 9-15 (coach's decision)",
    "izvor": "basketnews"
   },
   "konstantinos mitoglou": {
    "tim": "PAN",
-   "stanje": "upitan",
-   "tekst": "Uncertain: Injured in FIBA game vs. Georgia (11.26). Out for 2-3 weeks with a left hamstring injury. DNP in the domestic league (12.06)",
+   "stanje": "van",
+   "tekst": "Out: Ruled out for Round 16, suffered left hamstring injury in FIBA game vs. Georgia (11.26). Expected to be out for 2-3 weeks",
    "izvor": "basketnews"
   },
   "dimitris moraitis": {
@@ -672,6 +679,12 @@
    "tekst": "Out: Out for eight weeks and at least until Round 21 (bone bruise, 11.09)",
    "izvor": "basketnews"
   },
+  "aliou diarra": {
+   "tim": "VIR",
+   "stanje": "upitan",
+   "tekst": "Uncertain: DNP in the domestic league (shoulder)",
+   "izvor": "basketnews"
+  },
   "francesco ferrari": {
    "tim": "VIR",
    "stanje": "upitan",
@@ -704,9 +717,6 @@
   "BAS": {
    "bez_izvestaja": true
   },
-  "HTA": {
-   "bez_izvestaja": true
-  },
   "ASV": {
    "bez_izvestaja": true
   },
@@ -732,9 +742,6 @@
    "bez_izvestaja": true
   },
   "PAN": {
-   "bez_izvestaja": true
-  },
-  "OLY": {
    "bez_izvestaja": true
   },
   "VIR": {

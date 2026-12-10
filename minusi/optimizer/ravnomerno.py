@@ -17,7 +17,7 @@ kvotama; očekivani broj čistih se time praktično ne menja (pregled ga pokazuj
 Udeo jedne stavke = (broj mesta tog sloja na tiketu) / (broj stavki u sloju); broj tiketa ga ne menja.
 
   python3 minusi/optimizer/ravnomerno.py <sel_sve.json> --kolo 16 --osmice 40 --desetke 12
-         [--ulog8 100] [--ulog10 50] [--min-p 0.55] [--s-trziste 0.53] [--s-po-tiketu 1] [--min-p-b 0.53 --b-po-tiketu 1]
+         [--ulog8 100] [--ulog10 50] [--min-p 0.55] [--s-trziste 0.53] [--s-po-tiketu 1] [--min-p-b 0.53 --b-po-tiketu 1 [--b-samo-desetke]]
          [--jedna-po-igracu] [--van "Ime Prezime,..."] [--seme 1] [--izlaz minusi/planovi/plan_admiral_..._DDmes.txt]
 
 Ulaz je izlaz izbor.py (sel_sve*.json: c, p, t, s, l, u, fair, pr, pm, filt, g). Izlaz: plan za pomoćnik (v3).
@@ -31,7 +31,7 @@ ap.add_argument('sel'); ap.add_argument('--kolo', type=int, required=True)
 ap.add_argument('--osmice', type=int, default=0); ap.add_argument('--desetke', type=int, default=0)
 ap.add_argument('--ulog8', type=float, default=100); ap.add_argument('--ulog10', type=float, default=50)
 ap.add_argument('--min-p', type=float, default=0.55); ap.add_argument('--min-p-b', type=float, default=0.0)
-ap.add_argument('--b-po-tiketu', type=int, default=0)
+ap.add_argument('--b-po-tiketu', type=int, default=0); ap.add_argument('--b-samo-desetke', action='store_true')
 ap.add_argument('--s-trziste', type=float, default=0.53); ap.add_argument('--s-po-tiketu', type=int, default=1)
 ap.add_argument('--jedna-po-igracu', action='store_true')
 ap.add_argument('--niska', type=float, default=1.70); ap.add_argument('--odnos', type=float, default=1.25)
@@ -70,9 +70,11 @@ rng = random.Random(a.seme)
 nis = lambda it: it['u'] < a.niska
 
 
-def rasporedi(items, n_t, kap):
+def rasporedi(items, n_t, kap, ranije=None):
     """kap = {sloj: mesta po tiketu}. U svakom sloju svaka stavka isti broj puta (±1); isti igrač najviše jednom po tiketu;
-    najviše jedna niska kvota po tiketu."""
+    najviše jedna niska kvota po tiketu. ranije = koliko je puta stavka već iskorišćena u prethodnoj grupi (osmice):
+    višak (+1) dobijaju stavke koje su do sada najmanje korišćene, da ukupno ponavljanje bude što ravnomernije."""
+    ranije = ranije or {}
     po_sloju = collections.defaultdict(list)
     for i, it in enumerate(items):
         po_sloju[it['sloj']].append(i)
@@ -83,7 +85,8 @@ def rasporedi(items, n_t, kap):
             if not k:
                 continue
             b, r = divmod(S_, len(I)); e = {i: b for i in I}
-            for i in rng.sample(I, r):
+            red = sorted(I, key=lambda i: (ranije.get(i, 0), rng.random()))
+            for i in red[:r]:
                 e[i] += 1
             pl += [i for i in I for _ in range(e[i])]
         rng.shuffle(pl)
@@ -138,9 +141,9 @@ for n_t, duz, ulog in ((a.osmice, 8, a.ulog8), (a.desetke, 10, a.ulog10)):
     if n_t <= 0:
         continue
     kS = a.s_po_tiketu if SL['S'] else 0
-    kB = a.b_po_tiketu if SL['B'] else 0
+    kB = a.b_po_tiketu if SL['B'] and (duz == 10 or not a.b_samo_desetke) else 0
     kap = {'A': duz - kS - kB, 'S': kS, 'B': kB}
-    tk = rasporedi(items, n_t, kap)
+    tk = rasporedi(items, n_t, kap, dict(pregled))
     if not tk:
         sys.exit(f'STOP: {n_t} tiketa od {duz} parova ne može da se složi (slojevi A {len(SL["A"])}, S {len(SL["S"])}, B {len(SL["B"])})')
     e0 = sum(pcis(t, items) for t in tk); k0 = [kv(t, items) for t in tk]
