@@ -203,3 +203,10 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
 - 10.12. (kolo 16, dan 1): 44 jake stavke -> jedan igrač na 8/44 = 18% osmica (sa 37 stavki bilo bi 22%), bez gubitka.
   Niže ponavljanje = niži prag = slabije stavke (25 osmica, očekivano čistih po modelu / po stvarnoj prolaznosti razreda):
   0,55 -> 18%, 0,30/0,29; 0,54 -> 15%, 0,28/0,24; 0,53 -> 12%, 0,25/0,21; 0,52 -> 10%, 0,23/0,19. Upitni (Obst, Moneke) van.
+- 10.12. (Nikola): bitno je da se STAVKA ne ponavlja; isti igrač sme sa više stavki na različitim tiketima (ukinuto
+  „jedan igrač jedna stavka“); skokovi dozvoljeni, ali manje. ravnomerno.py sada pravi slojeve: A = P/A sa procenom >= 0,55
+  (sve stavke, i više po igraču), S = skokovi samo po tržištu (fer ispod >= 0,53; cela ponuda 0,53-0,56 -> 59,8%), po želji
+  B = P/A 0,53-0,55 (~51%). Svaki tiket istog sastava (osmica: 7 A + 1 S), u sloju ravnomerno, zamene za kvote samo u sloju.
+  10.12., 40 osmica + 12 desetki: A 54 stavke (svaka na 5-6 od 40 osmica, 15%), S 10 (4 od 40, 10%); očekivano čistih 0,48.
+  Zvezda po Nikoli (--igra Weiler-Babb, Djurisic, Miljenovic, Kramer; Jones se vraća): fali 27 min umesto 62.
+  Carter van bazena (dobija Batlerove minute kao plej -> ispod rizičnije); upitni Obst i Moneke van.
