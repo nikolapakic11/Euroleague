@@ -1,149 +1,149 @@
-=== 1. ISPOD: N najboljih po danu, razni načini rangiranja (Admiral, kola 4–16, 27 dana) ===
-sve Admiral granice ispod, kvota ≥1,60: 54.0% (n=3505, kv 1.94, povr +4.1%)
-  spoj: verovatnoća × kvota    top4 59.6% (n=104, kv 2.11, povr +24.9%) | top8 59.0% (n=188, kv 2.09, povr +22.1%) | top15 58.4% (n=358, kv 2.06, povr +19.3%)
-  spoj: verovatnoća            top4 66.3% (n=104, kv 1.74, povr +15.4%) | top8 68.1% (n=188, kv 1.76, povr +19.7%) | top15 65.9% (n=358, kv 1.78, povr +17.6%)
-  samo procene (1−pm)          top4 65.4% (n=104, kv 1.83, povr +19.7%) | top8 60.6% (n=188, kv 1.85, povr +11.9%) | top15 61.5% (n=358, kv 1.85, povr +13.5%)
-  procene prednost (tr−pm)     top4 54.8% (n=104, kv 2.00, povr +8.6%) | top8 53.7% (n=188, kv 1.99, povr +5.6%) | top15 56.7% (n=358, kv 1.98, povr +10.9%)
-  samo minus-model (msig)      top4 66.3% (n=104, kv 1.98, povr +29.6%) | top8 60.1% (n=188, kv 1.96, povr +17.1%) | top15 59.8% (n=358, kv 1.95, povr +15.2%)
-  tržište (najniža kvota)      top4 64.4% (n=104, kv 1.61, povr +4.0%) | top8 59.6% (n=188, kv 1.63, povr -3.0%) | top15 61.2% (n=358, kv 1.67, povr +2.0%)
-  sajt-pravilo (procene prednost + msig≥0,35): top4 55.8% (n=104, kv 1.98, povr +10.1%) | top8 59.3% (n=182, kv 1.96, povr +16.0%)
-  po stavci, spoj vrednost top8: {'P': '63.6% (n= 66, kv 1.94, povr +23.3%)', 'S': '53.4% (n= 58, kv 2.23, povr +19.7%)', 'A': '59.4% (n= 64, kv 2.11, povr +23.0%)'}
+=== 1. ISPOD: N najboljih po danu, razni načini rangiranja (Admiral, kola 4–16, 28 dana) ===
+sve Admiral granice ispod, kvota ≥1,60: 54.0% (n=3580, kv 1.94, povr +3.9%)
+  spoj: verovatnoća × kvota    top4 57.4% (n=108, kv 2.12, povr +20.6%) | top8 57.2% (n=194, kv 2.09, povr +18.6%) | top15 56.8% (n=370, kv 2.07, povr +16.4%)
+  spoj: verovatnoća            top4 64.8% (n=108, kv 1.74, povr +12.4%) | top8 69.1% (n=194, kv 1.75, povr +21.2%) | top15 66.2% (n=370, kv 1.78, povr +17.7%)
+  samo procene (1−pm)          top4 64.8% (n=108, kv 1.83, povr +18.6%) | top8 60.8% (n=194, kv 1.85, povr +12.3%) | top15 61.4% (n=370, kv 1.85, povr +13.4%)
+  procene prednost (tr−pm)     top4 53.7% (n=108, kv 2.01, povr +6.4%) | top8 53.6% (n=194, kv 1.99, povr +5.5%) | top15 56.8% (n=370, kv 1.98, povr +11.0%)
+  samo minus-model (msig)      top4 65.7% (n=108, kv 1.98, povr +28.4%) | top8 59.3% (n=194, kv 1.96, povr +15.5%) | top15 59.5% (n=370, kv 1.95, povr +14.6%)
+  tržište (najniža kvota)      top4 65.7% (n=108, kv 1.61, povr +6.2%) | top8 60.8% (n=194, kv 1.64, povr -0.9%) | top15 61.9% (n=370, kv 1.67, povr +3.3%)
+  sajt-pravilo (procene prednost + msig≥0,35): top4 55.6% (n=108, kv 1.98, povr +9.7%) | top8 59.6% (n=188, kv 1.96, povr +16.5%)
+  po stavci, spoj vrednost top8: {'P': '62.0% (n= 71, kv 1.94, povr +20.3%)', 'S': '51.7% (n= 60, kv 2.23, povr +15.9%)', 'A': '57.1% (n= 63, kv 2.11, povr +19.2%)'}
 
 === 2. Ostatak (ishod − spoj) po novim signalima, sve Admiral granice; + znači češće ISPOD nego što spoj misli ===
-  mintrend   n 3660 donja -0.013 srednja -0.009 gornja +0.026 | gornja−donja: prva pol. +0.065, druga pol. +0.016  [-0.17 / 1.13]
-  hot        n 3660 donja -0.003 srednja -0.014 gornja +0.022 | gornja−donja: prva pol. +0.033, druga pol. +0.007  [-0.13 / 0.25]
-  rest       n 3660 donja -0.002 srednja -0.003 gornja +0.009 | gornja−donja: prva pol. +0.049, druga pol. -0.008  [5.00 / 6.00]
-  dom        n 3660 donja -0.006 srednja +0.015 gornja -0.005 | gornja−donja: prva pol. -0.032, druga pol. -0.001  [0.00 / 1.00]
-  mdiff      n 3660 donja -0.010 srednja +0.004 gornja +0.010 | gornja−donja: prva pol. +0.012, druga pol. +0.003  [-4.15 / 4.22]
-  st         n 3660 donja +0.013 srednja +0.002 gornja -0.011 | gornja−donja: prva pol. -0.014, druga pol. -0.024  [0.36 / 0.80]
-  am         n 3660 donja -0.013 srednja +0.017 gornja +0.001 | gornja−donja: prva pol. +0.014, druga pol. +0.009  [19.41 / 22.56]
-  rang       n 3660 donja +0.002 srednja -0.002 gornja +0.004 | gornja−donja: prva pol. -0.041, druga pol. +0.043  [3.00 / 5.00]
-  retmin     n 3660 donja +0.006 srednja -0.014 gornja +0.012 | gornja−donja: prva pol. -0.071, druga pol. +0.042  [0.00 / 14.24]
-  mcv        n 3629 donja -0.000 srednja -0.013 gornja +0.018 | gornja−donja: prva pol. +0.004, druga pol. +0.027  [0.15 / 0.23]
-  n          n 3660 donja +0.016 srednja -0.007 gornja -0.005 | gornja−donja: prva pol. -0.089, druga pol. -0.031  [6.00 / 10.00]
-  emp        n 3660 donja +0.005 srednja -0.007 gornja +0.007 | gornja−donja: prva pol. +0.001, druga pol. +0.001  [0.50 / 0.58]
-  emp5       n 3660 donja +0.000 srednja +0.002 gornja +0.002 | gornja−donja: prva pol. -0.006, druga pol. -0.027  [0.43 / 0.57]
-  minsd      n 3660 donja -0.002 srednja +0.000 gornja +0.006 | gornja−donja: prva pol. +0.024, druga pol. +0.027  [3.40 / 4.62]
-  propusteno n 3660 donja +0.011 srednja -0.020 gornja +0.013 | gornja−donja: prva pol. -0.058, druga pol. -0.006  [0.00 / 0.00]
-  dozv       n 3660 donja +0.001 srednja -0.010 gornja +0.013 | gornja−donja: prva pol. -0.003, druga pol. +0.035  [0.94 / 1.04]
-  tempo      n 3660 donja +0.011 srednja +0.004 gornja -0.010 | gornja−donja: prva pol. -0.062, druga pol. -0.009  [170.82 / 175.92]
-  st_last    n 3660 donja +0.016 srednja -0.002 gornja -0.010 | gornja−donja: prva pol. -0.011, druga pol. -0.045  [0.00 / 0.08]
-  lean       n 3660 donja -0.001 srednja +0.002 gornja +0.003 | gornja−donja: prva pol. +0.001, druga pol. +0.012  [0.48 / 0.50]
-  perm       n 3660 donja +0.013 srednja -0.011 gornja +0.003 | gornja−donja: prva pol. -0.008, druga pol. -0.012  [0.19 / 0.39]
-  ldev       n 2095 donja -0.006 srednja +0.007 gornja +0.003 | gornja−donja: prva pol. -0.082, druga pol. -0.007  [0.00 / 0.00]
-  nbk        n 3660 donja +0.009 srednja -0.019 gornja +0.014 | gornja−donja: prva pol. -0.075, druga pol. +0.015  [1.00 / 4.00]
-  dl         n 2409 donja -0.012 srednja +0.009 gornja +0.002 | gornja−donja: prva pol. +0.034, druga pol. +0.001  [0.00 / 0.00]
-  df         n 2409 donja -0.006 srednja -0.002 gornja +0.007 | gornja−donja: prva pol. +0.049, druga pol. -0.003  [0.00 / 0.00]
-  l          n 3660 donja +0.009 srednja -0.004 gornja -0.001 | gornja−donja: prva pol. -0.017, druga pol. +0.001  [3.50 / 7.50]
-  u          n 3660 donja +0.002 srednja +0.003 gornja -0.001 | gornja−donja: prva pol. -0.028, druga pol. +0.013  [1.85 / 1.95]
+  mintrend   n 3738 donja -0.010 srednja -0.010 gornja +0.024 | gornja−donja: prva pol. +0.065, druga pol. +0.010  [-0.19 / 1.13]
+  hot        n 3738 donja -0.003 srednja -0.014 gornja +0.021 | gornja−donja: prva pol. +0.033, druga pol. +0.004  [-0.14 / 0.25]
+  rest       n 3738 donja +0.003 srednja -0.002 gornja +0.004 | gornja−donja: prva pol. +0.049, druga pol. -0.012  [5.00 / 6.00]
+  dom        n 3738 donja -0.005 srednja +0.011 gornja -0.001 | gornja−donja: prva pol. -0.031, druga pol. -0.003  [0.00 / 1.00]
+  mdiff      n 3738 donja -0.006 srednja +0.000 gornja +0.010 | gornja−donja: prva pol. +0.012, druga pol. +0.004  [-4.15 / 4.22]
+  st         n 3738 donja +0.015 srednja +0.003 gornja -0.014 | gornja−donja: prva pol. -0.013, druga pol. -0.030  [0.36 / 0.80]
+  am         n 3738 donja -0.011 srednja +0.016 gornja -0.001 | gornja−donja: prva pol. +0.014, druga pol. +0.007  [19.41 / 22.53]
+  rang       n 3738 donja +0.003 srednja -0.000 gornja +0.002 | gornja−donja: prva pol. -0.043, druga pol. +0.040  [3.00 / 5.00]
+  retmin     n 3738 donja +0.002 srednja -0.013 gornja +0.014 | gornja−donja: prva pol. -0.071, druga pol. +0.030  [0.00 / 14.48]
+  mcv        n 3707 donja +0.001 srednja -0.016 gornja +0.019 | gornja−donja: prva pol. +0.004, druga pol. +0.033  [0.15 / 0.23]
+  n          n 3738 donja +0.015 srednja -0.009 gornja -0.003 | gornja−donja: prva pol. -0.088, druga pol. -0.036  [6.00 / 10.00]
+  emp        n 3738 donja +0.004 srednja -0.005 gornja +0.004 | gornja−donja: prva pol. +0.002, druga pol. -0.002  [0.50 / 0.58]
+  emp5       n 3738 donja +0.000 srednja +0.004 gornja -0.000 | gornja−donja: prva pol. -0.005, druga pol. -0.032  [0.43 / 0.57]
+  minsd      n 3738 donja -0.001 srednja -0.000 gornja +0.005 | gornja−donja: prva pol. +0.024, druga pol. +0.028  [3.40 / 4.62]
+  propusteno n 3738 donja +0.008 srednja -0.015 gornja +0.011 | gornja−donja: prva pol. -0.057, druga pol. -0.014  [0.00 / 0.00]
+  dozv       n 3738 donja +0.005 srednja -0.012 gornja +0.012 | gornja−donja: prva pol. -0.004, druga pol. +0.026  [0.94 / 1.04]
+  tempo      n 3738 donja +0.011 srednja +0.002 gornja -0.009 | gornja−donja: prva pol. -0.063, druga pol. -0.007  [170.71 / 175.92]
+  st_last    n 3738 donja +0.016 srednja -0.003 gornja -0.009 | gornja−donja: prva pol. -0.011, druga pol. -0.046  [0.00 / 0.08]
+  lean       n 3738 donja -0.002 srednja +0.002 gornja +0.004 | gornja−donja: prva pol. +0.000, druga pol. +0.016  [0.48 / 0.50]
+  perm       n 3738 donja +0.012 srednja -0.010 gornja +0.002 | gornja−donja: prva pol. -0.009, druga pol. -0.009  [0.19 / 0.39]
+  ldev       n 2169 donja -0.006 srednja +0.018 gornja -0.010 | gornja−donja: prva pol. -0.081, druga pol. -0.019  [0.00 / 0.00]
+  nbk        n 3738 donja +0.010 srednja -0.019 gornja +0.013 | gornja−donja: prva pol. -0.075, druga pol. +0.020  [1.00 / 4.00]
+  dl         n 2409 donja -0.012 srednja +0.010 gornja +0.003 | gornja−donja: prva pol. +0.035, druga pol. +0.000  [0.00 / 0.00]
+  df         n 2409 donja -0.005 srednja -0.002 gornja +0.008 | gornja−donja: prva pol. +0.050, druga pol. -0.003  [0.00 / 0.00]
+  l          n 3738 donja +0.009 srednja -0.004 gornja -0.002 | gornja−donja: prva pol. -0.018, druga pol. -0.003  [3.50 / 7.50]
+  u          n 3738 donja +0.005 srednja -0.002 gornja +0.001 | gornja−donja: prva pol. -0.028, druga pol. +0.006  [1.85 / 1.95]
 
 === 3. Prošireni spoj: + trend minuta, forma, tempo, kolebanje minuta, odmor ===
-  p2                           logloss 0.6824 | po verovatnoći: top4 66.3% (n=104, kv 1.74, povr +15.4%) | top8 68.1% (n=188, kv 1.76, povr +19.7%) | top15 65.9% (n=358, kv 1.78, povr +17.6%)
-                               po vrednosti:   top8 59.0% (n=188, kv 2.09, povr +22.1%) | top15 58.4% (n=358, kv 2.06, povr +19.3%) | top30 55.5% (n=715, kv 2.02, povr +11.1%)
-  p3 (+mt,hot,tempo,minsd)     logloss 0.6823 | po verovatnoći: top4 69.2% (n=104, kv 1.75, povr +21.1%) | top8 69.7% (n=188, kv 1.76, povr +23.0%) | top15 65.6% (n=358, kv 1.80, povr +17.8%)
-                               po vrednosti:   top8 54.8% (n=188, kv 2.10, povr +14.6%) | top15 57.8% (n=358, kv 2.06, povr +18.3%) | top30 55.8% (n=715, kv 2.02, povr +11.8%)
-  p4 (+rest)                   logloss 0.6825 | po verovatnoći: top4 67.3% (n=104, kv 1.75, povr +17.6%) | top8 69.1% (n=188, kv 1.77, povr +22.4%) | top15 66.5% (n=358, kv 1.80, povr +19.5%)
-                               po vrednosti:   top8 55.9% (n=188, kv 2.10, povr +16.5%) | top15 58.7% (n=358, kv 2.06, povr +19.7%) | top30 56.2% (n=715, kv 2.02, povr +12.7%)
-  p5 (+mt,tempo)               logloss 0.6819 | po verovatnoći: top4 68.3% (n=104, kv 1.74, povr +18.8%) | top8 67.6% (n=188, kv 1.76, povr +19.1%) | top15 65.9% (n=358, kv 1.80, povr +18.5%)
-                               po vrednosti:   top8 54.8% (n=188, kv 2.10, povr +14.3%) | top15 58.4% (n=358, kv 2.07, povr +19.5%) | top30 55.5% (n=715, kv 2.02, povr +11.3%)
-  težine p3 (sva kola): {'pu': 0.134, 'ms': 0.077, 'mm': -0.092, 'zl': -0.101, 'pmid': -0.053, 'mt': 0.077, 'hot': 0.013, 'tempo': -0.026, 'minsd': 0.01}
+  p2                           logloss 0.6826 | po verovatnoći: top4 64.8% (n=108, kv 1.74, povr +12.4%) | top8 69.1% (n=194, kv 1.75, povr +21.2%) | top15 66.2% (n=370, kv 1.78, povr +17.7%)
+                               po vrednosti:   top8 57.2% (n=194, kv 2.09, povr +18.6%) | top15 56.8% (n=370, kv 2.07, povr +16.4%) | top30 55.5% (n=739, kv 2.02, povr +10.9%)
+  p3 (+mt,hot,tempo,minsd)     logloss 0.6827 | po verovatnoći: top4 67.6% (n=108, kv 1.74, povr +18.0%) | top8 69.1% (n=194, kv 1.76, povr +21.6%) | top15 66.2% (n=370, kv 1.79, povr +18.3%)
+                               po vrednosti:   top8 53.1% (n=194, kv 2.10, povr +11.0%) | top15 57.8% (n=370, kv 2.06, povr +18.3%) | top30 55.3% (n=739, kv 2.02, povr +10.7%)
+  p4 (+rest)                   logloss 0.6830 | po verovatnoći: top4 66.7% (n=108, kv 1.74, povr +16.2%) | top8 69.1% (n=194, kv 1.76, povr +21.8%) | top15 65.4% (n=370, kv 1.79, povr +16.8%)
+                               po vrednosti:   top8 53.6% (n=194, kv 2.10, povr +12.1%) | top15 58.1% (n=370, kv 2.06, povr +18.6%) | top30 55.9% (n=739, kv 2.02, povr +11.8%)
+  p5 (+mt,tempo)               logloss 0.6823 | po verovatnoći: top4 66.7% (n=108, kv 1.73, povr +15.5%) | top8 67.5% (n=194, kv 1.76, povr +18.6%) | top15 65.1% (n=370, kv 1.79, povr +16.6%)
+                               po vrednosti:   top8 54.1% (n=194, kv 2.10, povr +13.1%) | top15 56.8% (n=370, kv 2.07, povr +16.3%) | top30 55.6% (n=739, kv 2.02, povr +11.5%)
+  težine p3 (sva kola): {'pu': 0.127, 'ms': 0.074, 'mm': -0.092, 'zl': -0.101, 'pmid': -0.049, 'mt': 0.071, 'hot': 0.013, 'tempo': -0.025, 'minsd': 0.009}
   strogo unapred (uči samo na ranijim kolima), kola 8+:
-    f2: logloss 0.6895 | po verovatnoći top4 63.9% (n= 72, kv 1.76, povr +13.1%) | top8 65.4% (n=130, kv 1.77, povr +15.6%) | po vrednosti top15 57.1% (n=247, kv 2.06, povr +16.5%)
-    f3: logloss 0.6910 | po verovatnoći top4 65.3% (n= 72, kv 1.77, povr +14.8%) | top8 62.3% (n=130, kv 1.78, povr +11.1%) | po vrednosti top15 56.7% (n=247, kv 2.05, povr +15.2%)
-  po stavci (p3, po verovatnoći, top8): {'P': '65.9% (n= 44, kv 1.90, povr +25.9%)', 'S': '69.2% (n= 65, kv 1.70, povr +17.7%)', 'A': '72.2% (n= 79, kv 1.74, povr +25.8%)'}
-  po kolu (p3, po verovatnoći, top4): {4: '100.0', 5: '62.5%', 6: '62.5%', 7: '75.0%', 8: '87.5%', 9: '75.0%', 10: '30.0%', 11: '58.3%', 12: '66.7%', 13: '87.5%', 14: '62.5%', 15: '75.0%', 16: '75.0%'}
+    f2: logloss 0.6896 | po verovatnoći top4 63.2% (n= 76, kv 1.77, povr +12.0%) | top8 64.7% (n=136, kv 1.77, povr +14.5%) | po vrednosti top15 55.6% (n=259, kv 2.06, povr +13.4%)
+    f3: logloss 0.6913 | po verovatnoći top4 65.8% (n= 76, kv 1.77, povr +15.9%) | top8 62.5% (n=136, kv 1.78, povr +11.6%) | po vrednosti top15 55.6% (n=259, kv 2.05, povr +13.0%)
+  po stavci (p3, po verovatnoći, top8): {'P': '66.7% (n= 45, kv 1.90, povr +27.5%)', 'S': '67.7% (n= 65, kv 1.69, povr +14.9%)', 'A': '71.4% (n= 84, kv 1.73, povr +23.7%)'}
+  po kolu (p3, po verovatnoći, top4): {4: '100.0', 5: '62.5%', 6: '50.0%', 7: '75.0%', 8: '87.5%', 9: '75.0%', 10: '30.0%', 11: '58.3%', 12: '50.0%', 13: '87.5%', 14: '62.5%', 15: '75.0%', 16: '75.0%'}
 
 === 4. Kretanje granice u toku dana (Admiral, prvi → poslednji snimak) ===
-  granica podignuta  n  58 ispod (na poslednjoj granici) 58.6%, spoj očekuje 53.3%
+  granica podignuta  n  58 ispod (na poslednjoj granici) 58.6%, spoj očekuje 53.2%
   granica ista       n2301 ispod (na poslednjoj granici) 53.6%, spoj očekuje 53.9%
-  granica spuštena   n  50 ispod (na poslednjoj granici) 60.0%, spoj očekuje 53.2%
+  granica spuštena   n  50 ispod (na poslednjoj granici) 60.0%, spoj očekuje 53.3%
   ista granica, kvota na ispod pala (tržište ide ka ispod) n  80 ispod 53.8%, spoj očekuje 56.6%
   ista granica, bez promene                                n2169 ispod 53.7%, spoj očekuje 53.8%
-  ista granica, kvota na preko pala (tržište ide ka preko) n  52 ispod 50.0%, spoj očekuje 52.5%
+  ista granica, kvota na preko pala (tržište ide ka preko) n  52 ispod 50.0%, spoj očekuje 52.3%
 
 === 5. PREKO ===
-  sve Admiral granice preko, kvota ≥1,60: 44.6% (n=3327, kv 1.91, povr -15.3%)
-  spoj p3: verovatnoća preko   top1 44.4% (n= 27, kv 1.81, povr -21.1%) | top2 48.1% (n= 54, kv 1.80, povr -14.2%) | top4 52.9% (n=104, kv 1.83, povr -4.1%) | top8 52.7% (n=188, kv 1.84, povr -3.6%)
-  spoj p3: vrednost            top1 51.9% (n= 27, kv 1.99, povr +3.1%) | top2 46.3% (n= 54, kv 1.99, povr -8.2%) | top4 48.1% (n=104, kv 1.98, povr -4.9%) | top8 50.0% (n=188, kv 1.97, povr -1.7%)
-  procene pm                   top1 70.4% (n= 27, kv 1.85, povr +27.7%) | top2 63.0% (n= 54, kv 1.83, povr +12.5%) | top4 52.9% (n=104, kv 1.82, povr -5.1%) | top8 50.5% (n=188, kv 1.84, povr -8.3%)
-  procene prednost pm−tr       top1 51.9% (n= 27, kv 1.98, povr -3.1%) | top2 48.1% (n= 54, kv 1.97, povr -8.2%) | top4 53.8% (n=104, kv 2.00, povr +6.5%) | top8 49.5% (n=188, kv 1.97, povr -3.6%)
-  minus-model obrnuto          top1 48.1% (n= 27, kv 1.94, povr -6.8%) | top2 50.0% (n= 54, kv 1.94, povr -2.8%) | top4 47.1% (n=104, kv 1.93, povr -8.9%) | top8 47.3% (n=188, kv 1.92, povr -9.7%)
-  samo poeni/asistencije, p3 verovatnoća: top2 53.7% (n= 54, kv 1.85, povr -1.3%) | top4 51.9% (n=104, kv 1.85, povr -4.1%)
-  izostanci ≥40, P/A, pm>tr, pm≥0,5 (pravilo od 12.11.) 63.5% (n= 85, kv 1.89, povr +19.8%) | kola 4-7 66.7% n6 | 8-10 75.0% n16 | 11 60.0% n5
-  isto + igrač u posl. 3 igrao ≥15 min u proseku       63.3% (n= 79, kv 1.89, povr +19.0%) | kola 4-7 66.7% n6 | 8-10 73.3% n15 | 11 50.0% n2
-  minuti u padu (mintrend ≤ −3)                        49.3% (n=144, kv 1.93, povr -5.3%) | kola 4-7 54.5% n11 | 8-10 45.2% n42 | 11 23.1% n13
-  hladan (hot ≤ −0,5)                                  47.1% (n=427, kv 1.91, povr -10.3%) | kola 4-7 49.5% n91 | 8-10 50.4% n115 | 11 45.2% n42
-  granica ispod proseka (zline ≤ −0,3)                 41.9% (n=484, kv 1.84, povr -23.2%) | kola 4-7 39.5% n248 | 8-10 42.0% n81 | 11 54.5% n22
-  zline ≤ −0,3 i izostanci ≥ 25                        44.8% (n=203, kv 1.84, povr -18.0%) | kola 4-7 43.6% n39 | 8-10 41.5% n41 | 11 57.1% n14
-  zline ≤ −0,3 i pm ≥ 0,5                              49.0% (n=204, kv 1.82, povr -11.1%) | kola 4-7 46.8% n94 | 8-10 51.4% n35 | 11 62.5% n8
-  spoj p3 preko ≥ 0,55                                 54.2% (n=142, kv 1.84, povr -0.7%) | kola 4-7 73.9% n23 | 8-10 66.7% n27 | 11 30.8% n13
-  spoj p3 preko ≥ 0,58                                 43.8% (n= 48, kv 1.84, povr -19.8%) | kola 4-7 57.1% n7 | 8-10 62.5% n8 | 11 28.6% n7
-  spoj p3 preko ≥ 0,55 i P/A                           54.5% (n=123, kv 1.86, povr +0.8%) | kola 4-7 76.2% n21 | 8-10 63.6% n22 | 11 36.4% n11
+  sve Admiral granice preko, kvota ≥1,60: 44.6% (n=3398, kv 1.91, povr -15.3%)
+  spoj p3: verovatnoća preko   top1 50.0% (n= 28, kv 1.80, povr -11.1%) | top2 48.2% (n= 56, kv 1.79, povr -15.0%) | top4 50.9% (n=108, kv 1.82, povr -8.1%) | top8 52.1% (n=194, kv 1.83, povr -5.4%)
+  spoj p3: vrednost            top1 42.9% (n= 28, kv 2.01, povr -14.3%) | top2 48.2% (n= 56, kv 1.99, povr -4.3%) | top4 47.2% (n=108, kv 1.98, povr -6.8%) | top8 49.0% (n=194, kv 1.97, povr -3.9%)
+  procene pm                   top1 67.9% (n= 28, kv 1.84, povr +23.2%) | top2 62.5% (n= 56, kv 1.82, povr +11.3%) | top4 52.8% (n=108, kv 1.82, povr -5.4%) | top8 50.5% (n=194, kv 1.83, povr -8.6%)
+  procene prednost pm−tr       top1 50.0% (n= 28, kv 1.99, povr -6.6%) | top2 46.4% (n= 56, kv 1.97, povr -11.5%) | top4 53.7% (n=108, kv 1.99, povr +5.7%) | top8 49.5% (n=194, kv 1.97, povr -3.6%)
+  minus-model obrnuto          top1 46.4% (n= 28, kv 1.95, povr -10.1%) | top2 48.2% (n= 56, kv 1.94, povr -6.3%) | top4 45.4% (n=108, kv 1.93, povr -12.3%) | top8 46.9% (n=194, kv 1.92, povr -10.6%)
+  samo poeni/asistencije, p3 verovatnoća: top2 51.8% (n= 56, kv 1.85, povr -4.8%) | top4 53.7% (n=108, kv 1.84, povr -1.2%)
+  izostanci ≥40, P/A, pm>tr, pm≥0,5 (pravilo od 12.11.) 63.2% (n= 87, kv 1.89, povr +19.2%) | kola 4-7 66.7% n6 | 8-10 75.0% n16 | 11 60.0% n5
+  isto + igrač u posl. 3 igrao ≥15 min u proseku       63.0% (n= 81, kv 1.89, povr +18.4%) | kola 4-7 66.7% n6 | 8-10 73.3% n15 | 11 50.0% n2
+  minuti u padu (mintrend ≤ −3)                        50.0% (n=154, kv 1.93, povr -4.1%) | kola 4-7 54.5% n11 | 8-10 45.2% n42 | 11 23.1% n13
+  hladan (hot ≤ −0,5)                                  46.9% (n=441, kv 1.91, povr -10.6%) | kola 4-7 49.5% n91 | 8-10 50.4% n115 | 11 45.2% n42
+  granica ispod proseka (zline ≤ −0,3)                 42.0% (n=491, kv 1.84, povr -23.2%) | kola 4-7 39.5% n248 | 8-10 42.0% n81 | 11 54.5% n22
+  zline ≤ −0,3 i izostanci ≥ 25                        44.8% (n=210, kv 1.84, povr -18.2%) | kola 4-7 43.6% n39 | 8-10 41.5% n41 | 11 57.1% n14
+  zline ≤ −0,3 i pm ≥ 0,5                              49.3% (n=207, kv 1.82, povr -10.8%) | kola 4-7 46.8% n94 | 8-10 51.4% n35 | 11 62.5% n8
+  spoj p3 preko ≥ 0,55                                 51.6% (n=128, kv 1.83, povr -6.2%) | kola 4-7 70.6% n17 | 8-10 68.0% n25 | 11 27.3% n11
+  spoj p3 preko ≥ 0,58                                 47.2% (n= 36, kv 1.83, povr -14.2%) | kola 4-7 50.0% n4 | 8-10 100.0 n5 | 11  0.0% n5
+  spoj p3 preko ≥ 0,55 i P/A                           50.9% (n=110, kv 1.85, povr -6.1%) | kola 4-7 68.8% n16 | 8-10 65.0% n20 | 11 30.0% n10
   granica spuštena u toku dana                         36.2% (n= 47, kv 1.87, povr -32.6%) | kola 4-7 n=0 n0 | 8-10 25.0% n12 | 11 33.3% n12
   granica podignuta u toku dana                        41.4% (n= 58, kv 1.95, povr -20.6%) | kola 4-7 n=0 n0 | 8-10 51.9% n27 | 11 23.5% n17
 
 === 6. Kako bi izgledao sajt: 4 ISPOD po verovatnoći (p3) + PLUS ===
-  ispod:  69.2% (n=104, kv 1.75, povr +21.1%) | dana sa bar 3 od 4: 16 od 27 | dana sa 2: 6 | dana sa ≤1: 5
+  ispod:  67.6% (n=108, kv 1.74, povr +18.0%) | dana sa bar 3 od 4: 16 od 28 | dana sa 2: 6 | dana sa ≤1: 6
 
 === 7. Dodatne provere ===
-  ISPOD P: top15/dan 56.2% (n=112, kv 1.90, povr +7.7%) [prva pol. 52.0%, druga 59.7%] | top40/dan 62.2% (n=429, kv 1.91, povr +18.8%) | sve 53.6% (n=1812, kv 1.92, povr +2.8%)
-  ISPOD S: top15/dan 70.7% (n=116, kv 1.72, povr +22.0%) [prva pol. 71.9%, druga 69.5%] | top40/dan 63.3% (n=264, kv 1.77, povr +11.8%) | sve 53.7% (n=981, kv 1.97, povr +5.0%)
-  ISPOD A: top15/dan 69.2% (n=130, kv 1.77, povr +22.7%) [prva pol. 78.7%, druga 60.9%] | top40/dan 63.1% (n=244, kv 1.79, povr +12.6%) | sve 55.5% (n=712, kv 1.94, povr +6.0%)
-  ISPOD top4 bez skokova                73.1% (n=104, kv 1.81, povr +32.3%) | top8 68.1% (n=188, kv 1.82, povr +24.1%)
-  ISPOD top4 skokovi samo ako p3 ≥ 0,66 67.3% (n=104, kv 1.77, povr +18.8%) | top8 66.5% (n=188, kv 1.80, povr +19.3%)
-  PREKO p2 sve stavke top1 66.7% [83.3% / 53.3%] | top2 61.1% (n= 54, kv 1.80, povr +9.2%) [75.0% / 50.0%] | top3 60.8% (n= 79,
-  PREKO p2 P/A        top1 63.0% [75.0% / 53.3%] | top2 59.3% (n= 54, kv 1.84, povr +8.3%) [70.8% / 50.0%] | top3 63.3% (n= 79,
-  PREKO p3 sve stavke top1 44.4% [50.0% / 40.0%] | top2 48.1% (n= 54, kv 1.80, povr -14.2%) [62.5% / 36.7%] | top3 50.6% (n= 79,
-  PREKO p3 P/A        top1 48.1% [58.3% / 40.0%] | top2 53.7% (n= 54, kv 1.85, povr -1.3%) [62.5% / 46.7%] | top3 50.6% (n= 79,
-  PREKO strogo unapred f2 kola 8+: P/A top1 63.2% (n= 19, kv 1.84, povr +16.4%) | top2 60.5% (n= 38, kv 1.86, povr +12.5%) | prag ≥0,55 P/A 50.7% (n=223, kv 1.88, povr -5.2%)
-  PREKO strogo unapred f3 kola 8+: P/A top1 63.2% (n= 19, kv 1.85, povr +16.4%) | top2 47.4% (n= 38, kv 1.87, povr -12.4%) | prag ≥0,55 P/A 50.2% (n=273, kv 1.88, povr -5.8%)
-  PREKO P/A top2 uz prag 0.52: 52.8% (n= 53, kv 1.85, povr -3.1%) dana 27
-  PREKO P/A top2 uz prag 0.55: 55.6% (n= 45, kv 1.85, povr +1.6%) dana 25
-  PREKO P/A top2 uz prag 0.58: 42.9% (n= 28, kv 1.86, povr -20.5%) dana 18
-  PREKO P/A top2 uz prag 0.6: 63.6% (n= 11, kv 1.86, povr +19.1%) dana 10
-  šta gura PREKO (prosek osobina, top2 P/A prema svima): {'pu': (0.08, 0.36), 'ms': (-0.04, 0.29), 'mm': (2.06, 1.53), 'zl': (0.31, 0.01), 'mt': (-2.16, 0.53), 'hot': (-0.15, 0.06)}
+  ISPOD P: top15/dan 57.3% (n=117, kv 1.90, povr +9.5%) [prva pol. 53.1%, druga 60.3%] | top40/dan 60.9% (n=448, kv 1.91, povr +16.3%) | sve 53.6% (n=1854, kv 1.92, povr +2.7%)
+  ISPOD S: top15/dan 70.5% (n=122, kv 1.71, povr +21.4%) [prva pol. 71.2%, druga 69.8%] | top40/dan 63.0% (n=270, kv 1.76, povr +10.8%) | sve 53.4% (n=1002, kv 1.97, povr +4.3%)
+  ISPOD A: top15/dan 70.2% (n=131, kv 1.76, povr +23.3%) [prva pol. 80.0%, druga 62.0%] | top40/dan 63.3% (n=248, kv 1.78, povr +12.7%) | sve 55.7% (n=724, kv 1.94, povr +6.3%)
+  ISPOD top4 bez skokova                72.2% (n=108, kv 1.80, povr +30.2%) | top8 67.5% (n=194, kv 1.81, povr +22.2%)
+  ISPOD top4 skokovi samo ako p3 ≥ 0,66 66.7% (n=108, kv 1.77, povr +18.3%) | top8 65.5% (n=194, kv 1.79, povr +17.3%)
+  PREKO p2 sve stavke top1 64.3% [75.0% / 56.2%] | top2 57.1% (n= 56, kv 1.80, povr +2.1%) [66.7% / 50.0%] | top3 61.0% (n= 82,
+  PREKO p2 P/A        top1 57.1% [66.7% / 50.0%] | top2 57.1% (n= 56, kv 1.84, povr +4.8%) [66.7% / 50.0%] | top3 61.0% (n= 82,
+  PREKO p3 sve stavke top1 50.0% [58.3% / 43.8%] | top2 48.2% (n= 56, kv 1.79, povr -15.0%) [62.5% / 37.5%] | top3 48.8% (n= 82,
+  PREKO p3 P/A        top1 46.4% [58.3% / 37.5%] | top2 51.8% (n= 56, kv 1.85, povr -4.8%) [62.5% / 43.8%] | top3 48.8% (n= 82,
+  PREKO strogo unapred f2 kola 8+: P/A top1 60.0% (n= 20, kv 1.84, povr +10.6%) | top2 60.0% (n= 40, kv 1.86, povr +11.4%) | prag ≥0,55 P/A 50.7% (n=225, kv 1.88, povr -5.3%)
+  PREKO strogo unapred f3 kola 8+: P/A top1 60.0% (n= 20, kv 1.85, povr +10.6%) | top2 47.5% (n= 40, kv 1.86, povr -12.2%) | prag ≥0,55 P/A 50.2% (n=275, kv 1.88, povr -5.8%)
+  PREKO P/A top2 uz prag 0.52: 50.9% (n= 55, kv 1.85, povr -6.5%) dana 28
+  PREKO P/A top2 uz prag 0.55: 53.3% (n= 45, kv 1.85, povr -2.4%) dana 25
+  PREKO P/A top2 uz prag 0.58: 47.8% (n= 23, kv 1.85, povr -11.1%) dana 15
+  PREKO P/A top2 uz prag 0.6: 55.6% (n=  9, kv 1.86, povr +3.9%) dana 9
+  šta gura PREKO (prosek osobina, top2 P/A prema svima): {'pu': (0.07, 0.36), 'ms': (-0.04, 0.29), 'mm': (2.04, 1.54), 'zl': (0.32, 0.01), 'mt': (-2.09, 0.53), 'hot': (-0.12, 0.06)}
   Kretanje, sve četiri kladionice (ishod prema poslednjoj granici):
-    granica podignuta                  n 120 preko 48.3% (povr preko -8.7%, povr ispod -4.5%) | bez Admirala n  62 preko 54.8% (p
+    granica podignuta                  n 120 preko 48.3% (povr preko -8.6%, povr ispod -4.5%) | bez Admirala n  62 preko 54.8% (p
     granica spuštena                   n 108 preko 45.4% (povr preko -17.8%, povr ispod +6.5%) | bez Admirala n  57 preko 49.1% (p
     ista, tržište ka preko (≥1,5 pp)   n  83 preko 47.0% (povr preko -19.9%, povr ispod +3.9%) | bez Admirala n  30 preko 43.3% (p
     ista, tržište ka preko (≥3 pp)     n  41 preko 41.5% (povr preko -32.9%, povr ispod +11.4%) | bez Admirala n  21 preko 42.9% (p
     ista, tržište ka ispod (≥1,5 pp)   n 106 preko 43.4% (povr preko -12.9%, povr ispod +1.3%) | bez Admirala n  26 preko 34.6% (p
     ista, bez promene                  n4300 preko 46.0% (povr preko -14.8%, povr ispod +2.6%) | bez Admirala n2118 preko 45.7% (p
-  12.11. po novom izboru: ISPOD [('andres feliz', 'A', 5.5, 1.85, 0.69, 'pao'), ('jonas valanciunas', 'A', 1.5, 1.95, 0.66, 'pao'), ('jimmy clark', 'S', 2.5, 1.6, 0.66, 'pao'), ('jason burnell', 'S', 3.5, 1.7, 0.65, 'prošao')]
-  12.11. PREKO P/A [('nick weiler babb', 'P', 3.5, 1.8, 0.6, 'pao'), ('daniel theis', 'P', 7.5, 1.83, 0.58, 'prošao')]
-  11.11. ISPOD [('jared rhoden', 'A', 2.5, 0.68, 'prošao'), ('alize johnson', 'S', 4.5, 0.65, 'prošao'), ('kenneth faried', 'S', 8.5, 0.62, 'prošao'), ('aj lawson', 'P', 11.5, 0.61, 'prošao')] PREKO [('antonio reeves', 'P', 8.5, 0.56, 'pao'), ('chris duarte', 'P', 8.5, 0.53, 'prošao')]
+  12.11. po novom izboru: ISPOD [('andres feliz', 'A', 5.5, 1.85, 0.68, 'pao'), ('jonas valanciunas', 'A', 1.5, 1.95, 0.66, 'pao'), ('jimmy clark', 'S', 2.5, 1.6, 0.65, 'pao'), ('jason burnell', 'S', 3.5, 1.7, 0.65, 'prošao')]
+  12.11. PREKO P/A [('nick weiler babb', 'P', 3.5, 1.8, 0.6, 'pao'), ('daniel theis', 'P', 7.5, 1.83, 0.57, 'prošao')]
+  11.11. ISPOD [('jared rhoden', 'A', 2.5, 0.67, 'prošao'), ('alize johnson', 'S', 4.5, 0.64, 'prošao'), ('kenneth faried', 'S', 8.5, 0.62, 'prošao'), ('aj lawson', 'P', 11.5, 0.6, 'prošao')] PREKO [('antonio reeves', 'P', 8.5, 0.55, 'pao'), ('alessandro pajola', 'A', 4.5, 0.53, 'pao')]
 
 === 8. Pravila za sajt (p3) ===
-  ISPOD top4, skokovi ≤1                   71.2% (n=104, kv 1.77, povr +26.0%) | prosečna procena 65.7% | dana ≥75%: 19, 50%: 4, <50%: 4
-  ISPOD top4, skokovi ≤1, msig≥0,35        73.1% (n=104, kv 1.79, povr +31.2%) | prosečna procena 65.1% | dana ≥75%: 19, 50%: 5, <50%: 3
-  ISPOD top4, skokovi ≤1, forma5 ≥ 0,5     65.4% (n=104, kv 1.76, povr +14.7%) | prosečna procena 64.4% | dana ≥75%: 16, 50%: 6, <50%: 5
-  ISPOD top4, skokovi ≤1, kvota ≥1,70      66.3% (n=104, kv 1.85, povr +23.1%) | prosečna procena 64.5% | dana ≥75%: 17, 50%: 4, <50%: 6
-  ISPOD top5, skokovi ≤1                   70.3% (n=128, kv 1.78, povr +25.1%) | prosečna procena 65.1% | dana ≥75%: 16, 50%: 0, <50%: 6
-  ISPOD top6, skokovi ≤2                   70.4% (n=152, kv 1.77, povr +24.5%) | prosečna procena 64.9% | dana ≥75%: 13, 50%: 5, <50%: 4
-  ISPOD top4, skokovi ≤1, izostanci <35    72.8% (n= 92, kv 1.78, povr +29.2%) | prosečna procena 65.6% | dana ≥75%: 18, 50%: 3, <50%: 4
-  ISPOD top4 po p2, skokovi ≤1             70.2% (n=104, kv 1.77, povr +24.3%) | prosečna procena 65.0% | dana ≥75%: 19, 50%: 2, <50%: 6
-  kalibracija ISPOD p3 0.5-0.55: n1013 stvarno 50.4%
-  kalibracija ISPOD p3 0.55-0.6: n 992 stvarno 57.8%
-  kalibracija ISPOD p3 0.6-0.65: n 487 stvarno 62.0%
-  kalibracija ISPOD p3 0.65-0.7: n 100 stvarno 71.0%
-  kalibracija ISPOD p3 0.7-1: n   5 stvarno 40.0%
-  kalibracija PREKO p3 0.5-0.55: n 540 stvarno 49.6% | P/A 49.8% n430
-  kalibracija PREKO p3 0.55-0.6: n 127 stvarno 53.5% | P/A 53.6% n112
-  kalibracija PREKO p3 0.6-0.65: n  15 stvarno 60.0% | P/A 63.6% n11
+  ISPOD top4, skokovi ≤1                   69.4% (n=108, kv 1.77, povr +23.5%) | prosečna procena 65.1% | dana ≥75%: 19, 50%: 4, <50%: 5
+  ISPOD top4, skokovi ≤1, msig≥0,35        71.3% (n=108, kv 1.79, povr +27.9%) | prosečna procena 64.7% | dana ≥75%: 19, 50%: 5, <50%: 4
+  ISPOD top4, skokovi ≤1, forma5 ≥ 0,5     63.9% (n=108, kv 1.76, povr +11.4%) | prosečna procena 64.0% | dana ≥75%: 16, 50%: 6, <50%: 6
+  ISPOD top4, skokovi ≤1, kvota ≥1,70      64.8% (n=108, kv 1.85, povr +20.1%) | prosečna procena 64.0% | dana ≥75%: 16, 50%: 6, <50%: 6
+  ISPOD top5, skokovi ≤1                   67.7% (n=133, kv 1.78, povr +20.6%) | prosečna procena 64.6% | dana ≥75%: 16, 50%: 0, <50%: 7
+  ISPOD top6, skokovi ≤2                   68.4% (n=158, kv 1.76, povr +20.8%) | prosečna procena 64.4% | dana ≥75%: 13, 50%: 5, <50%: 5
+  ISPOD top4, skokovi ≤1, izostanci <35    70.2% (n= 94, kv 1.78, povr +24.9%) | prosečna procena 65.1% | dana ≥75%: 17, 50%: 4, <50%: 5
+  ISPOD top4 po p2, skokovi ≤1             68.5% (n=108, kv 1.77, povr +21.2%) | prosečna procena 64.6% | dana ≥75%: 17, 50%: 6, <50%: 5
+  kalibracija ISPOD p3 0.5-0.55: n1055 stvarno 50.0%
+  kalibracija ISPOD p3 0.55-0.6: n1054 stvarno 57.9%
+  kalibracija ISPOD p3 0.6-0.65: n 465 stvarno 61.5%
+  kalibracija ISPOD p3 0.65-0.7: n  91 stvarno 74.7%
+  kalibracija ISPOD p3 0.7-1: n   3 stvarno 0.0%
+  kalibracija PREKO p3 0.5-0.55: n 553 stvarno 49.4% | P/A 49.2% n435
+  kalibracija PREKO p3 0.55-0.6: n 115 stvarno 51.3% | P/A 50.5% n101
+  kalibracija PREKO p3 0.6-0.65: n  13 stvarno 53.8% | P/A 55.6% n9
   kalibracija PREKO p3 0.65-1: n   0 stvarno 0.0% | P/A 0.0% n0
-  PREKO P/A top1                       48.1% (n= 27, kv 1.85, povr -12.1%) | prosečna procena 59.1% | dana ≥75%: 13, 50%: 0, <50%: 14
-  PREKO P/A top2, jedan po timu        51.9% (n= 54, kv 1.86, povr -4.1%) | prosečna procena 57.7% | dana ≥75%: 7, 50%: 14, <50%: 6
-  PREKO P/A top2, prag 0,58            44.4% (n= 27, kv 1.86, povr -17.5%) | prosečna procena 60.1% | dana ≥75%: 7, 50%: 4, <50%: 7
-  PREKO P/A top2, pm ≥ 0,45            60.4% (n= 53, kv 1.85, povr +11.3%) | prosečna procena 56.9% | dana ≥75%: 10, 50%: 13, <50%: 4
-  PREKO P/A top2, izostanci ≥ 25       54.0% (n= 50, kv 1.86, povr -0.3%) | prosečna procena 57.3% | dana ≥75%: 9, 50%: 11, <50%: 6
-  PREKO P/A top2, minuti posl.3 ≥ 15   57.4% (n= 54, kv 1.85, povr +5.3%) | prosečna procena 56.5% | dana ≥75%: 7, 50%: 17, <50%: 3
-  PREKO P/A top2, kvota ≥ 1,70         50.0% (n= 54, kv 1.87, povr -7.1%) | prosečna procena 57.6% | dana ≥75%: 6, 50%: 15, <50%: 6
-  PREKO P/A top3                       55.7% (n= 79, kv 1.86, povr +3.1%) | prosečna procena 56.9% | dana ≥75%: 6, 50%: 0, <50%: 13
-  SAJT ukupno (4 ispod + 2 preko): 102/158 = 64.6% | po danu: ['1/6', '2/4', '3/6', '3/6', '3/6', '3/6', '3/6', '3/6', '3/6', '3/6', '4/4', '4/6', '4/6', '4/6', '4/6', '4/6', '4/6', '4/6', '4/6', '4/6', '4/6', '5/6', '5/6', '5/6', '5/6', '5/6', '6/6']
+  PREKO P/A top1                       46.4% (n= 28, kv 1.85, povr -15.0%) | prosečna procena 58.6% | dana ≥75%: 13, 50%: 0, <50%: 15
+  PREKO P/A top2, jedan po timu        51.8% (n= 56, kv 1.86, povr -4.0%) | prosečna procena 57.2% | dana ≥75%: 6, 50%: 17, <50%: 5
+  PREKO P/A top2, prag 0,58            47.8% (n= 23, kv 1.86, povr -11.1%) | prosečna procena 59.9% | dana ≥75%: 7, 50%: 3, <50%: 5
+  PREKO P/A top2, pm ≥ 0,45            58.2% (n= 55, kv 1.85, povr +7.1%) | prosečna procena 56.5% | dana ≥75%: 9, 50%: 15, <50%: 4
+  PREKO P/A top2, izostanci ≥ 25       55.8% (n= 52, kv 1.87, povr +3.3%) | prosečna procena 56.9% | dana ≥75%: 9, 50%: 13, <50%: 5
+  PREKO P/A top2, minuti posl.3 ≥ 15   58.9% (n= 56, kv 1.85, povr +7.9%) | prosečna procena 56.2% | dana ≥75%: 8, 50%: 17, <50%: 3
+  PREKO P/A top2, kvota ≥ 1,70         51.8% (n= 56, kv 1.87, povr -3.5%) | prosečna procena 57.2% | dana ≥75%: 6, 50%: 17, <50%: 5
+  PREKO P/A top3                       56.1% (n= 82, kv 1.86, povr +3.6%) | prosečna procena 56.5% | dana ≥75%: 6, 50%: 0, <50%: 13
+  SAJT ukupno (4 ispod + 2 preko): 104/164 = 63.4% | po danu: ['1/6', '2/4', '2/6', '2/6', '3/6', '3/6', '3/6', '3/6', '3/6', '3/6', '4/4', '4/6', '4/6', '4/6', '4/6', '4/6', '4/6', '4/6', '4/6', '4/6', '4/6', '4/6', '5/6', '5/6', '5/6', '5/6', '5/6', '6/6']
 
 === 9. Konačno pravilo za sajt ===
-  ISPOD (top4 po verovatnoći, msig≥0,35, izostanci<35, skokovi ≤1): 71.7% (n= 92, kv 1.80, povr +28.6%) | dana ≥75%: 16, 50%: 6, <50%: 3 | po polovinama 87.0% 56.5% | po stavci {'P': '64.5% (n= 31,', 'S': '58.8% (n= 17,', 'A': '81.8% (n= 44,'}
-  isto, strogo unapred kola 8+: f2 60.0% (n= 60, kv 1.81, povr +9.1%) | f3 61.7% (n= 60, kv 1.82, povr +12.0%)
-  PREKO (P/A, najbolji po danu uz ≥0,55; drugi samo uz ≥0,65): 52.0% (n= 25, kv 1.85, povr -5.0%) | prvi 52.0% (n= 25, | drugi n=0
-  SAJT ukupno: 79/117 = 67.5% | dana iznad 50%: 20 od 27, tačno 50%: 0, ispod: 7
-  staro pravilo sajta (procene prednost, msig≥0,35, pm ispod ≥0,54), top4: 55.8% (n=104, kv 1.98, povr +10.1%) | PREKO po prednosti procena top1 51.9% (n= 27, kv 1.98, povr -3.1%)
+  ISPOD (top4 po verovatnoći, msig≥0,35, izostanci<35, skokovi ≤1): 69.1% (n= 94, kv 1.80, povr +24.1%) | dana ≥75%: 15, 50%: 7, <50%: 4 | po polovinama 84.8% 54.2% | po stavci {'P': '61.8% (n= 34,', 'S': '52.9% (n= 17,', 'A': '81.4% (n= 43,'}
+  isto, strogo unapred kola 8+: f2 58.1% (n= 62, kv 1.81, povr +5.6%) | f3 59.7% (n= 62, kv 1.82, povr +8.4%)
+  PREKO (P/A, najbolji po danu uz ≥0,55; drugi samo uz ≥0,65): 44.0% (n= 25, kv 1.84, povr -20.2%) | prvi 44.0% (n= 25, | drugi n=0
+  SAJT ukupno: 76/119 = 63.9% | dana iznad 50%: 19 od 28, tačno 50%: 1, ispod: 8
+  staro pravilo sajta (procene prednost, msig≥0,35, pm ispod ≥0,54), top4: 55.6% (n=108, kv 1.98, povr +9.7%) | PREKO po prednosti procena top1 50.0% (n= 28, kv 1.99, povr -6.6%)

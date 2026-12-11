@@ -1,0 +1,31 @@
+UTAKMICE (ukupno poena):
+  158 VIRTUS BOLOGNA – MACCABI RAPYD TEL AVIV: 187
+  159 PARTIZAN MOZZART BET B – FC BARCELONA: 159
+  160 PANATHINAIKOS AKTOR AT – OLYMPIACOS PIRAEUS: 159
+
+CELA PONUDA (ispod)
+sve                                        n= 76  prošlo 50.0%  očekivano 49.2%
+  P                                        n= 41  prošlo 51.2%  očekivano 49.8%
+  A                                        n= 13  prošlo 69.2%  očekivano 50.0%
+  S                                        n= 22  prošlo 36.4%  očekivano 47.5%
+  kvota ispod >= 1.65                      n= 70  prošlo 47.1%  očekivano 48.4%
+  tržište 0.00-0.50                        n= 38  prošlo 47.4%  očekivano 45.6%
+  tržište 0.50-0.53                        n= 23  prošlo 34.8%  očekivano 50.8%
+  tržište 0.53-0.56                        n=  9  prošlo 77.8%  očekivano 53.7%
+  tržište 0.56-1.00                        n=  6  prošlo 83.3%  očekivano 58.6%
+
+NAŠ BAZEN
+izbor (sel_sve_c, svi)                     n= 73  prošlo 49.3%  očekivano 48.8%
+sloj A (P/A, procena >= 0.545)             n= 30  prošlo 56.7%  očekivano 57.1%
+sloj B (P/A, 0.53-0.545)                   n=  7  prošlo 28.6%  očekivano 53.8%
+sloj S (skokovi, tržište >= 0.53)          nema
+stavke u planu (različite)                 n= 30  prošlo 56.7%
+plan, po mestima na tiketima               n=232  prošlo 56.5%
+samo tržište: top 31 P/A po tržištu        n= 31  prošlo 51.6%  očekivano 51.3%
+
+PO UTAKMICI (cela ponuda / sloj A):
+  158 ukupno 187 | ponuda 16/29 (55%) | sloj A 6/12 (50%)
+  159 ukupno 159 | ponuda 13/29 (45%) | sloj A 5/11 (45%)
+  160 ukupno 159 | ponuda 9/18 (50%) | sloj A 6/7 (86%)
+
+SAJT (2026-12-11):

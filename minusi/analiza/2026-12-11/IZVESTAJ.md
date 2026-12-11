@@ -27,3 +27,16 @@ Zaključak: veza postoji, ali je vrlo mala; na verovatnoću čistog tiketa skoro
 | najboljih 35% dana | 54,3% | 54,9% | 54,8% | 56,8% |
 Procena izbora ista u svim varijantama; razlike su u granicama šuma (±2,6 p.p.), rasipanje po danima se ne smanjuje dosledno.
 Odluka (po pravilu „menjamo samo ako se pokaže”): bez promene.
+
+## Veče 11.12. (`vece.py`, izlaz `vece_11dec.txt`)
+30 osmica × 100 (3.000), nijedan čist, nijedan sa jednim promašajem (sve 2+). Panatinaikos – Olimpijakos 83:76, Virtus – Makabi 100:87,
+Partizan – Barselona 83:76 (Balcerowski nije igrao -> 8 tiketa sa 7 parova).
+Cela ponuda ispod 38/76 (50%, očekivano 49%); sloj A 17/30 (56,7%, očekivano 57,1%); samo tržište top 31: 51,6%; sloj B 2/7.
+Panatinaikos 6/7, Virtus 6/12, Partizan – Barselona 5/11. Normalan dan za izbor, ali sa 57% po paru osmica je čista ~1 put u 90,
+pa 30 osmica daje ~0,33 čista; dan bez čistog tiketa je najčešći ishod (~72%).
+
+## Raspored po tiketima: loša sreća ili greška? (`raspored_test.py`)
+Isti ishodi stavki, iste višestrukosti, nasumičan raspored u osmice bez istog igrača na tiketu (300 puta):
+sep-okt: stvarno 5 čistih, nasumično u proseku 4,4 (P(<=) 0,71); nov-dec: stvarno 1, nasumično 1,8 (P(<=) 0,44).
+Raspored nije uzrok; nov-dec su sami ishodi stavki dali malo čistih (prolaz parova na osmicama 56,8%, sep-okt 58,6%).
+(Prva verzija bez pravila o istom igraču davala je 5,6 i bila je pristrasna: dupla pala stavka na tiketu „čuva“ druge tikete.)
