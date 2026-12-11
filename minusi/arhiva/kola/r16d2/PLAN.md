@@ -7,3 +7,7 @@
   31 stavka A, svaka na 7-8 od 30 (25%); skokova po tržištu >= 0,53 sa kvotom >= 1,65 nema. Kvote 130-160, očekivano čistih 0,33.
   Sa 3 utakmice 15% ponavljanja nije moguće bez slabijih stavki (0,53 -> 39 stavki, 21%, očekivano 0,31).
 - Fajlovi: minusi/planovi/plan_admiral_30_11dec.txt (100 din) i _50din.txt (50 din).
+- Odigrano: 30 osmica po 100 (3.000 svežeg novca), upis upis11.py. Povraćaj 300 od 10.12. Nikola potrošio van igre.
+- Dubai – Bešiktaš 103:82 (nije igran, kasna ponuda): Soccerbet glavne granice od 10:09 (dub_sb.json, model preko load/scrape/izbor
+  -> sel_dub.json): cela ponuda ispod 20/33 (61%, očekivano 49%), poeni 9/17, asistencije 3/7, skokovi 8/9; procena >= 0,545: 7/8.
+  Izveštaj o povredama za Dubai netačan (Bacon, Shengelia, Wright igrali).
