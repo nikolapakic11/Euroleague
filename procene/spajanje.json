@@ -1,13 +1,13 @@
 {
  "w": [
-  -0.0566,
+  0.0859,
   0.3,
   0.7,
   0.0,
   0.0
  ],
  "kal": {},
- "n_wf": 6175,
+ "n_wf": 9241,
  "w_kola_4_6": [
   -0.1912,
   0.3,
@@ -15,7 +15,7 @@
   0.0,
   0.0
  ],
- "n_granica": 6739,
+ "n_granica": 9805,
  "pravilo": {
   "kvota_min": 1.5,
   "prag_minus": 0.5,
@@ -36,46 +36,46 @@
  },
  "test": {
   "kola_7_9": {
-   "utakmica": 69,
-   "predloga": 1810,
+   "utakmica": 95,
+   "predloga": 2481,
    "ukupno": {
-    "n": 1810,
-    "prosao": 1009,
-    "dobit": 60.6,
-    "pp": 0.575
+    "n": 2481,
+    "prosao": 1373,
+    "dobit": 68.65,
+    "pp": 0.572
    },
    "po_strani": {
     "minus": {
-     "n": 1644,
-     "prosao": 909,
-     "dobit": 66.81,
-     "pp": 0.58
+     "n": 2247,
+     "prosao": 1234,
+     "dobit": 81.15,
+     "pp": 0.577
     },
     "plus": {
-     "n": 166,
-     "prosao": 100,
-     "dobit": -6.21,
-     "pp": 0.529
+     "n": 234,
+     "prosao": 139,
+     "dobit": -12.5,
+     "pp": 0.528
     }
    },
    "po_nivou": {
     "jak": {
-     "n": 256,
-     "prosao": 163,
-     "dobit": 18.62,
-     "pp": 0.647
+     "n": 318,
+     "prosao": 205,
+     "dobit": 27.08,
+     "pp": 0.646
     },
     "nagoveštaj": {
-     "n": 669,
-     "prosao": 356,
-     "dobit": 15.14,
+     "n": 975,
+     "prosao": 520,
+     "dobit": 22.16,
      "pp": 0.533
     },
     "solidan": {
-     "n": 885,
-     "prosao": 490,
-     "dobit": 26.84,
-     "pp": 0.586
+     "n": 1188,
+     "prosao": 648,
+     "dobit": 19.41,
+     "pp": 0.585
     }
    },
    "po_kolu": {
@@ -104,22 +104,40 @@
      "pp": 0.568
     },
     "11": {
-     "n": 264,
-     "prosao": 146,
-     "dobit": 8.02,
+     "n": 265,
+     "prosao": 147,
+     "dobit": 8.62,
      "pp": 0.574
     },
     "12": {
      "n": 250,
-     "prosao": 136,
-     "dobit": 0.64,
+     "prosao": 135,
+     "dobit": -1.2,
      "pp": 0.572
     },
     "13": {
      "n": 259,
-     "prosao": 149,
-     "dobit": 16.8,
+     "prosao": 148,
+     "dobit": 14.79,
      "pp": 0.573
+    },
+    "14": {
+     "n": 257,
+     "prosao": 147,
+     "dobit": 20.15,
+     "pp": 0.568
+    },
+    "15": {
+     "n": 260,
+     "prosao": 142,
+     "dobit": 4.53,
+     "pp": 0.561
+    },
+    "16": {
+     "n": 153,
+     "prosao": 76,
+     "dobit": -13.38,
+     "pp": 0.571
     }
    }
   },
@@ -188,8 +206,8 @@
    }
   },
   "opis": "koeficijenti spajanja iz kola 4–6; kola 7–9 su van podešavanja, kola 4–6 su u periodu podešavanja. Admiral i MaxBet, jedna kladionica po danu, samo glavne granice",
-  "ll_spojeno": 0.6813,
-  "ll_kvote": 0.6851,
-  "ll_model": 0.6948
+  "ll_spojeno": 0.6845,
+  "ll_kvote": 0.6873,
+  "ll_model": 0.697
  }
 }

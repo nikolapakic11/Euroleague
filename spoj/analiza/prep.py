@@ -1,5 +1,5 @@
 import json,sys,collections,math,statistics as st,glob,re,os
-R='/home/claude/Euroleague'; os.chdir(R); sys.path.insert(0,R+'/spoj')
+R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')); os.chdir(R); sys.path.insert(0,R+'/spoj')
 import signali
 S=signali.Signali(); B=S.B
 D=json.load(open('spoj/provera/skup.json'))

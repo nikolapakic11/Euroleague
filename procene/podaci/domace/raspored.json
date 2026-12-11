@@ -1,18 +1,6 @@
 {
  "ASV": [
   [
-   1796238000,
-   "FRANCE: French Cup",
-   "Hyeres-Toulon",
-   false
-  ],
-  [
-   1796571000,
-   "FRANCE: LNB",
-   "Strasbourg",
-   false
-  ],
-  [
    1797184800,
    "FRANCE: LNB",
    "Paris",
@@ -25,7 +13,7 @@
    true
   ],
   [
-   1798398000,
+   1798313400,
    "FRANCE: LNB",
    "Dijon",
    true
@@ -37,31 +25,31 @@
    false
   ],
   [
-   1799521200,
+   1799595000,
    "FRANCE: LNB",
    "Boulazac",
    false
   ],
   [
-   1800126000,
+   1800127800,
    "FRANCE: LNB",
    "Paris",
+   false
+  ],
+  [
+   1800732600,
+   "FRANCE: LNB",
+   "Strasbourg",
+   true
+  ],
+  [
+   1801418400,
+   "FRANCE: LNB",
+   "JL Bourg",
    false
   ]
  ],
  "BAR": [
-  [
-   1796554800,
-   "SPAIN: ACB",
-   "Basquet Girona",
-   false
-  ],
-  [
-   1796727600,
-   "SPAIN: ACB",
-   "Forca Lleida",
-   true
-  ],
   [
    1797184800,
    "SPAIN: ACB",
@@ -93,33 +81,33 @@
    false
   ],
   [
-   1799580600,
+   1799578800,
    "SPAIN: ACB",
    "MoraBanc Andorra",
    false
+  ],
+  [
+   1800208800,
+   "SPAIN: ACB",
+   "Unicaja",
+   true
+  ],
+  [
+   1800813600,
+   "SPAIN: ACB",
+   "Joventut Badalona",
+   true
   ]
  ],
  "BAS": [
   [
-   1796576400,
-   "SPAIN: ACB",
-   "Murcia",
-   true
-  ],
-  [
-   1796727600,
-   "SPAIN: ACB",
-   "Obradoiro CAB",
-   true
-  ],
-  [
-   1797177600,
+   1797161400,
    "SPAIN: ACB",
    "Leyma Coruna",
    false
   ],
   [
-   1797786000,
+   1797766200,
    "SPAIN: ACB",
    "MoraBanc Andorra",
    true
@@ -147,15 +135,21 @@
    "SPAIN: ACB",
    "Unicaja",
    true
+  ],
+  [
+   1800201600,
+   "SPAIN: ACB",
+   "Manresa",
+   false
+  ],
+  [
+   1800806400,
+   "SPAIN: ACB",
+   "Obradoiro CAB",
+   false
   ]
  ],
  "BES": [
-  [
-   1796659200,
-   "TURKEY: Super Lig",
-   "Bordo Bandirma",
-   false
-  ],
   [
    1797174000,
    "TURKEY: Super Lig",
@@ -169,51 +163,51 @@
    false
   ],
   [
-   1798214400,
+   1798297200,
    "TURKEY: Super Lig",
    "Korfez Basket",
    true
   ],
   [
-   1798819200,
+   1798970400,
    "TURKEY: Super Lig",
    "Petkim Spor",
    false
   ],
   [
-   1799424000,
+   1799497800,
    "TURKEY: Super Lig",
    "Tofas",
    true
   ],
   [
-   1800028800,
+   1800115200,
    "TURKEY: Super Lig",
    "Anadolu Efes",
    true
   ],
   [
-   1800633600,
+   1800720000,
    "TURKEY: Super Lig",
    "Trabzonspor",
    false
+  ],
+  [
+   1801324800,
+   "TURKEY: Super Lig",
+   "Turk Telekom",
+   true
   ]
  ],
  "DUB": [
   [
-   1796580000,
-   "EUROPE: AdmiralBet ABA League",
-   "Spartak Subotica",
-   false
-  ],
-  [
-   1797181200,
+   1797152400,
    "EUROPE: AdmiralBet ABA League",
    "Perspektiva Ilirija",
    true
   ],
   [
-   1797696000,
+   1797786000,
    "EUROPE: AdmiralBet ABA League",
    "Vienna Basket",
    false
@@ -227,7 +221,7 @@
   [
    1799082000,
    "EUROPE: AdmiralBet ABA League",
-   "Cluj-Napoca",
+   "Vienna Basket",
    true
   ],
   [
@@ -247,21 +241,15 @@
    "EUROPE: AdmiralBet ABA League",
    "Partizan Mozzart Bet",
    true
+  ],
+  [
+   1801414800,
+   "EUROPE: AdmiralBet ABA League",
+   "Zadar",
+   false
   ]
  ],
  "HTA": [
-  [
-   1796490900,
-   "ISRAEL: Super League",
-   "Nes Ziona",
-   false
-  ],
-  [
-   1796661000,
-   "ISRAEL: Super League",
-   "Ironi Eilat",
-   false
-  ],
   [
    1797095700,
    "ISRAEL: Super League",
@@ -297,15 +285,21 @@
    "ISRAEL: Super League",
    "Ironi Eilat",
    true
+  ],
+  [
+   1800810000,
+   "ISRAEL: Super League",
+   "Bnei Herzliya",
+   false
+  ],
+  [
+   1802019600,
+   "ISRAEL: Super League",
+   "Hapoel HaEmek",
+   true
   ]
  ],
  "IST": [
-  [
-   1796560200,
-   "TURKEY: Super Lig",
-   "Turk Telekom",
-   true
-  ],
   [
    1797096600,
    "TURKEY: Super Lig",
@@ -319,49 +313,43 @@
    true
   ],
   [
-   1798214400,
+   1798306200,
    "TURKEY: Super Lig",
    "Cayirova",
    false
   ],
   [
-   1798819200,
+   1798979400,
    "TURKEY: Super Lig",
    "Karsiyaka",
    true
   ],
   [
-   1799424000,
+   1799506800,
    "TURKEY: Super Lig",
    "Bursaspor",
    false
   ],
   [
-   1800028800,
+   1800115200,
    "TURKEY: Super Lig",
    "Besiktas",
    false
   ],
   [
-   1800633600,
+   1800720000,
    "TURKEY: Super Lig",
    "Bordo Bandirma",
    true
+  ],
+  [
+   1801324800,
+   "TURKEY: Super Lig",
+   "Denizli Basket",
+   false
   ]
  ],
  "MAD": [
-  [
-   1796556600,
-   "SPAIN: ACB",
-   "MoraBanc Andorra",
-   true
-  ],
-  [
-   1796745600,
-   "SPAIN: ACB",
-   "Leyma Coruna",
-   false
-  ],
   [
    1797105600,
    "SPAIN: ACB",
@@ -393,19 +381,25 @@
    false
   ],
   [
-   1799578800,
+   1799580600,
    "SPAIN: ACB",
    "Basquet Girona",
+   true
+  ],
+  [
+   1800124200,
+   "SPAIN: ACB",
+   "San Pablo Burgos",
+   false
+  ],
+  [
+   1800788400,
+   "SPAIN: ACB",
+   "Leyma Coruna",
    true
   ]
  ],
  "MIL": [
-  [
-   1796574600,
-   "ITALY: Lega A",
-   "Scafati",
-   true
-  ],
   [
    1797159600,
    "ITALY: Lega A",
@@ -447,15 +441,15 @@
    "ITALY: Lega A",
    "Virtus Bologna",
    false
+  ],
+  [
+   1801422000,
+   "ITALY: Lega A",
+   "Scafati",
+   false
   ]
  ],
  "MUN": [
-  [
-   1796576400,
-   "GERMANY: BBL",
-   "Bonn",
-   true
-  ],
   [
    1797102000,
    "GERMANY: German Cup",
@@ -497,15 +491,15 @@
    "GERMANY: BBL",
    "Frankfurt",
    false
+  ],
+  [
+   1800194400,
+   "GERMANY: BBL",
+   "Vechta",
+   true
   ]
  ],
  "OLY": [
-  [
-   1796571000,
-   "GREECE: Basket League",
-   "Doxa Lefkadas",
-   false
-  ],
   [
    1797159600,
    "GREECE: Basket League",
@@ -547,21 +541,15 @@
    "GREECE: Basket League",
    "Doxa Lefkadas",
    true
+  ],
+  [
+   1801407600,
+   "GREECE: Basket League",
+   "Mykonos",
+   false
   ]
  ],
  "PAM": [
-  [
-   1796580000,
-   "SPAIN: ACB",
-   "Unicaja",
-   false
-  ],
-  [
-   1796752800,
-   "SPAIN: ACB",
-   "Joventut Badalona",
-   false
-  ],
   [
    1797181200,
    "SPAIN: ACB",
@@ -597,15 +585,21 @@
    "SPAIN: ACB",
    "Bilbao",
    true
+  ],
+  [
+   1800205200,
+   "SPAIN: ACB",
+   "MoraBanc Andorra",
+   true
+  ],
+  [
+   1800810000,
+   "SPAIN: ACB",
+   "Breogan",
+   false
   ]
  ],
  "PAN": [
-  [
-   1796558400,
-   "GREECE: Basket League",
-   "Mykonos",
-   false
-  ],
   [
    1797170400,
    "GREECE: Basket League",
@@ -647,23 +641,23 @@
    "GREECE: Basket League",
    "AEK Athens",
    true
+  ],
+  [
+   1801407600,
+   "GREECE: Basket League",
+   "Iraklis",
+   false
   ]
  ],
  "PAR": [
   [
-   1796497200,
-   "EUROPE: AdmiralBet ABA League",
-   "Perspektiva Ilirija",
-   false
-  ],
-  [
-   1797181200,
+   1797184800,
    "EUROPE: AdmiralBet ABA League",
    "Spartak Subotica",
    true
   ],
   [
-   1797786000,
+   1797791400,
    "EUROPE: AdmiralBet ABA League",
    "Mega Basket",
    false
@@ -697,21 +691,15 @@
    "EUROPE: AdmiralBet ABA League",
    "Dubai",
    false
+  ],
+  [
+   1801414800,
+   "EUROPE: AdmiralBet ABA League",
+   "KK Bosna",
+   true
   ]
  ],
  "PRS": [
-  [
-   1796238000,
-   "FRANCE: French Cup",
-   "Cholet",
-   false
-  ],
-  [
-   1796580000,
-   "FRANCE: LNB",
-   "Pau-Orthez",
-   false
-  ],
   [
    1797184800,
    "FRANCE: LNB",
@@ -731,39 +719,45 @@
    true
   ],
   [
-   1799521200,
+   1799604000,
    "FRANCE: LNB",
    "Nanterre",
    false
   ],
   [
-   1800126000,
+   1800127800,
    "FRANCE: LNB",
    "Lyon-Villeurbanne",
    true
   ],
   [
-   1800730800,
+   1800813600,
    "FRANCE: LNB",
    "Dijon",
    false
+  ],
+  [
+   1801409400,
+   "FRANCE: LNB",
+   "Boulazac",
+   false
+  ],
+  [
+   1801940400,
+   "FRANCE: LNB",
+   "Limoges",
+   true
   ]
  ],
  "RED": [
   [
-   1796572800,
-   "EUROPE: AdmiralBet ABA League",
-   "Cedevita Olimpija",
-   false
-  ],
-  [
-   1797181200,
+   1797163200,
    "EUROPE: AdmiralBet ABA League",
    "Borac Mozzart",
    true
   ],
   [
-   1797786000,
+   1797768000,
    "EUROPE: AdmiralBet ABA League",
    "FMP Beograd",
    true
@@ -797,15 +791,15 @@
    "EUROPE: AdmiralBet ABA League",
    "Igokea",
    true
+  ],
+  [
+   1801414800,
+   "EUROPE: AdmiralBet ABA League",
+   "Siroki Brijeg",
+   false
   ]
  ],
  "TEL": [
-  [
-   1796669700,
-   "ISRAEL: Super League",
-   "Maccabi Ashdod",
-   false
-  ],
   [
    1797188100,
    "ISRAEL: Super League",
@@ -847,15 +841,15 @@
    "ISRAEL: Super League",
    "Galil Elyon",
    false
+  ],
+  [
+   1800810000,
+   "ISRAEL: Super League",
+   "Maccabi Ashdod",
+   true
   ]
  ],
  "ULK": [
-  [
-   1796551200,
-   "TURKEY: Super Lig",
-   "Trabzonspor",
-   true
-  ],
   [
    1797069600,
    "TURKEY: Super Lig",
@@ -869,43 +863,43 @@
    true
   ],
   [
-   1798214400,
+   1798279200,
    "TURKEY: Super Lig",
    "Denizli Basket",
    false
   ],
   [
-   1798819200,
+   1798893000,
    "TURKEY: Super Lig",
    "Galatasaray",
    true
   ],
   [
-   1799424000,
+   1799515800,
    "TURKEY: Super Lig",
    "Esenler Erokspor",
    false
   ],
   [
-   1800028800,
+   1800115200,
    "TURKEY: Super Lig",
    "Bahcesehir Kol.",
    true
   ],
   [
-   1800633600,
+   1800720000,
    "TURKEY: Super Lig",
    "Korfez Basket",
    false
+  ],
+  [
+   1801324800,
+   "TURKEY: Super Lig",
+   "Cayirova",
+   true
   ]
  ],
  "VIR": [
-  [
-   1796670000,
-   "ITALY: Lega A",
-   "Treviso",
-   false
-  ],
   [
    1797182100,
    "ITALY: Lega A",
@@ -947,15 +941,15 @@
    "ITALY: Lega A",
    "Olimpia Milano",
    true
+  ],
+  [
+   1801422000,
+   "ITALY: Lega A",
+   "Maxima Roma",
+   false
   ]
  ],
  "ZAL": [
-  [
-   1796568600,
-   "LITHUANIA: LKL",
-   "Rytas",
-   true
-  ],
   [
    1797087600,
    "LITHUANIA: LKL",
@@ -997,6 +991,12 @@
    "LITHUANIA: LKL",
    "Taurage",
    true
+  ],
+  [
+   1802625000,
+   "LITHUANIA: LKL",
+   "Nevezis",
+   false
   ]
  ]
 }
