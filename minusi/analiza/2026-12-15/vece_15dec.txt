@@ -1,0 +1,39 @@
+UTAKMICE (ukupno poena):
+  161 MACCABI RAPYD TEL AVIV – ZALGIRIS KAUNAS: 170
+  162 VALENCIA BASKET – DUBAI BASKETBALL: 171
+  163 VIRTUS BOLOGNA – LDLC ASVEL VILLEURBANN: 179
+  164 FENERBAHCE TARFIN ISTA – HAPOEL IBI TEL AVIV: 140
+  165 PARIS BASKETBALL – OLYMPIACOS PIRAEUS: 135
+  166 REAL MADRID – FC BAYERN MUNICH: 199
+  169 ANADOLU EFES ISTANBUL – PARTIZAN MOZZART BET B: 165
+
+CELA PONUDA (ispod)
+sve                                        n=193  prošlo 53.9%  očekivano 50.3%
+  P                                        n= 98  prošlo 58.2%  očekivano 50.5%
+  A                                        n= 39  prošlo 53.8%  očekivano 50.2%
+  S                                        n= 56  prošlo 46.4%  očekivano 50.1%
+  kvota ispod >= 1.65                      n=173  prošlo 52.6%  očekivano 49.3%
+  tržište 0.00-0.50                        n= 70  prošlo 48.6%  očekivano 45.9%
+  tržište 0.50-0.53                        n= 74  prošlo 51.4%  očekivano 50.7%
+  tržište 0.53-0.56                        n= 28  prošlo 64.3%  očekivano 54.1%
+  tržište 0.56-1.00                        n= 21  prošlo 66.7%  očekivano 58.8%
+
+NAŠ BAZEN
+izbor (sel_sve_c, svi)                     n=182  prošlo 53.8%  očekivano 49.7%
+sloj A (P/A, procena >= 0.545)             n= 72  prošlo 69.4%  očekivano 56.8%
+sloj B (P/A, 0.53-0.545)                   n= 27  prošlo 40.7%  očekivano 53.9%
+sloj S (skokovi, tržište >= 0.53)          n=  6  prošlo 16.7%  očekivano 60.1%
+stavke u planu (različite)                 n= 80  prošlo 68.8%
+plan, po mestima na tiketima               n=413  prošlo 69.2%
+samo tržište: top 73 P/A po tržištu        n= 71  prošlo 64.8%  očekivano 51.9%
+
+PO UTAKMICI (cela ponuda / sloj A):
+  161 ukupno 170 | ponuda 12/26 (46%) | sloj A 7/10 (70%)
+  162 ukupno 171 | ponuda 19/29 (66%) | sloj A 9/12 (75%)
+  163 ukupno 179 | ponuda 15/28 (54%) | sloj A 5/5 (100%)
+  164 ukupno 140 | ponuda 15/28 (54%) | sloj A 7/11 (64%)
+  165 ukupno 135 | ponuda 16/26 (62%) | sloj A 10/13 (77%)
+  166 ukupno 199 | ponuda 11/27 (41%) | sloj A 6/7 (86%)
+  169 ukupno 165 | ponuda 16/29 (55%) | sloj A 6/14 (43%)
+
+SAJT (2026-12-15):

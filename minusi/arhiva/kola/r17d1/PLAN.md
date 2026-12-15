@@ -8,3 +8,4 @@
   73 stavke A (svaka na 4-6 od 50 tiketa, ~12%), 10 B u desetkama, bez skokova (5 od 6 dobrih skokova na 1,65 sudara se sa pravilom
   „najviše jedna ispod 1,70“). Osmice 125-154, desetke 485-556; očekivano čistih 0,43 + 0,03.
 - 17:27 Admiral spustio Ulanovasa na P 3,5: na tiketima 9, 14, 19, 23, 24 i 46 zamenjen (Bello A 3,5, Warren P 12,5, Joseph P 9,5, Ward P 10,5, Shorts A 5,5, Strazel P 11,5); plan ažuriran.
+- Ishod: 0 čistih, 9 sa jednim promašajem (procena povraćaja ~2.350), sloj A 69,4%. Analiza: minusi/analiza/2026-12-15/IZVESTAJ.md.
