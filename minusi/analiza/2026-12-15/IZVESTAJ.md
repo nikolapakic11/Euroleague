@@ -1,7 +1,7 @@
 # Veče 15.12.2026 (kolo 17, dan 1) — `minusi/analiza/2026-12-11/vece.py`, izlaz `vece_15dec.txt`
 40 osmica × 100 + 10 desetki × 50 = 4.500. Nijedan čist; 9 sa tačno jednim promašajem (01, 17, 21, 23, 28, 31, 43, 45, 46),
-procenjen povraćaj ~2.350 (osmice x3 = 300, r17d1-31 x1 = 100 jer je Procida vraćen i kvota ostalih 41, desetke 5 × 50 = 250).
-Čeka iznose sa Admirala.
+povraćaj 2.350 (potvrdio Nikola) (osmice x3 = 300, r17d1-31 x1 = 100 jer je Procida vraćen i kvota ostalih 41, desetke 5 × 50 = 250).
+
 
 | grupa | stavki | prošlo | očekivano |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 {
 "v": 1,
-"savedAt": 1797374350946,
+"savedAt": 1797374550671,
 "tickets": [
 {
 "id": "adm7579167865",
@@ -132833,7 +132833,8 @@
 "line": 4.5,
 "odds": 1.7
 }
-]
+],
+"refund": 300
 },
 {
 "id": "r17d1-02",
@@ -133873,7 +133874,8 @@
 "line": 8.5,
 "odds": 1.88
 }
-]
+],
+"refund": 300
 },
 {
 "id": "r17d1-18",
@@ -134133,7 +134135,8 @@
 "line": 9.5,
 "odds": 1.9
 }
-]
+],
+"refund": 300
 },
 {
 "id": "r17d1-22",
@@ -134263,7 +134266,8 @@
 "line": 13.5,
 "odds": 1.91
 }
-]
+],
+"refund": 300
 },
 {
 "id": "r17d1-24",
@@ -134588,7 +134592,8 @@
 "line": 7.5,
 "odds": 1.95
 }
-]
+],
+"refund": 300
 },
 {
 "id": "r17d1-29",
@@ -134783,7 +134788,8 @@
 "line": 4.5,
 "odds": 1.65
 }
-]
+],
+"refund": 100
 },
 {
 "id": "r17d1-32",
@@ -135605,7 +135611,8 @@
 "line": 15.5,
 "odds": 1.82
 }
-]
+],
+"refund": 250
 },
 {
 "id": "r17d1-44",
@@ -135763,7 +135770,8 @@
 "line": 13.5,
 "odds": 1.91
 }
-]
+],
+"refund": 250
 },
 {
 "id": "r17d1-46",
@@ -135842,7 +135850,8 @@
 "line": 11.5,
 "odds": 2
 }
-]
+],
+"refund": 250
 },
 {
 "id": "r17d1-47",
@@ -270532,7 +270541,7 @@
 "Kolo 16, 10.12.2026, ishod: 55 tiketa (5.000 din svežeg novca), nijedan čist; r16d1-06 jedan promašaj (TyTy Washington P), povraćaj 300 (potvrdio Nikola; kvota ostalih 77,3 -> x3). Cela ponuda ispod 48%, sloj A 42% (očekivano 57%), samo tržište 51%, skokovi po tržištu 7/10. Valensija – Zvezda 221 i Žalgiris – Baskonija 200 (sloj A 4/22). Test 11.12.: korelacija minusa u istoj utakmici +0,011 (skoro nezavisno); ograničenje udela jedne utakmice (15-30%) na kolima 8-16 bez dosledne razlike -> bez promene (minusi/analiza/2026-12-11/IZVESTAJ.md).",
 "Kolo 16, 11.12.2026 (ponuda 18:43, Dubai – Bešiktaš već počeo, Olimpijakos bez igrača u ponudi): 30 osmica × 100 = 3.000 svežeg novca, plan iz ravnomerno.py (prag 0,545, 31 stavka, svaka na 7-8 tiketa = 25%; sa 3 utakmice manje ponavljanje nije moguće bez slabijih stavki; skokova nema). Upitni (Hoard, Brissett, Klintman, Kalaitzakis) van. Povraćaj 300 od 10.12. Nikola potrošio van igre.",
 "Kolo 17, 15.12.2026 (ponuda 17:18, 7 utakmica): 40 osmica × 100 + 10 desetki × 50 = 4.500 svežeg novca (Nikolina odluka: sve utakmice, raznovrsnost). Plan iz ravnomerno.py: prag 0,545, 73 stavke A (svaka na 4-6 od 50 tiketa, ~12%), u desetkama po jedna B (0,53-0,545), bez skokova (dobri skokovi na 1,65 sudaraju se sa pravilom o niskoj kvoti). Admiral spustio Ulanovasa na P 3,5: na 6 tiketa zamenjen drugom stavkom.",
-"Kolo 17, 15.12.2026, ishod: 0 čistih od 50; 9 sa tačno jednim promašajem (r17d1-01, 17, 21, 23, 28, 31, 43, 45, 46), procena povraćaja ~2.350 (osmice 300, r17d1-31 100, desetke 250) — čeka iznose sa Admirala. Sloj A 50/72 (69%), cela ponuda 54%, samo tržište 65%. Nasumičan raspored istih ishoda dao bi u proseku 1,8 čista tiketa (nula u 14%): loša sreća."
+"Kolo 17, 15.12.2026, ishod: 0 čistih od 50; 9 sa tačno jednim promašajem (r17d1-01, 17, 21, 23, 28, 31, 43, 45, 46), povraćaj 2.350 (osmice 300, r17d1-31 100, desetke 250; potvrdio Nikola). Sloj A 50/72 (69%), cela ponuda 54%, samo tržište 65%. Nasumičan raspored istih ishoda dao bi u proseku 1,8 čista tiketa (nula u 14%): loša sreća."
 ]
 },
 "offerSnaps": [
