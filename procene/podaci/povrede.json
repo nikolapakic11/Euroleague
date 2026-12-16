@@ -1,6 +1,6 @@
 {
  "kolo": 17,
- "at": "16.12.2026. 11:57",
+ "at": "16.12.2026. 14:39",
  "izvori": [
   "https://www.eurohoops.net/en/euroleague/2050692/injury-report-round-17-peters-questionable-walker-zizic-out-brizuela-returns-euroleague/"
  ],
@@ -66,19 +66,19 @@
   "damion baugh": {
    "tim": "BAS",
    "stanje": "upitan",
-   "tekst": "Uncertain: DNP in Round 16 (coach's decision). DNP in the domestic league (12.13) | Eurohoops: Damion Baugh was not on the gameday roster in Round 16, nor did he play in the Spanish League this past weekend",
+   "tekst": "Game-time: Has an illness ahead of Round 17 after a DNP in Round 16 (coach's decision). DNP in the domestic league (12.13) | Eurohoops: Damion Baugh was not on the gameday roster in Round 16, nor did he play in the Spanish League this past weekend",
    "izvor": "basketnews"
   },
   "rodions kurucs": {
    "tim": "BAS",
    "stanje": "upitan",
-   "tekst": "Uncertain: DNP in Rounds 15-16 (virus infection). DNP in the domestic league (12.13) LDLC ASVEL Villeurbanne | Eurohoops: Rodions Kurucs missed Rounds 15 and 16",
+   "tekst": "Game-time: DNP in Rounds 15-16 (virus infection). DNP in the domestic league (12.13) LDLC ASVEL Villeurbanne | Eurohoops: Rodions Kurucs missed Rounds 15 and 16",
    "izvor": "basketnews"
   },
   "kenneth faried": {
    "tim": "BAS",
    "stanje": "upitan",
-   "tekst": "Uncertain: DNP in Rounds 15-16 as he continues to recover from a left thigh injury. DNP in the domestic league (12.13) | Eurohoops: Kenneth Faried suffered a left thigh injury in Round 11",
+   "tekst": "Game-time: DNP in Rounds 15-16 as he continues to recover from a left thigh injury. DNP in the domestic league (12.13) | Eurohoops: Kenneth Faried suffered a left thigh injury in Round 11",
    "izvor": "basketnews"
   },
   "clement frisch": {
@@ -180,6 +180,12 @@
    "tim": "RED",
    "stanje": "van",
    "tekst": "Out: Undisclosed issue",
+   "izvor": "basketnews"
+  },
+  "stefan joksimovic": {
+   "tim": "BAS",
+   "stanje": "upitan",
+   "tekst": "Game-time: Illness",
    "izvor": "basketnews"
   },
   "panagiotis kalaitzakis": {
