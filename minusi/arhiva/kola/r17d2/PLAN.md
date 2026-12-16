@@ -4,3 +4,7 @@
 - Plan: ravnomerno.py sel_sve.json --kolo 17 --osmice 30 --desetke 0 --ulog8 100 --min-p 0.545 --s-po-tiketu 0 --van "$(cat van.txt)" --seme 1
   39 stavki A, svaka na 6-7 od 30 (najviše 23%), bez skokova (svi dobri na 1,65-1,67). Kvote 116-143, očekivano čistih 0,34,
   bar jedan čist ~24%; parovi tiketa dele u proseku 1,43 stavke, najviše 5. Svaki tiket ima stavku iz 18:00.
+- 14:41 nova ponuda (2026-12-16_b.json, snimak 14:41): pomerene granice (Koloko P 8,5->7,5, Nwora P 15,5->14,5, Perrin P 13,5->12,5,
+  Simmons P 9,5->10,5, Dotson P 6,5->7,5) i kvote (Weiler-Babb A 1,72->1,60, Jeffries P 1,78->1,93). Plan ponovo složen
+  (izbor --ranija _a, sel_sve_b.json): 36 stavki, svaka na 6-7 od 30, kvote 121-151, očekivano 0,33, bar jedan čist ~23%.
+  Izbačeni Jeffries, Koloko, Weiler-Babb A; Nwora i Perrin poeni na novim granicama.
