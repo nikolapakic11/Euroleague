@@ -8,3 +8,9 @@
   Simmons P 9,5->10,5, Dotson P 6,5->7,5) i kvote (Weiler-Babb A 1,72->1,60, Jeffries P 1,78->1,93). Plan ponovo složen
   (izbor --ranija _a, sel_sve_b.json): 36 stavki, svaka na 6-7 od 30, kvote 121-151, očekivano 0,33, bar jedan čist ~23%.
   Izbačeni Jeffries, Koloko, Weiler-Babb A; Nwora i Perrin poeni na novim granicama.
+- 14:51 Nikola: opseg poena igrača (Admiral, takmičenje 53223), budžet 2.000 (300 za trojke, 200 četvorke, 100 petice), najveća šansa.
+  Ponuda pročitana iz Chrome-a (betsAndGroups po događaju) -> baza/ponude/admiral_opsezi/2026-12-16_a.json.
+  Procena: minusi/analiza/2026-12-16/opsezi.py (NB raspodela, sredina iz kalibrisane procene ispod glavne granice, CV iz sezone).
+  Tumačenje granica „5-10“ nepoznato: uže (5-9 ili 6-10) i šire (5-10 uključeno). Istorija: prosek 12-14 -> 5-9 poena 25%, 5-10 30%;
+  prosek 6-8 -> 44% / 50%. Dva paketa (6 trojki × 300 + 1 četvorka × 200): najveća šansa (opsezi_sansa.json, bar jedan dobitak
+  25-41%, prosečno nazad 1.140-2.140) i vrednost (opsezi_vrednost.json, 9-15%, prosečno nazad 2.900-5.400).
