@@ -47,6 +47,9 @@ def nadji(ime):
     for kk, v in BOX.items():
         ww = kk.split()
         if ww and w and ww[-1] == w[-1] and ww[0][:3] == w[0][:3]: return v
+    # 16.12.2026: Admiral „Aleksander Balcerowski“, zapisnik „Olek“: ako je prezime jedinstveno, uzmi njega
+    c = [v for kk, v in BOX.items() if kk.split() and w and kk.split()[-1] == w[-1]]
+    if len(c) == 1: return c[0]
     return None
 
 OPSTE = {'aviv', 'basketball', 'basket', 'club', 'sport'}   # 19.11.2026: „Hapoel Tel-Aviv“ se kačio na Makabi preko „aviv“

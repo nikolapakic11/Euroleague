@@ -1,0 +1,54 @@
+{
+ "dan": "2026-12-16",
+ "upisano": "16.12.2026. 15:03",
+ "izbaceni": [
+  {
+   "k": "juancho hernangomez",
+   "ime": "Juancho Hernangomez",
+   "tim": "PAN",
+   "s": "S",
+   "l": 4.5,
+   "kvota": 1.6,
+   "kl": "admiral",
+   "pp": 0.6221,
+   "fer": 0.5733,
+   "msig": -0.3017
+  },
+  {
+   "k": "zacharie perrin",
+   "ime": "Zacharie Perrin",
+   "tim": "BAS",
+   "s": "S",
+   "l": 7.5,
+   "kvota": 1.6,
+   "kl": "admiral",
+   "pp": 0.5918,
+   "fer": 0.5733,
+   "msig": 0.2183
+  },
+  {
+   "k": "sylvain francisco",
+   "ime": "Sylvain Francisco",
+   "tim": "PAN",
+   "s": "S",
+   "l": 2.5,
+   "kvota": 1.67,
+   "kl": "admiral",
+   "pp": 0.5917,
+   "fer": 0.5511,
+   "msig": 0.2629
+  },
+  {
+   "k": "juancho hernangomez",
+   "ime": "Juancho Hernangomez",
+   "tim": "PAN",
+   "s": "P",
+   "l": 4.5,
+   "kvota": 1.8,
+   "kl": "admiral",
+   "pp": 0.5867,
+   "fer": 0.5313,
+   "msig": -0.3381
+  }
+ ]
+}

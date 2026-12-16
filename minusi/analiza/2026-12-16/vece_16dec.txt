@@ -1,0 +1,31 @@
+UTAKMICE (ukupno poena):
+  167 BESIKTAS FUZUL ISTANBU – ARMANI OLIMPIA MILAN: 161
+  168 KOSNER BASKONIA VITORI – FC BARCELONA: 150
+  170 PANATHINAIKOS AKTOR AT – CRVENA ZVEZDA MERIDIAN: 194
+
+CELA PONUDA (ispod)
+sve                                        n= 94  prošlo 58.5%  očekivano 50.3%
+  P                                        n= 49  prošlo 51.0%  očekivano 50.5%
+  A                                        n= 21  prošlo 71.4%  očekivano 50.9%
+  S                                        n= 24  prošlo 62.5%  očekivano 49.5%
+  kvota ispod >= 1.65                      n= 84  prošlo 57.1%  očekivano 49.4%
+  tržište 0.00-0.50                        n= 40  prošlo 60.0%  očekivano 45.9%
+  tržište 0.50-0.53                        n= 23  prošlo 56.5%  očekivano 51.3%
+  tržište 0.53-0.56                        n= 21  prošlo 52.4%  očekivano 53.9%
+  tržište 0.56-1.00                        n= 10  prošlo 70.0%  očekivano 58.6%
+
+NAŠ BAZEN
+izbor (sel_sve_c, svi)                     n= 84  prošlo 57.1%  očekivano 49.7%
+sloj A (P/A, procena >= 0.545)             n= 35  prošlo 48.6%  očekivano 56.9%
+sloj B (P/A, 0.53-0.545)                   n=  6  prošlo 50.0%  očekivano 53.9%
+sloj S (skokovi, tržište >= 0.53)          n=  4  prošlo 100.0%  očekivano 60.2%
+stavke u planu (različite)                 n= 35  prošlo 48.6%
+plan, po mestima na tiketima               n=234  prošlo 48.7%
+samo tržište: top 36 P/A po tržištu        n= 35  prošlo 48.6%  očekivano 52.5%
+
+PO UTAKMICI (cela ponuda / sloj A):
+  167 ukupno 161 | ponuda 14/27 (52%) | sloj A 4/11 (36%)
+  168 ukupno 150 | ponuda 20/31 (65%) | sloj A 6/10 (60%)
+  170 ukupno 194 | ponuda 21/36 (58%) | sloj A 7/14 (50%)
+
+SAJT (2026-12-16):

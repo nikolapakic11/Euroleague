@@ -22,6 +22,7 @@ def find(name):
     k=nk(name)
     if k in BOX: return BOX[k]
     t=k.split(); c=[kk for kk in keys if kk.split()[-1]==t[-1] and kk.split()[0][:3]==t[0][:3]]
+    if len(c)!=1: c=[kk for kk in keys if kk.split()[-1]==t[-1]]   # 16.12.2026: Aleksander/Olek Balcerowski: jedinstveno prezime
     return BOX[c[0]] if len(c)==1 else None
 h=open(APP_HTML,encoding='utf8').read()
 pat=re.compile(r'(<script type="application/json" id="state">)(.*?)(</script>)',re.S)

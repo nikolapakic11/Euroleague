@@ -23,3 +23,26 @@ Odluka: bez promene.
 Pojednostavljeni „ravnomerni“ raspored (redom po snazi u tiket sa najmanje stavki) pravi blokove tiketa koji dele mnogo stavki
 i ima mnogo manju šansu za bar jedan čist (oko 10% prema 22% nasumično). Stvarni ravnomerno.py tu grešku nema (gore),
 ali je to dobar podsetnik: preklapanje tiketa treba proveravati posle svake izmene alata.
+
+# Veče 16.12.2026 (kolo 17, dan 2) — `vece.py`, izlaz `vece_16dec.txt`
+Osmice: 30 × 100 = 3.000. r17d2-21 PROŠAO (8/8, kvota 130,5, isplata ~15.139 sa bonusom 16%); r17d2-30 jedan promašaj
+(Hayes-Davis 14) -> povraćaj ~300; ostalo palo. Opsezi: 7 tiketa = 2.000, svi pali. Dan ~ +10.440 (čeka potvrdu isplate).
+
+| grupa | stavki | prošlo | očekivano |
+|---|---|---|---|
+| cela ponuda ispod | 94 | 58,5% | 50,3% |
+| sloj A (naš izbor) | 35 | 48,6% | 56,9% |
+| samo tržište, isto toliko | 35 | 48,6% | 52,5% |
+| skokovi po tržištu (nije igrano) | 4 | 4/4 | 60% |
+| plan, po mestima | 234 | 48,7% | |
+
+Bešiktaš – Milano: sloj A 4/11 (Wilbekin 20 + 5 ast, Wright 22, DeJulius 16, Hall 15, Bolmaro 13). Baskonija – Barselona 6/10,
+Panatinaikos – Zvezda (91:103) 7/14. Iako je sloj A bio ispod očekivanja, jedan tiket je prošao.
+
+Opsezi (5-10, obe granice): cela ponuda opsega 20/71 pogođeno, model očekivao 21,4 (dobro kalibrisan); naših 12 različitih
+opsega 2/12 (Lawson 8, Balcerowski 6), očekivano 5,2 (loš dan). Chris Jones 25, Duarte 18, Lessort 18, Carter 16, Hall 15, Jeffries 12,
+Cole 11; ispod: Bonga 1, Omoruyi 1, Perrin 4.
+Sajt: Nunn A ispod 2,5 prošao; Francisco A ispod 4,5 (6) i Kamenjas P preko 6,5 (6) pali.
+
+Ispravka prepoznavanja imena (status_dan.py, upis_rezultata.py): ako ime ne odgovara, uzima se jedinstveno prezime
+(Admiral „Aleksander Balcerowski“, zapisnik „Olek“). Ispravljeni rezultati 9. i 16. kola (igrao 4 i 6 poena); ishodi tiketa isti.

@@ -4,7 +4,7 @@ python3 -I minusi/analiza/2026-12-11/vece.py --utakmice 158,159,160 --ponude 202
 import json, math, re, os, sys, unicodedata, collections, subprocess, argparse
 K = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 ap = argparse.ArgumentParser(); ap.add_argument('--utakmice'); ap.add_argument('--ponude'); ap.add_argument('--sel'); ap.add_argument('--plan')
-ap.add_argument('--van-fajl', default=''); ap.add_argument('--van-dodaj', default=''); ap.add_argument('--dan'); ap.add_argument('--min-p', type=float, default=0.545)
+ap.add_argument('--van-fajl', default=''); ap.add_argument('--van-dodaj', default=''); ap.add_argument('--dan'); ap.add_argument('--min-p', type=float, default=0.545); ap.add_argument('--kolo', default='16')
 ARG = ap.parse_args()
 UT = [int(x) for x in ARG.utakmice.split(',')]
 SUF = {'jr', 'sr', 'ii', 'iii', 'iv'}
@@ -90,7 +90,7 @@ for g in UT:
     ra = [ishod(x['p'], x['s'], x['l'])[0] for x in a_]; rb = [ishod(x['p'], x['s'], x['l'])[0] for x in b_]
     print(f'  {g} ukupno {TOT[g][2]:3d} | ponuda {sum(ra)}/{len(ra)} ({sum(ra)/max(1,len(ra)):.0%}) | sloj A {sum(rb)}/{len(rb)} ({sum(rb)/max(1,len(rb)):.0%})')
 print(f'\nSAJT ({ARG.dan}):')
-d = json.load(open(f'{K}/procene/predlozi/kolo16.json'))
+d = json.load(open(f'{K}/procene/predlozi/kolo{ARG.kolo}.json'))
 for x in d['predlozi']:
     if x.get('povucen') or (ARG.dan and x.get('dan') != ARG.dan): continue
     r, b = ishod(x['ime'], x['s'], x['l'])

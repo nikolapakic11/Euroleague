@@ -15,3 +15,4 @@
   prosek 6-8 -> 44% / 50%. Dva paketa (6 trojki × 300 + 1 četvorka × 200): najveća šansa (opsezi_sansa.json, bar jedan dobitak
   25-41%, prosečno nazad 1.140-2.140) i vrednost (opsezi_vrednost.json, 9-15%, prosečno nazad 2.900-5.400).
 - 14:57 Nikola: obe granice opsega se računaju. Predlog (opsezi_predlog.json): 5 trojki iz A + trojka Duarte/Perrin/Carter 5-10 + četvorka iz A; bar jedan dobitak ~40%, prosečno nazad ~2.680 od 2.000, dobitak >= 10.000 ~5,6%.
+- Ishod: r17d2-21 PROŠAO (~15.139), r17d2-30 povraćaj ~300, opsezi svi pali. Analiza: minusi/analiza/2026-12-16/IZVESTAJ.md.
