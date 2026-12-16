@@ -14,3 +14,4 @@
   Tumačenje granica „5-10“ nepoznato: uže (5-9 ili 6-10) i šire (5-10 uključeno). Istorija: prosek 12-14 -> 5-9 poena 25%, 5-10 30%;
   prosek 6-8 -> 44% / 50%. Dva paketa (6 trojki × 300 + 1 četvorka × 200): najveća šansa (opsezi_sansa.json, bar jedan dobitak
   25-41%, prosečno nazad 1.140-2.140) i vrednost (opsezi_vrednost.json, 9-15%, prosečno nazad 2.900-5.400).
+- 14:57 Nikola: obe granice opsega se računaju. Predlog (opsezi_predlog.json): 5 trojki iz A + trojka Duarte/Perrin/Carter 5-10 + četvorka iz A; bar jedan dobitak ~40%, prosečno nazad ~2.680 od 2.000, dobitak >= 10.000 ~5,6%.
