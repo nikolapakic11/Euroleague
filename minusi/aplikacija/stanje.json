@@ -1,6 +1,6 @@
 {
 "v": 1,
-"savedAt": 1797374550671,
+"savedAt": 1797429765559,
 "tickets": [
 {
 "id": "adm7579167865",
@@ -136168,6 +136168,1986 @@
 "odds": 1.77
 }
 ]
+},
+{
+"id": "r17d2-01",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 3.5,
+"odds": 1.92
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 4.5,
+"odds": 1.9
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+},
+{
+"p": "Joel Parra",
+"team": "Barcelona",
+"stat": "P",
+"line": 10.5,
+"odds": 1.79
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 2
+},
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 13.5,
+"odds": 1.85
+},
+{
+"p": "Tadas Sedekerskis",
+"team": "Baskonia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.8
+},
+{
+"p": "Aleksander Balcerowski",
+"team": "Barcelona",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r17d2-02",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Justin Robinson",
+"team": "Barcelona",
+"stat": "A",
+"line": 4.5,
+"odds": 1.72
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 3.5,
+"odds": 1.92
+},
+{
+"p": "David DeJulius",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.88
+},
+{
+"p": "Ousmane Diop",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.89
+},
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 13.5,
+"odds": 1.85
+},
+{
+"p": "Jordan Nwora",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Kostas Sloukas",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 4.5,
+"odds": 1.8
+}
+]
+},
+{
+"id": "r17d2-03",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 4.5,
+"odds": 1.9
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 3.5,
+"odds": 1.92
+},
+{
+"p": "Kostas Sloukas",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 12.5,
+"odds": 1.8
+},
+{
+"p": "Jordan Nwora",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 16.5,
+"odds": 1.89
+},
+{
+"p": "Dejan Davidovac",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 4.5,
+"odds": 1.9
+},
+{
+"p": "Zacharie Perrin",
+"team": "Baskonia",
+"stat": "A",
+"line": 2.5,
+"odds": 1.68
+}
+]
+},
+{
+"id": "r17d2-04",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 12.5,
+"odds": 1.79
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 9.5,
+"odds": 1.77
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.9
+},
+{
+"p": "Eugene Omoruyi",
+"team": "Besiktas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.91
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 5.5,
+"odds": 1.73
+},
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 13.5,
+"odds": 1.85
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 12.5,
+"odds": 1.8
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 16.5,
+"odds": 1.89
+}
+]
+},
+{
+"id": "r17d2-05",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 13.5,
+"odds": 2.02
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 12.5,
+"odds": 1.79
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 9.5,
+"odds": 1.77
+},
+{
+"p": "David DeJulius",
+"team": "Besiktas",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 2
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 5.5,
+"odds": 1.73
+},
+{
+"p": "Joel Parra",
+"team": "Barcelona",
+"stat": "P",
+"line": 10.5,
+"odds": 1.79
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 16.5,
+"odds": 1.89
+}
+]
+},
+{
+"id": "r17d2-06",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Justin Robinson",
+"team": "Barcelona",
+"stat": "A",
+"line": 4.5,
+"odds": 1.72
+},
+{
+"p": "Zacharie Perrin",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.95
+},
+{
+"p": "Eugene Omoruyi",
+"team": "Besiktas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.91
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 12.5,
+"odds": 1.8
+},
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 13.5,
+"odds": 1.85
+},
+{
+"p": "Nigel Hayes-Davis",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.81
+},
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+}
+]
+},
+{
+"id": "r17d2-07",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 12.5,
+"odds": 1.79
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.9
+},
+{
+"p": "Kostas Sloukas",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Olivier Nkamhoua",
+"team": "Barcelona",
+"stat": "P",
+"line": 6.5,
+"odds": 2.02
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 2
+},
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 11.5,
+"odds": 2
+},
+{
+"p": "Zacharie Perrin",
+"team": "Baskonia",
+"stat": "A",
+"line": 2.5,
+"odds": 1.68
+}
+]
+},
+{
+"id": "r17d2-08",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Zacharie Perrin",
+"team": "Baskonia",
+"stat": "A",
+"line": 2.5,
+"odds": 1.68
+},
+{
+"p": "Justin Robinson",
+"team": "Barcelona",
+"stat": "P",
+"line": 16.5,
+"odds": 1.84
+},
+{
+"p": "David DeJulius",
+"team": "Besiktas",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Ousmane Diop",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.89
+},
+{
+"p": "Olivier Nkamhoua",
+"team": "Barcelona",
+"stat": "P",
+"line": 6.5,
+"odds": 2.02
+},
+{
+"p": "AJ Lawson",
+"team": "Baskonia",
+"stat": "P",
+"line": 9.5,
+"odds": 1.78
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 4.5,
+"odds": 1.8
+},
+{
+"p": "Aleksander Balcerowski",
+"team": "Barcelona",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r17d2-09",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Justin Robinson",
+"team": "Barcelona",
+"stat": "A",
+"line": 4.5,
+"odds": 1.72
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 13.5,
+"odds": 2.02
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 2.5,
+"odds": 1.75
+},
+{
+"p": "David DeJulius",
+"team": "Besiktas",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+},
+{
+"p": "Olivier Nkamhoua",
+"team": "Barcelona",
+"stat": "P",
+"line": 6.5,
+"odds": 2.02
+},
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 11.5,
+"odds": 2
+},
+{
+"p": "Sylvain Francisco",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 4.5,
+"odds": 1.7
+}
+]
+},
+{
+"id": "r17d2-10",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 12.5,
+"odds": 1.79
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 13.5,
+"odds": 2.02
+},
+{
+"p": "David DeJulius",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.88
+},
+{
+"p": "Eugene Omoruyi",
+"team": "Besiktas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.91
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 5.5,
+"odds": 1.73
+},
+{
+"p": "Ousmane Diop",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.89
+},
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+},
+{
+"p": "Sylvain Francisco",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 4.5,
+"odds": 1.7
+}
+]
+},
+{
+"id": "r17d2-11",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Justin Robinson",
+"team": "Barcelona",
+"stat": "P",
+"line": 16.5,
+"odds": 1.84
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 13.5,
+"odds": 2.02
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 4.5,
+"odds": 1.9
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+},
+{
+"p": "Kostas Sloukas",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Olivier Nkamhoua",
+"team": "Barcelona",
+"stat": "P",
+"line": 6.5,
+"odds": 2.02
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 4.5,
+"odds": 1.8
+},
+{
+"p": "Zacharie Perrin",
+"team": "Baskonia",
+"stat": "A",
+"line": 2.5,
+"odds": 1.68
+}
+]
+},
+{
+"id": "r17d2-12",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.9
+},
+{
+"p": "Ousmane Diop",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.89
+},
+{
+"p": "Jordan Nwora",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "AJ Lawson",
+"team": "Baskonia",
+"stat": "P",
+"line": 9.5,
+"odds": 1.78
+},
+{
+"p": "Dejan Davidovac",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 4.5,
+"odds": 1.9
+},
+{
+"p": "Tadas Sedekerskis",
+"team": "Baskonia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.8
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 2
+}
+]
+},
+{
+"id": "r17d2-13",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 3.5,
+"odds": 1.92
+},
+{
+"p": "David DeJulius",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.88
+},
+{
+"p": "Zacharie Perrin",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.95
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 4.5,
+"odds": 1.98
+},
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 11.5,
+"odds": 2
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 4.5,
+"odds": 1.8
+},
+{
+"p": "Sylvain Francisco",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 4.5,
+"odds": 1.7
+}
+]
+},
+{
+"id": "r17d2-14",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 4.5,
+"odds": 1.9
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 3.5,
+"odds": 1.92
+},
+{
+"p": "Zacharie Perrin",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.95
+},
+{
+"p": "Kostas Sloukas",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Ousmane Diop",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.89
+},
+{
+"p": "Nigel Hayes-Davis",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.81
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 16.5,
+"odds": 1.89
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 5.5,
+"odds": 1.73
+}
+]
+},
+{
+"id": "r17d2-15",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 9.5,
+"odds": 1.77
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.9
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 5.5,
+"odds": 1.73
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+},
+{
+"p": "Jordan Nwora",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Sylvain Francisco",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 4.5,
+"odds": 1.7
+},
+{
+"p": "Nigel Hayes-Davis",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.81
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 13.5,
+"odds": 2.02
+}
+]
+},
+{
+"id": "r17d2-16",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 4.5,
+"odds": 1.9
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 2
+},
+{
+"p": "AJ Lawson",
+"team": "Baskonia",
+"stat": "P",
+"line": 9.5,
+"odds": 1.78
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 12.5,
+"odds": 1.8
+},
+{
+"p": "Tadas Sedekerskis",
+"team": "Baskonia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.8
+},
+{
+"p": "Nigel Hayes-Davis",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.81
+},
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+}
+]
+},
+{
+"id": "r17d2-17",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 9.5,
+"odds": 1.77
+},
+{
+"p": "Justin Robinson",
+"team": "Barcelona",
+"stat": "A",
+"line": 4.5,
+"odds": 1.72
+},
+{
+"p": "David DeJulius",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.88
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 2.5,
+"odds": 1.75
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 4.5,
+"odds": 1.98
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 12.5,
+"odds": 1.8
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 16.5,
+"odds": 1.89
+},
+{
+"p": "Olivier Nkamhoua",
+"team": "Barcelona",
+"stat": "P",
+"line": 6.5,
+"odds": 2.02
+}
+]
+},
+{
+"id": "r17d2-18",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 3.5,
+"odds": 1.92
+},
+{
+"p": "Justin Robinson",
+"team": "Barcelona",
+"stat": "A",
+"line": 4.5,
+"odds": 1.72
+},
+{
+"p": "Zacharie Perrin",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.95
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.9
+},
+{
+"p": "Joel Parra",
+"team": "Barcelona",
+"stat": "P",
+"line": 10.5,
+"odds": 1.79
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 12.5,
+"odds": 1.8
+},
+{
+"p": "Aleksander Balcerowski",
+"team": "Barcelona",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+},
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 11.5,
+"odds": 2
+}
+]
+},
+{
+"id": "r17d2-19",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 9.5,
+"odds": 1.77
+},
+{
+"p": "Justin Robinson",
+"team": "Barcelona",
+"stat": "A",
+"line": 4.5,
+"odds": 1.72
+},
+{
+"p": "David DeJulius",
+"team": "Besiktas",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Joel Parra",
+"team": "Barcelona",
+"stat": "P",
+"line": 10.5,
+"odds": 1.79
+},
+{
+"p": "Ousmane Diop",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.89
+},
+{
+"p": "Eugene Omoruyi",
+"team": "Besiktas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.91
+},
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+},
+{
+"p": "Zacharie Perrin",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.95
+}
+]
+},
+{
+"id": "r17d2-20",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 12.5,
+"odds": 1.79
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 2.5,
+"odds": 1.75
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 4.5,
+"odds": 1.98
+},
+{
+"p": "Eugene Omoruyi",
+"team": "Besiktas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.91
+},
+{
+"p": "Nigel Hayes-Davis",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.81
+},
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 11.5,
+"odds": 2
+}
+]
+},
+{
+"id": "r17d2-21",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Zacharie Perrin",
+"team": "Baskonia",
+"stat": "A",
+"line": 2.5,
+"odds": 1.68
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 4.5,
+"odds": 1.9
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 2.5,
+"odds": 1.75
+},
+{
+"p": "Olivier Nkamhoua",
+"team": "Barcelona",
+"stat": "P",
+"line": 6.5,
+"odds": 2.02
+},
+{
+"p": "AJ Lawson",
+"team": "Baskonia",
+"stat": "P",
+"line": 9.5,
+"odds": 1.78
+},
+{
+"p": "Dejan Davidovac",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 4.5,
+"odds": 1.9
+},
+{
+"p": "Tadas Sedekerskis",
+"team": "Baskonia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.8
+},
+{
+"p": "Aleksander Balcerowski",
+"team": "Barcelona",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r17d2-22",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Zacharie Perrin",
+"team": "Baskonia",
+"stat": "A",
+"line": 2.5,
+"odds": 1.68
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.9
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 4.5,
+"odds": 1.98
+},
+{
+"p": "AJ Lawson",
+"team": "Baskonia",
+"stat": "P",
+"line": 9.5,
+"odds": 1.78
+},
+{
+"p": "Kostas Sloukas",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Dejan Davidovac",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 4.5,
+"odds": 1.9
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 4.5,
+"odds": 1.8
+}
+]
+},
+{
+"id": "r17d2-23",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Justin Robinson",
+"team": "Barcelona",
+"stat": "P",
+"line": 16.5,
+"odds": 1.84
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 3.5,
+"odds": 1.92
+},
+{
+"p": "David DeJulius",
+"team": "Besiktas",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+},
+{
+"p": "Jordan Nwora",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+},
+{
+"p": "Dejan Davidovac",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 4.5,
+"odds": 1.9
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 5.5,
+"odds": 1.73
+}
+]
+},
+{
+"id": "r17d2-24",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 9.5,
+"odds": 1.77
+},
+{
+"p": "Justin Robinson",
+"team": "Barcelona",
+"stat": "P",
+"line": 16.5,
+"odds": 1.84
+},
+{
+"p": "David DeJulius",
+"team": "Besiktas",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 13.5,
+"odds": 1.85
+},
+{
+"p": "Joel Parra",
+"team": "Barcelona",
+"stat": "P",
+"line": 10.5,
+"odds": 1.79
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 4.5,
+"odds": 1.8
+},
+{
+"p": "Aleksander Balcerowski",
+"team": "Barcelona",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+},
+{
+"p": "Olivier Nkamhoua",
+"team": "Barcelona",
+"stat": "P",
+"line": 6.5,
+"odds": 2.02
+}
+]
+},
+{
+"id": "r17d2-25",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Justin Robinson",
+"team": "Barcelona",
+"stat": "P",
+"line": 16.5,
+"odds": 1.84
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "David DeJulius",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.88
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 5.5,
+"odds": 1.73
+},
+{
+"p": "Jordan Nwora",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 2
+},
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+},
+{
+"p": "Tadas Sedekerskis",
+"team": "Baskonia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.8
+}
+]
+},
+{
+"id": "r17d2-26",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 12.5,
+"odds": 1.79
+},
+{
+"p": "David DeJulius",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.88
+},
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 13.5,
+"odds": 1.85
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 4.5,
+"odds": 1.98
+},
+{
+"p": "Joel Parra",
+"team": "Barcelona",
+"stat": "P",
+"line": 10.5,
+"odds": 1.79
+},
+{
+"p": "AJ Lawson",
+"team": "Baskonia",
+"stat": "P",
+"line": 9.5,
+"odds": 1.78
+},
+{
+"p": "Tadas Sedekerskis",
+"team": "Baskonia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.8
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 13.5,
+"odds": 2.02
+}
+]
+},
+{
+"id": "r17d2-27",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Justin Robinson",
+"team": "Barcelona",
+"stat": "A",
+"line": 4.5,
+"odds": 1.72
+},
+{
+"p": "Scottie Wilbekin",
+"team": "Besiktas",
+"stat": "P",
+"line": 13.5,
+"odds": 2.02
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.9
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 12.5,
+"odds": 1.8
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 4.5,
+"odds": 1.98
+},
+{
+"p": "Kostas Sloukas",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 13.5,
+"odds": 1.85
+},
+{
+"p": "Sylvain Francisco",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 4.5,
+"odds": 1.7
+}
+]
+},
+{
+"id": "r17d2-28",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 12.5,
+"odds": 1.79
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 9.5,
+"odds": 1.77
+},
+{
+"p": "Zacharie Perrin",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.95
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 2.5,
+"odds": 1.75
+},
+{
+"p": "Eugene Omoruyi",
+"team": "Besiktas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.91
+},
+{
+"p": "Jordan Nwora",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 11.5,
+"odds": 2
+},
+{
+"p": "Dejan Davidovac",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 4.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r17d2-29",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 4.5,
+"odds": 1.9
+},
+{
+"p": "Justin Robinson",
+"team": "Barcelona",
+"stat": "P",
+"line": 16.5,
+"odds": 1.84
+},
+{
+"p": "David DeJulius",
+"team": "Besiktas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.88
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 4.5,
+"odds": 1.98
+},
+{
+"p": "Eugene Omoruyi",
+"team": "Besiktas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.91
+},
+{
+"p": "Joel Parra",
+"team": "Barcelona",
+"stat": "P",
+"line": 10.5,
+"odds": 1.79
+},
+{
+"p": "Sylvain Francisco",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 4.5,
+"odds": 1.7
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 16.5,
+"odds": 1.89
+}
+]
+},
+{
+"id": "r17d2-30",
+"date": "2026-12-16",
+"round": "17",
+"stake": 100.0,
+"fund": "mesovito",
+"freshAmt": 21.67,
+"legs": [
+{
+"p": "Justin Robinson",
+"team": "Barcelona",
+"stat": "P",
+"line": 16.5,
+"odds": 1.84
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 2.5,
+"odds": 1.75
+},
+{
+"p": "Zacharie Perrin",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.95
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 2
+},
+{
+"p": "AJ Lawson",
+"team": "Baskonia",
+"stat": "P",
+"line": 9.5,
+"odds": 1.78
+},
+{
+"p": "Ousmane Diop",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.89
+},
+{
+"p": "Nigel Hayes-Davis",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.81
+},
+{
+"p": "Aleksander Balcerowski",
+"team": "Barcelona",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+}
+]
 }
 ],
 "results": {
@@ -270541,7 +272521,8 @@
 "Kolo 16, 10.12.2026, ishod: 55 tiketa (5.000 din svežeg novca), nijedan čist; r16d1-06 jedan promašaj (TyTy Washington P), povraćaj 300 (potvrdio Nikola; kvota ostalih 77,3 -> x3). Cela ponuda ispod 48%, sloj A 42% (očekivano 57%), samo tržište 51%, skokovi po tržištu 7/10. Valensija – Zvezda 221 i Žalgiris – Baskonija 200 (sloj A 4/22). Test 11.12.: korelacija minusa u istoj utakmici +0,011 (skoro nezavisno); ograničenje udela jedne utakmice (15-30%) na kolima 8-16 bez dosledne razlike -> bez promene (minusi/analiza/2026-12-11/IZVESTAJ.md).",
 "Kolo 16, 11.12.2026 (ponuda 18:43, Dubai – Bešiktaš već počeo, Olimpijakos bez igrača u ponudi): 30 osmica × 100 = 3.000 svežeg novca, plan iz ravnomerno.py (prag 0,545, 31 stavka, svaka na 7-8 tiketa = 25%; sa 3 utakmice manje ponavljanje nije moguće bez slabijih stavki; skokova nema). Upitni (Hoard, Brissett, Klintman, Kalaitzakis) van. Povraćaj 300 od 10.12. Nikola potrošio van igre.",
 "Kolo 17, 15.12.2026 (ponuda 17:18, 7 utakmica): 40 osmica × 100 + 10 desetki × 50 = 4.500 svežeg novca (Nikolina odluka: sve utakmice, raznovrsnost). Plan iz ravnomerno.py: prag 0,545, 73 stavke A (svaka na 4-6 od 50 tiketa, ~12%), u desetkama po jedna B (0,53-0,545), bez skokova (dobri skokovi na 1,65 sudaraju se sa pravilom o niskoj kvoti). Admiral spustio Ulanovasa na P 3,5: na 6 tiketa zamenjen drugom stavkom.",
-"Kolo 17, 15.12.2026, ishod: 0 čistih od 50; 9 sa tačno jednim promašajem (r17d1-01, 17, 21, 23, 28, 31, 43, 45, 46), povraćaj 2.350 (osmice 300, r17d1-31 100, desetke 250; potvrdio Nikola). Sloj A 50/72 (69%), cela ponuda 54%, samo tržište 65%. Nasumičan raspored istih ishoda dao bi u proseku 1,8 čista tiketa (nula u 14%): loša sreća."
+"Kolo 17, 15.12.2026, ishod: 0 čistih od 50; 9 sa tačno jednim promašajem (r17d1-01, 17, 21, 23, 28, 31, 43, 45, 46), povraćaj 2.350 (osmice 300, r17d1-31 100, desetke 250; potvrdio Nikola). Sloj A 50/72 (69%), cela ponuda 54%, samo tržište 65%. Nasumičan raspored istih ishoda dao bi u proseku 1,8 čista tiketa (nula u 14%): loša sreća.",
+"Kolo 17, 16.12.2026: 30 osmica × 100 = 3.000 (2.350 iz povraćaja od 15.12. + 650 svežeg), plan iz ravnomerno.py po ponudi od 14:41 (36 stavki, svaka na 6-7 tiketa, bez skokova; Joksimović upitan -> van). Opsezi poena: 7 tiketa = 2.000 (6 trojki × 300 + četvorka × 200), sve 5-10 (obe granice se računaju), procena: bar jedan dobitak ~40%; uneti kao svež novac."
 ]
 },
 "offerSnaps": [
@@ -294474,6 +296455,223 @@
 "hi": 15,
 "odds": 3.8,
 "actual": 18
+}
+]
+},
+{
+"id": "op-r17d2-01",
+"date": "2026-12-16",
+"round": "17",
+"stake": 300,
+"fund": "novi",
+"legs": [
+{
+"p": "Isaac Bonga",
+"team": "Panathinaikos",
+"lo": 5,
+"hi": 10,
+"odds": 2.0
+},
+{
+"p": "DaQuan Jeffries",
+"team": "Besiktas",
+"lo": 5,
+"hi": 10,
+"odds": 2.1
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"lo": 5,
+"hi": 10,
+"odds": 2.4
+}
+]
+},
+{
+"id": "op-r17d2-02",
+"date": "2026-12-16",
+"round": "17",
+"stake": 300,
+"fund": "novi",
+"legs": [
+{
+"p": "RJ Cole",
+"team": "Olimpia Milano",
+"lo": 5,
+"hi": 10,
+"odds": 2.0
+},
+{
+"p": "Eugene Omoruyi",
+"team": "Besiktas",
+"lo": 5,
+"hi": 10,
+"odds": 2.1
+},
+{
+"p": "Aleksander Balcerowski",
+"team": "Barcelona",
+"lo": 5,
+"hi": 10,
+"odds": 2.4
+}
+]
+},
+{
+"id": "op-r17d2-03",
+"date": "2026-12-16",
+"round": "17",
+"stake": 300,
+"fund": "novi",
+"legs": [
+{
+"p": "RJ Cole",
+"team": "Olimpia Milano",
+"lo": 5,
+"hi": 10,
+"odds": 2.0
+},
+{
+"p": "AJ Lawson",
+"team": "Baskonia",
+"lo": 5,
+"hi": 10,
+"odds": 2.4
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"lo": 5,
+"hi": 10,
+"odds": 2.4
+}
+]
+},
+{
+"id": "op-r17d2-04",
+"date": "2026-12-16",
+"round": "17",
+"stake": 300,
+"fund": "novi",
+"legs": [
+{
+"p": "Isaac Bonga",
+"team": "Panathinaikos",
+"lo": 5,
+"hi": 10,
+"odds": 2.0
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"lo": 5,
+"hi": 10,
+"odds": 2.1
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"lo": 5,
+"hi": 10,
+"odds": 2.4
+}
+]
+},
+{
+"id": "op-r17d2-05",
+"date": "2026-12-16",
+"round": "17",
+"stake": 300,
+"fund": "novi",
+"legs": [
+{
+"p": "Isaac Bonga",
+"team": "Panathinaikos",
+"lo": 5,
+"hi": 10,
+"odds": 2.0
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"lo": 5,
+"hi": 10,
+"odds": 2.4
+},
+{
+"p": "Aleksander Balcerowski",
+"team": "Barcelona",
+"lo": 5,
+"hi": 10,
+"odds": 2.4
+}
+]
+},
+{
+"id": "op-r17d2-06",
+"date": "2026-12-16",
+"round": "17",
+"stake": 300,
+"fund": "novi",
+"legs": [
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"lo": 5,
+"hi": 10,
+"odds": 4.5
+},
+{
+"p": "Zacharie Perrin",
+"team": "Baskonia",
+"lo": 5,
+"hi": 10,
+"odds": 4.5
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"lo": 5,
+"hi": 10,
+"odds": 3.6
+}
+]
+},
+{
+"id": "op-r17d2-07",
+"date": "2026-12-16",
+"round": "17",
+"stake": 200,
+"fund": "novi",
+"legs": [
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"lo": 5,
+"hi": 10,
+"odds": 2.1
+},
+{
+"p": "Eugene Omoruyi",
+"team": "Besiktas",
+"lo": 5,
+"hi": 10,
+"odds": 2.1
+},
+{
+"p": "DaQuan Jeffries",
+"team": "Besiktas",
+"lo": 5,
+"hi": 10,
+"odds": 2.1
+},
+{
+"p": "Aleksander Balcerowski",
+"team": "Barcelona",
+"lo": 5,
+"hi": 10,
+"odds": 2.4
 }
 ]
 }
