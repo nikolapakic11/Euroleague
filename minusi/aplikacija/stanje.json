@@ -1,6 +1,6 @@
 {
 "v": 1,
-"savedAt": 1797513928588,
+"savedAt": 1797513941183,
 "tickets": [
 {
 "id": "adm7579167865",
@@ -276364,7 +276364,7 @@
 "Kolo 17, 15.12.2026, ishod: 0 čistih od 50; 9 sa tačno jednim promašajem (r17d1-01, 17, 21, 23, 28, 31, 43, 45, 46), povraćaj 2.350 (osmice 300, r17d1-31 100, desetke 250; potvrdio Nikola). Sloj A 50/72 (69%), cela ponuda 54%, samo tržište 65%. Nasumičan raspored istih ishoda dao bi u proseku 1,8 čista tiketa (nula u 14%): loša sreća.",
 "Kolo 17, 16.12.2026: 30 osmica × 100 = 3.000 (2.350 iz povraćaja od 15.12. + 650 svežeg), plan iz ravnomerno.py po ponudi od 14:41 (36 stavki, svaka na 6-7 tiketa, bez skokova; Joksimović upitan -> van). Opsezi poena: 7 tiketa = 2.000 (6 trojki × 300 + četvorka × 200), sve 5-10 (obe granice se računaju), procena: bar jedan dobitak ~40%; uneti kao svež novac.",
 "Kolo 17, 16.12.2026, ishod: r17d2-21 PROŠAO (8/8, kvota 130,5, isplata ~15.139 sa bonusom 16%, čeka potvrdu), r17d2-30 jedan promašaj (Hayes-Davis 14) -> povraćaj ~300 (procena, čeka potvrdu), ostalih 28 palo. Opsezi: svih 7 palo (Jeffries 12, Cole 11, Hall 15, Omoruyi 1, Carter 13). Ispravka: Balcerowski (u zapisniku „Olek“) nije bio prepoznat -> 9. i 16. kolo vođen kao da nije igrao; igrao je (4 i 6 poena), ishodi tiketa se ne menjaju.",
-"Kolo 18, 17.12.2026: 54 tiketa = 4.750 din iz dobitka od 16.12. Plan po ponudi 13:27 (50×8 po 100 + 20×10 po 50, prag 0,53), ali Admiral je u 13:45 skinuo igrače Reala (Luwawu-Cabarrot uganuće, ne igra; Abalde, Jantunen, Sarr upitni). Odigrano 24 iz prvog plana (r18d1-01..24: tiketi 1-15, 17, 19, 28, 35, 36, 43, 45, 47, 68; r18d1-14 bez Browna jer mu je granica spuštena 8,5→7,5, 7 stavki), pa 30 novih bez Reala po ponudi 14:15 (r18d1-25..54: 20 osmica × 100 + 10 desetki × 50; Kabengele P, Mirotić S, Bryant P podignuti → van; Brown van). Luwawu-Cabarrot P 11,5 na r18d1-04 i r18d1-11 → poništava se."
+"Kolo 18, 17.12.2026: 54 tiketa = 4.850 din (2.350 + 2.500) iz dobitka od 16.12. Plan po ponudi 13:27 (50×8 po 100 + 20×10 po 50, prag 0,53), ali Admiral je u 13:45 skinuo igrače Reala (Luwawu-Cabarrot uganuće, ne igra; Abalde, Jantunen, Sarr upitni). Odigrano 24 iz prvog plana (r18d1-01..24: tiketi 1-15, 17, 19, 28, 35, 36, 43, 45, 47, 68; r18d1-14 bez Browna jer mu je granica spuštena 8,5→7,5, 7 stavki), pa 30 novih bez Reala po ponudi 14:15 (r18d1-25..54: 20 osmica × 100 + 10 desetki × 50; Kabengele P, Mirotić S, Bryant P podignuti → van; Brown van). Luwawu-Cabarrot P 11,5 na r18d1-04 i r18d1-11 → poništava se."
 ]
 },
 "offerSnaps": [

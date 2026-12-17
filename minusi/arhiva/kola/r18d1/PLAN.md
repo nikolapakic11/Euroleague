@@ -20,7 +20,7 @@
 
 ## 13:50 — Admiral skinuo igrače Reala
 - Odigrani tiketi 1–15. Tiketi bez Reala (17, 19, 28, 35, 36, 43, 45, 47, 68) u `plan_admiral_17dec_bez_reala.txt`; ostali (46) u `plan_admiral_17dec_sa_realom.txt`, čekaju povratak ponude.
-- 13:53 odigrano i 9 tiketa bez Reala. Ukupno odigrano 24 tiketa: 1–15, 17, 19, 28, 35, 36, 43, 45, 47, 68 (tiket 14 sa 7 stavki, bez Browna) = 2.250 din.
+- 13:53 odigrano i 9 tiketa bez Reala. Ukupno odigrano 24 tiketa: 1–15, 17, 19, 28, 35, 36, 43, 45, 47, 68 (tiket 14 sa 7 stavki, bez Browna) = 2.350 din (ranije pogrešno 2.250).
 
 ## 14:10 — vesti o Realu (zašto su igrači skinuti)
 - Luwawu-Cabarrot: uganuće desnog skočnog zgloba, ne igra protiv Valencije (OKDiario 13:24). Na odigranim tiketima 4 i 11 → stavka se poništava.
@@ -34,4 +34,4 @@
 - Predlog 20 osmica × 100 + 10 desetki × 50 = 2.500 (`plan_admiral_17dec_ostatak_30.txt`): najčešća stavka na 7 od 43 osmice (16%), očekivano čistih 0,23.
 - Rezerva 27 + 19 = 3.650 (`_ostatak_46.txt`): 8 od 50 (16%), očekivano čistih 0,33.
 
-## 14:25 — odigrano i 30 tiketa ostatka. Ukupno 54 tiketa = 4.750 din, upisano u aplikaciju kao r18d1-01..54 (fond dobitak).
+## 14:25 — odigrano i 30 tiketa ostatka. Ukupno 54 tiketa = 4.850 din, upisano u aplikaciju kao r18d1-01..54 (fond dobitak).

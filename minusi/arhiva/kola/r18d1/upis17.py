@@ -1,4 +1,4 @@
-"""Upis 17.12. (r18d1): 54 odigrana tiketa = 4.750 din, novac iz dobitka od 16.12.
+"""Upis 17.12. (r18d1): 54 odigrana tiketa = 4.850 din, novac iz dobitka od 16.12.
 r18d1-01..24: tiketi 1-15, 17, 19, 28, 35, 36, 43, 45, 47, 68 iz plan_admiral_70_17dec.txt (14 bez Browna, 7 stavki).
 r18d1-25..54: plan_admiral_17dec_ostatak_30.txt (20 osmica × 100 + 10 desetki × 50, bez Reala, ponuda 14:15)."""
 import json,re,time,sys
@@ -12,7 +12,7 @@ T=[P[i-1] for i in od]+json.load(open('minusi/planovi/plan_admiral_17dec_ostatak
 for n,t in enumerate(T,1):
     legs=[dict(p=l['p'],team=l['t'],stat=l['s'],line=l['l'],odds=l['u']) for l in t['legs']]
     st['tickets'].append(dict(id=f'r18d1-{n:02d}',date='2026-12-17',round='18',stake=t['stake'],fund='dobitak',legs=legs))
-note=('Kolo 18, 17.12.2026: 54 tiketa = 4.750 din iz dobitka od 16.12. Plan po ponudi 13:27 (50×8 po 100 + 20×10 po 50, prag 0,53), '
+note=('Kolo 18, 17.12.2026: 54 tiketa = 4.850 din (2.350 + 2.500) iz dobitka od 16.12. Plan po ponudi 13:27 (50×8 po 100 + 20×10 po 50, prag 0,53), '
  'ali Admiral je u 13:45 skinuo igrače Reala (Luwawu-Cabarrot uganuće, ne igra; Abalde, Jantunen, Sarr upitni). Odigrano 24 iz prvog plana '
  '(r18d1-01..24: tiketi 1-15, 17, 19, 28, 35, 36, 43, 45, 47, 68; r18d1-14 bez Browna jer mu je granica spuštena 8,5→7,5, 7 stavki), '
  'pa 30 novih bez Reala po ponudi 14:15 (r18d1-25..54: 20 osmica × 100 + 10 desetki × 50; Kabengele P, Mirotić S, Bryant P podignuti → van; Brown van). '
