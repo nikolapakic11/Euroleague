@@ -35,3 +35,9 @@
 - Rezerva 27 + 19 = 3.650 (`_ostatak_46.txt`): 8 od 50 (16%), očekivano čistih 0,33.
 
 ## 14:25 — odigrano i 30 tiketa ostatka. Ukupno 54 tiketa = 4.850 din, upisano u aplikaciju kao r18d1-01..54 (fond dobitak).
+
+## 17:58 — Real vraćen u ponudu (`2026-12-17_c.json`), Nikola pita šta još za 1.650
+- Real: sve P granice podignute za 1 (Abalde za 2) → van po pravilu; ostaju samo Campazzo A 5,5 (1,70) i Tavares P 8,5 (1,92).
+- I van Reala 16 stavki pomereno ka preko (Juzang, Horton-Tucker, Waters, Shorts, Valančiūnas...). Bazen 44 A stavke, skoro sve već na 8–10 od 54 tiketa.
+- Dodatak 13 osmica × 100 + 7 desetki × 50 = 1.650 (`plan_admiral_17dec_dodatak_20.txt`), uravnoteženo sa 54 odigrana: najčešća stavka 9 od 56 osmica (16%). Očekivano čistih 0,15.
+- Preporuka: ne igrati (isti igrači, dan bi bio 6.500 umesto dogovorenih 6.000).
