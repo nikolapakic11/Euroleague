@@ -30,5 +30,6 @@
 ## 14:15 — nova ponuda (`baza/ponude/admiral/2026-12-17_b.json`), Real i dalje van ponude
 - Promene prema 13:27: Brown P 8,5→7,5; Kabengele P 13,5→14,5 i Mirotić S 2,5→3,5 (podignute, van); Bryant P 15,5 kvota 1,80→1,92 (filter „granica podignuta“, van).
 - Ostatak bez Reala: `ravnomerno.py --min-p 0.53 --b-po-tiketu 0 --s-po-tiketu 0`, pa `b1415/uravnotezi.py` (zamene da se stavke ravnomerno rasporede i sa već odigranim tiketima).
+- Brown (P 7,5, spuštena) izbačen kao i u jutarnjim zamenama.
 - Predlog 20 osmica × 100 + 10 desetki × 50 = 2.500 (`plan_admiral_17dec_ostatak_30.txt`): najčešća stavka na 7 od 43 osmice (16%), očekivano čistih 0,23.
 - Rezerva 27 + 19 = 3.650 (`_ostatak_46.txt`): 8 od 50 (16%), očekivano čistih 0,33.
