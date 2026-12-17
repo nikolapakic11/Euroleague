@@ -12,3 +12,8 @@
 - Model: očekivano čistih 0,55, bar jedan čist 37%, parovi tiketa dele u proseku 1,08 stavki.
 - Provera: sve kvote ≥ 1,65, najviše jedna < 1,70 po tiketu, nijedan igrač dvaput na istom tiketu.
 - Ako stigne svežija ponuda pre 18:55, plan se pravi ponovo (`--ranija` ponuda 13:27).
+
+## 13:41 — Sterling Brown P spuštena 8,5 → 7,5
+- Bio na tiketima 14, 15, 26, 28, 30, 38, 50, 59, 65, 67. Tiket 14 odigran bez njega (7 stavki).
+- Zamene: 15 Hoard P 7,5; 26 Sako P 6,5; 28 Clyburn P 11,5; 30 Tubelis P 13,5; 38 Okobo A 4,5; 50 Shields P 11,5; 59 Luwawu-Cabarrot P 11,5; 65 Waters A 4,5; 67 Maledon P 17,5.
+- `minusi/planovi/plan_admiral_70_17dec.txt` je sada plan kako se igra (svih 70); `_od15` su samo neodigrani tiketi 15–70.
