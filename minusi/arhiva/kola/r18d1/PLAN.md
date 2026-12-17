@@ -17,3 +17,6 @@
 - Bio na tiketima 14, 15, 26, 28, 30, 38, 50, 59, 65, 67. Tiket 14 odigran bez njega (7 stavki).
 - Zamene: 15 Hoard P 7,5; 26 Sako P 6,5; 28 Clyburn P 11,5; 30 Tubelis P 13,5; 38 Okobo A 4,5; 50 Shields P 11,5; 59 Luwawu-Cabarrot P 11,5; 65 Waters A 4,5; 67 Maledon P 17,5.
 - `minusi/planovi/plan_admiral_70_17dec.txt` je sada plan kako se igra (svih 70); `_od15` su samo neodigrani tiketi 15–70.
+
+## 13:50 — Admiral skinuo igrače Reala
+- Odigrani tiketi 1–15. Tiketi bez Reala (17, 19, 28, 35, 36, 43, 45, 47, 68) u `plan_admiral_17dec_bez_reala.txt`; ostali (46) u `plan_admiral_17dec_sa_realom.txt`, čekaju povratak ponude.
