@@ -21,3 +21,8 @@
 ## 13:50 — Admiral skinuo igrače Reala
 - Odigrani tiketi 1–15. Tiketi bez Reala (17, 19, 28, 35, 36, 43, 45, 47, 68) u `plan_admiral_17dec_bez_reala.txt`; ostali (46) u `plan_admiral_17dec_sa_realom.txt`, čekaju povratak ponude.
 - 13:53 odigrano i 9 tiketa bez Reala. Ukupno odigrano 24 tiketa: 1–15, 17, 19, 28, 35, 36, 43, 45, 47, 68 (tiket 14 sa 7 stavki, bez Browna) = 2.250 din.
+
+## 14:10 — vesti o Realu (zašto su igrači skinuti)
+- Luwawu-Cabarrot: uganuće desnog skočnog zgloba, ne igra protiv Valencije (OKDiario 13:24). Na odigranim tiketima 4 i 11 → stavka se poništava.
+- Abalde, Jantunen, Sarr upitni (La Razón). Procida ranije izostao zbog virusa.
+- TLC i Jantunen dodati u van.txt. Kad se Real vrati, 46 neodigranih tiketa se pravi ponovo iz nove ponude (povišene granice ne ulaze).
