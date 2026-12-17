@@ -33,3 +33,5 @@
 - Brown (P 7,5, spuštena) izbačen kao i u jutarnjim zamenama.
 - Predlog 20 osmica × 100 + 10 desetki × 50 = 2.500 (`plan_admiral_17dec_ostatak_30.txt`): najčešća stavka na 7 od 43 osmice (16%), očekivano čistih 0,23.
 - Rezerva 27 + 19 = 3.650 (`_ostatak_46.txt`): 8 od 50 (16%), očekivano čistih 0,33.
+
+## 14:25 — odigrano i 30 tiketa ostatka. Ukupno 54 tiketa = 4.750 din, upisano u aplikaciju kao r18d1-01..54 (fond dobitak).
