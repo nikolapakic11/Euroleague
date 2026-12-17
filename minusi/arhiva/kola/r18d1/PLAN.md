@@ -41,3 +41,4 @@
 - I van Reala 16 stavki pomereno ka preko (Juzang, Horton-Tucker, Waters, Shorts, Valančiūnas...). Bazen 44 A stavke, skoro sve već na 8–10 od 54 tiketa.
 - Dodatak 13 osmica × 100 + 7 desetki × 50 = 1.650 (`plan_admiral_17dec_dodatak_20.txt`), uravnoteženo sa 54 odigrana: najčešća stavka 9 od 56 osmica (16%). Očekivano čistih 0,15.
 - Preporuka: ne igrati (isti igrači, dan bi bio 6.500 umesto dogovorenih 6.000).
+- 18:03 Nikola traži više raznovrsnosti, i stavke sa podignutom granicom. Novi dodatak (`c1758/raznovrsno.py 0.52 13 7`): bazen 61 stavka (procena ≥ 0,52, uključene podignute; van samo TLC i Jantunen), svaka stavka na 3–4 od 20 tiketa, biraju se najmanje korišćene danas. 10 stavki prvi put danas (Real P, Kabengele P 14,5, Sako P 5,5, Brown P 7,5, Wainright, Blossomgame). Očekivano čistih 0,14.
