@@ -8,3 +8,7 @@ Nikola: budžet 6.000, imperativ raznovrsnost, bolji igrači malo češće ali n
 - Model: očekivano čistih 0,64, bar jedan čist 48%, parovi tiketa dele u proseku 0,86 stavki.
 - Povrede: Eurohoops R18 (petak) + basketnews, `povrede.json`. Niko iz ponude nije van.
 - Pre igranja: svežija ponuda → provera podignutih granica (`izbor.py --ranija 2026-12-18_a.json`) i zamene.
+
+## 12:20 — ponuda b (`2026-12-18_b.json`)
+- Promene: Dozier P 5,5 kvota ispod 1,90→1,98 (procena 0,573→0,561), Lessort P 10,5 1,91→1,96 (0,541→0,534), Jekiri S (nije u planu).
+- Nijedna granica nije pomerena, filter „granica podignuta“ prazan. Obe stavke ostaju; u planu ažurirane kvote (15 mesta).
