@@ -1,0 +1,296 @@
+{
+ "kolo": 18,
+ "at": "18.12.2026. 11:45, Eurohoops R18 (petak) + basketnews",
+ "izvori": [
+  "https://www.eurohoops.net/en/euroleague/2051694/injury-report-round-18-punter-questionable-hayes-davis-walker-out-vezenkov-returns-euroleague/",
+  "https://basketnews.com/news-212393-euroleague-injury-report-updated.html"
+ ],
+ "igraci": {
+  "collin malcolm": {
+   "tim": "IST",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "ercan osmani": {
+   "tim": "IST",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "david mutaf": {
+   "tim": "IST",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "isaia cordinier": {
+   "tim": "IST",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "mike james": {
+   "tim": "IST",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "ruzgar fenemen": {
+   "tim": "IST",
+   "stanje": "van",
+   "tekst": "Out, odluka trenera (basketnews)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "marko guduric": {
+   "tim": "MIL",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "devin booker": {
+   "tim": "MIL",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "nicola akele": {
+   "tim": "MIL",
+   "stanje": "upitan",
+   "tekst": "Doubtful, odluka trenera (basketnews)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "diego flaccadori": {
+   "tim": "MIL",
+   "stanje": "upitan",
+   "tekst": "Doubtful, odluka trenera (basketnews)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "kostas papanikolaou": {
+   "tim": "OLY",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "tyler dorsey": {
+   "tim": "OLY",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "jean montero": {
+   "tim": "OLY",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "sasha vezenkov": {
+   "tim": "OLY",
+   "stanje": "igra",
+   "tekst": "Available R18 (Eurohoops)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "bryant dunston": {
+   "tim": "OLY",
+   "stanje": "igra",
+   "tekst": "Available R18 (Eurohoops)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "luca vildoza": {
+   "tim": "PAR",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "marjon beauchamp": {
+   "tim": "MUN",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "vladimir lucic": {
+   "tim": "MUN",
+   "stanje": "upitan",
+   "tekst": "Uncertain/doubtful (basketnews)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "kilian fischer": {
+   "tim": "MUN",
+   "stanje": "upitan",
+   "tekst": "Uncertain/doubtful (basketnews)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "nigel hayes davis": {
+   "tim": "PAN",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "konstantinos mitoglou": {
+   "tim": "PAN",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "eleftherios mantzoukas": {
+   "tim": "PAN",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "jared butler": {
+   "tim": "RED",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops/basketnews)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "nikola djurisic": {
+   "tim": "RED",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops/basketnews)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "stefan miljenovic": {
+   "tim": "RED",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops/basketnews)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "semi ojeleye": {
+   "tim": "RED",
+   "stanje": "upitan",
+   "tekst": "Uncertain (basketnews), povređen na treningu",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "patrick baldwin": {
+   "tim": "RED",
+   "stanje": "upitan",
+   "tekst": "Uncertain (basketnews), povređen na treningu",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "lonnie walker": {
+   "tim": "BES",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "ante zizic": {
+   "tim": "BES",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "berk ugurlu": {
+   "tim": "BES",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "metecan birsen": {
+   "tim": "BES",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "wenyen gabriel": {
+   "tim": "BES",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "zacharie perrin": {
+   "tim": "BAS",
+   "stanje": "upitan",
+   "tekst": "Doubtful/uncertain (basketnews)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "kenneth faried": {
+   "tim": "BAS",
+   "stanje": "upitan",
+   "tekst": "Doubtful/uncertain (basketnews)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "damion baugh": {
+   "tim": "BAS",
+   "stanje": "upitan",
+   "tekst": "Doubtful/uncertain (basketnews)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "clement frisch": {
+   "tim": "BAS",
+   "stanje": "upitan",
+   "tekst": "Doubtful/uncertain (basketnews)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "tyson etienne": {
+   "tim": "PRS",
+   "stanje": "van",
+   "tekst": "Izostao u rundama 15–17 (Eurohoops)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "maozinha pereira": {
+   "tim": "PRS",
+   "stanje": "van",
+   "tekst": "Izostao u rundama 15–17 (Eurohoops)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "justin minaya": {
+   "tim": "BAR",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "josh nebo": {
+   "tim": "BAR",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "yoan makoundou": {
+   "tim": "BAR",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "kevin punter": {
+   "tim": "BAR",
+   "stanje": "upitan",
+   "tekst": "Questionable (Eurohoops)",
+   "izvor": "eurohoops/basketnews 18.12."
+  },
+  "davide casarin": {
+   "tim": "VIR",
+   "stanje": "van",
+   "tekst": "Out (Eurohoops R18)",
+   "izvor": "eurohoops/basketnews 18.12."
+  }
+ },
+ "timovi": {
+  "MIL": {
+   "bez_izvestaja": true
+  },
+  "MUN": {
+   "bez_izvestaja": true
+  },
+  "RED": {
+   "bez_izvestaja": true
+  },
+  "BAS": {
+   "bez_izvestaja": true
+  },
+  "PRS": {
+   "bez_izvestaja": true
+  }
+ },
+ "novi": {
+  "zerik onyema": {
+   "tim": "MIL"
+  },
+  "shaquielle mckissic": {
+   "tim": "OLY"
+  },
+  "dain dainja": {
+   "tim": "BAR"
+  }
+ }
+}
