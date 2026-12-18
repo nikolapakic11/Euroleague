@@ -1,0 +1,38 @@
+UTAKMICE (ukupno poena):
+  171 HAPOEL IBI TEL AVIV – ZALGIRIS KAUNAS: 219
+  172 LDLC ASVEL VILLEURBANN – DUBAI BASKETBALL: 186
+  173 FENERBAHCE TARFIN ISTA – MACCABI RAPYD TEL AVIV: 183
+  174 REAL MADRID – VALENCIA BASKET: 208
+
+CELA PONUDA (ispod)
+sve                                        n=119  prošlo 45.4%  očekivano 49.5%
+  P                                        n= 66  prošlo 40.9%  očekivano 50.2%
+  A                                        n= 21  prošlo 61.9%  očekivano 51.3%
+  S                                        n= 32  prošlo 43.8%  očekivano 46.9%
+  kvota ispod >= 1.65                      n=113  prošlo 44.2%  očekivano 49.0%
+  tržište 0.00-0.50                        n= 45  prošlo 42.2%  očekivano 45.0%
+  tržište 0.50-0.53                        n= 44  prošlo 45.5%  očekivano 50.5%
+  tržište 0.53-0.56                        n= 23  prošlo 43.5%  očekivano 53.7%
+  tržište 0.56-1.00                        n=  7  prošlo 71.4%  očekivano 58.6%
+
+NAŠ BAZEN
+izbor (sel_sve_c, svi)                     n=105  prošlo 43.8%  očekivano 49.5%
+sloj A (P/A, procena >= 0.545)             n= 56  prošlo 41.1%  očekivano 56.2%
+sloj B (P/A, 0.53-0.545)                   nema
+sloj S (skokovi, tržište >= 0.53)          n=  3  prošlo 100.0%  očekivano 59.7%
+stavke u planu (različite)                 n= 67  prošlo 41.8%
+plan, po mestima na tiketima               n=604  prošlo 37.4%
+samo tržište: top 58 P/A po tržištu        n= 57  prošlo 43.9%  očekivano 51.5%
+
+PO UTAKMICI (cela ponuda / sloj A):
+  171 ukupno 219 | ponuda 13/29 (45%) | sloj A 6/14 (43%)
+  172 ukupno 186 | ponuda 13/28 (46%) | sloj A 4/13 (31%)
+  173 ukupno 183 | ponuda 9/27 (33%) | sloj A 3/14 (21%)
+  174 ukupno 208 | ponuda 19/35 (54%) | sloj A 10/15 (67%)
+
+SAJT (2026-12-17):
+Traceback (most recent call last):
+  File "/home/claude/euroleague/minusi/analiza/2026-12-11/vece.py", line 93, in <module>
+    d = json.load(open(f'{K}/procene/predlozi/kolo{ARG.kolo}.json'))
+                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/euroleague/procene/predlozi/kolo18.json'
