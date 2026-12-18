@@ -1,0 +1,6 @@
+naš (sastav, kapa 2 po utakmici): čistih prosek 0.85 (0:8, 1:8, 2+:4) | dan prosek +6,416, medijana +2,752, u plusu 11/20
+sastav bez kape po utakmici: čistih prosek 0.90 (0:6, 1:11, 2+:3) | dan prosek +7,896, medijana +5,350, u plusu 13/20
+sastav samo poeni (bez A): čistih prosek 1.70 (0:3, 1:7, 2+:10) | dan prosek +20,957, medijana +18,780, u plusu 17/20
+ravnomerno A>=0.545: čistih prosek 0.90 (0:8, 1:7, 2+:5) | dan prosek +12,705, medijana +11,872, u plusu 12/20
+ravnomerno A>=0.545 + 1 skok: čistih prosek 2.00 (0:0, 1:0, 2+:20) | dan prosek +45,558, medijana +45,558, u plusu 20/20
+ravnomerno A>=0.58 (uži): čistih prosek 0.00 (0:20, 1:0, 2+:0) | dan prosek -5,970, medijana -6,000, u plusu 0/20

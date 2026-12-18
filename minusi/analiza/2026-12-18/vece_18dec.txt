@@ -1,0 +1,42 @@
+UTAKMICE (ukupno poena):
+  175 CRVENA ZVEZDA MERIDIAN – BESIKTAS FUZUL ISTANBU: 186
+  176 ANADOLU EFES ISTANBUL – ARMANI OLIMPIA MILAN: 149
+  177 KOSNER BASKONIA VITORI – PARIS BASKETBALL: 183
+  178 FC BARCELONA – VIRTUS BOLOGNA: 203
+  179 FC BAYERN MUNICH – PANATHINAIKOS AKTOR AT: 155
+  180 OLYMPIACOS PIRAEUS – PARTIZAN MOZZART BET B: 151
+
+CELA PONUDA (ispod)
+sve                                        n=172  prošlo 58.7%  očekivano 49.6%
+  P                                        n= 87  prošlo 58.6%  očekivano 50.3%
+  A                                        n= 36  prošlo 44.4%  očekivano 48.0%
+  S                                        n= 49  prošlo 69.4%  očekivano 49.6%
+  kvota ispod >= 1.65                      n=160  prošlo 60.0%  očekivano 48.9%
+  tržište 0.00-0.50                        n= 70  prošlo 58.6%  očekivano 45.4%
+  tržište 0.50-0.53                        n= 62  prošlo 69.4%  očekivano 50.5%
+  tržište 0.53-0.56                        n= 28  prošlo 42.9%  očekivano 54.1%
+  tržište 0.56-1.00                        n= 12  prošlo 41.7%  očekivano 58.6%
+
+NAŠ BAZEN
+izbor (sel_sve_c, svi)                     n=167  prošlo 59.9%  očekivano 49.3%
+sloj A (P/A, procena >= 0.545)             n= 82  prošlo 58.5%  očekivano 56.5%
+sloj B (P/A, 0.53-0.545)                   nema
+sloj S (skokovi, tržište >= 0.53)          n=  9  prošlo 55.6%  očekivano 59.8%
+stavke u planu (različite)                 n= 82  prošlo 58.5%
+plan, po mestima na tiketima               n=572  prošlo 60.5%
+samo tržište: top 85 P/A po tržištu        n= 83  prošlo 60.2%  očekivano 51.0%
+
+PO UTAKMICI (cela ponuda / sloj A):
+  175 ukupno 186 | ponuda 11/26 (42%) | sloj A 7/15 (47%)
+  176 ukupno 149 | ponuda 17/29 (59%) | sloj A 9/14 (64%)
+  177 ukupno 183 | ponuda 14/23 (61%) | sloj A 5/8 (62%)
+  178 ukupno 203 | ponuda 17/27 (63%) | sloj A 7/13 (54%)
+  179 ukupno 155 | ponuda 21/32 (66%) | sloj A 12/18 (67%)
+  180 ukupno 151 | ponuda 21/35 (60%) | sloj A 8/14 (57%)
+
+SAJT (2026-12-18):
+Traceback (most recent call last):
+  File "/home/claude/euroleague/minusi/analiza/2026-12-11/vece.py", line 93, in <module>
+    d = json.load(open(f'{K}/procene/predlozi/kolo{ARG.kolo}.json'))
+                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/euroleague/procene/predlozi/kolo18.json'
