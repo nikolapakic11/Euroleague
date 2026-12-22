@@ -1,0 +1,255 @@
+{
+ "kolo": 19,
+ "at": "22.12.2026. 13:00, Eurohoops R19 (ažurirano 22.12. 06:56 UTC) + basketnews 21.12.",
+ "izvori": [
+  "https://www.eurohoops.net/en/euroleague/2053537/injury-report-round-19-zizic-returns-alston-marinkovic-out/",
+  "https://basketnews.com/news-212393-euroleague-injury-report-updated.html"
+ ],
+ "igraci": {
+  "lonnie walker": {
+   "tim": "BES",
+   "stanje": "van",
+   "tekst": "Ruled out (R19)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "berk ugurlu": {
+   "tim": "BES",
+   "stanje": "van",
+   "tekst": "Ruled out (R19)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "metecan birsen": {
+   "tim": "BES",
+   "stanje": "van",
+   "tekst": "Ruled out (R19)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "wenyen gabriel": {
+   "tim": "BES",
+   "stanje": "van",
+   "tekst": "Ruled out (R19)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "devon dotson": {
+   "tim": "BES",
+   "stanje": "igra",
+   "tekst": "Available R19",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "ante zizic": {
+   "tim": "BES",
+   "stanje": "igra",
+   "tekst": "Available R19",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "nicolo melli": {
+   "tim": "ULK",
+   "stanje": "van",
+   "tekst": "Ruled out (R19)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "braxton key": {
+   "tim": "ULK",
+   "stanje": "van",
+   "tekst": "Ruled out (R19)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "luca vildoza": {
+   "tim": "PAR",
+   "stanje": "van",
+   "tekst": "Ruled out (R19)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "vanja marinkovic": {
+   "tim": "PAR",
+   "stanje": "van",
+   "tekst": "Ruled out (R19)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "oz blayzer": {
+   "tim": "HTA",
+   "stanje": "van",
+   "tekst": "Out (basketnews)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "tamir blatt": {
+   "tim": "HTA",
+   "stanje": "van",
+   "tekst": "Out (basketnews)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "tyler ennis": {
+   "tim": "HTA",
+   "stanje": "van",
+   "tekst": "Out (basketnews)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "guy palatin": {
+   "tim": "HTA",
+   "stanje": "van",
+   "tekst": "Out (basketnews)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "jared butler": {
+   "tim": "HTA",
+   "stanje": "upitan",
+   "tekst": "Uncertain (basketnews)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "bruno caboclo": {
+   "tim": "HTA",
+   "stanje": "upitan",
+   "tekst": "Uncertain (basketnews)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "bar timor": {
+   "tim": "HTA",
+   "stanje": "upitan",
+   "tekst": "Uncertain (basketnews)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "marjon beauchamp": {
+   "tim": "MUN",
+   "stanje": "van",
+   "tekst": "Out (operacija palca)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "kilian fischer": {
+   "tim": "MUN",
+   "stanje": "upitan",
+   "tekst": "Uncertain (basketnews)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "niels giffey": {
+   "tim": "MUN",
+   "stanje": "upitan",
+   "tekst": "Uncertain (basketnews)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "justus hollatz": {
+   "tim": "MUN",
+   "stanje": "upitan",
+   "tekst": "Uncertain (basketnews)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "kostas papanikolaou": {
+   "tim": "OLY",
+   "stanje": "van",
+   "tekst": "Ruled out (R19)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "tyler dorsey": {
+   "tim": "OLY",
+   "stanje": "van",
+   "tekst": "Ruled out (R19)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "jean montero": {
+   "tim": "OLY",
+   "stanje": "van",
+   "tekst": "Ruled out (R19)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "mathis dossou yovo": {
+   "tim": "ASV",
+   "stanje": "van",
+   "tekst": "Out (list)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "yves pons": {
+   "tim": "ASV",
+   "stanje": "van",
+   "tekst": "Out (list)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "patty mills": {
+   "tim": "ASV",
+   "stanje": "igra",
+   "tekst": "Vratili se (R19)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "jae crowder": {
+   "tim": "ASV",
+   "stanje": "igra",
+   "tekst": "Vratili se (R19)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "justin minaya": {
+   "tim": "BAR",
+   "stanje": "van",
+   "tekst": "Out (list)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "josh nebo": {
+   "tim": "BAR",
+   "stanje": "van",
+   "tekst": "Out (list)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "yoan makoundou": {
+   "tim": "BAR",
+   "stanje": "van",
+   "tekst": "Out (list)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "abdu kone": {
+   "tim": "BAR",
+   "stanje": "upitan",
+   "tekst": "Uncertain (basketnews)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "juan nunez": {
+   "tim": "BAR",
+   "stanje": "upitan",
+   "tekst": "Uncertain (basketnews)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "derrick alston": {
+   "tim": "VIR",
+   "stanje": "van",
+   "tekst": "Ruled out (R19)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "davide casarin": {
+   "tim": "VIR",
+   "stanje": "van",
+   "tekst": "Ruled out (R19)",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "timothe luwawu cabarrot": {
+   "tim": "MAD",
+   "stanje": "van",
+   "tekst": "Out",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "gabriel deck": {
+   "tim": "MAD",
+   "stanje": "van",
+   "tekst": "Out",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  },
+  "usman garuba": {
+   "tim": "MAD",
+   "stanje": "van",
+   "tekst": "Out",
+   "izvor": "eurohoops R19 22.12. + basketnews 21.12."
+  }
+ },
+ "timovi": {
+  "HTA": {
+   "bez_izvestaja": true
+  },
+  "ASV": {
+   "bez_izvestaja": true
+  },
+  "BAR": {
+   "bez_izvestaja": true
+  },
+  "MUN": {
+   "bez_izvestaja": true
+  },
+  "MAD": {
+   "bez_izvestaja": true
+  }
+ }
+}
