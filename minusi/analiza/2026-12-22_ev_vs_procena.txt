@@ -1,0 +1,16 @@
+N=20 po proceni                                 mesta   640 prošlo 54.5% prosečna kvota 1.954 povrat po paru 1.061 | 8 parova: šansa 0.78%, povrat ~1.61
+N=20 po vrednosti, procena>=0.54                mesta   624 prošlo 54.6% prosečna kvota 2.041 povrat po paru 1.109 | 8 parova: šansa 0.80%, povrat ~2.29
+N=20 po vrednosti, procena>=0.54, kvota<=2.20   mesta   622 prošlo 56.4% prosečna kvota 2.001 povrat po paru 1.126 | 8 parova: šansa 1.03%, povrat ~2.58
+N=30 po proceni                                 mesta   939 prošlo 55.5% prosečna kvota 1.948 povrat po paru 1.077 | 8 parova: šansa 0.90%, povrat ~1.81
+N=30 po vrednosti, procena>=0.54                mesta   910 prošlo 55.5% prosečna kvota 2.007 povrat po paru 1.108 | 8 parova: šansa 0.90%, povrat ~2.28
+N=30 po vrednosti, procena>=0.54, kvota<=2.20   mesta   905 prošlo 56.4% prosečna kvota 1.977 povrat po paru 1.111 | 8 parova: šansa 1.02%, povrat ~2.33
+N=40 po proceni                                 mesta  1229 prošlo 55.7% prosečna kvota 1.944 povrat po paru 1.078 | 8 parova: šansa 0.92%, povrat ~1.82
+N=40 po vrednosti, procena>=0.54                mesta  1171 prošlo 55.2% prosečna kvota 1.983 povrat po paru 1.091 | 8 parova: šansa 0.86%, povrat ~2.01
+N=40 po vrednosti, procena>=0.54, kvota<=2.20   mesta  1159 prošlo 55.7% prosečna kvota 1.960 povrat po paru 1.092 | 8 parova: šansa 0.93%, povrat ~2.02
+dana 32
+poeni ispod 1.80, procena>=0: n=121 prošlo 49.6% povrat 0.884
+poeni ispod 1.80, procena>=0.56: n=10 prošlo 50.0% povrat 0.892
+poeni ispod 1.80, procena>=0.58: n=3 prošlo 33.3% povrat 0.597
+svi P/A ispod 1.80, procena>=0: n=309 prošlo 56.3% povrat 0.976
+svi P/A ispod 1.80, procena>=0.56: n=91 prošlo 59.3% povrat 1.017
+svi P/A ispod 1.80, procena>=0.58: n=45 prošlo 55.6% povrat 0.950
