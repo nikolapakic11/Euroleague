@@ -1,0 +1,114 @@
+{
+ "dan": "2026-12-22",
+ "upisano": "22.12.2026. 14:48",
+ "izbaceni": [
+  {
+   "k": "wendell moore",
+   "ime": "Wendell Moore",
+   "tim": "VIR",
+   "s": "S",
+   "l": 3.5,
+   "kvota": 1.75,
+   "kl": "mozzart",
+   "pp": 0.6199,
+   "fer": 0.5502,
+   "msig": 0.1271
+  },
+  {
+   "k": "wade baldwin",
+   "ime": "Wade Baldwin Iv",
+   "tim": "ULK",
+   "s": "S",
+   "l": 3.5,
+   "kvota": 1.65,
+   "kl": "mozzart",
+   "pp": 0.618,
+   "fer": 0.5657,
+   "msig": 0.3109
+  },
+  {
+   "k": "rokas jokubaitis",
+   "ime": "Rokas Jokubaitis",
+   "tim": "MUN",
+   "s": "A",
+   "l": 4.5,
+   "kvota": 1.7,
+   "kl": "admiral",
+   "pp": 0.5984,
+   "fer": 0.5423,
+   "msig": 0.3444
+  },
+  {
+   "k": "olivier nkamhoua",
+   "ime": "Olivier Nkamhoua",
+   "tim": "BAR",
+   "s": "S",
+   "l": 4.5,
+   "kvota": 1.65,
+   "kl": "admiral",
+   "pp": 0.5955,
+   "fer": 0.5576,
+   "msig": -0.1902
+  },
+  {
+   "k": "david dejulius",
+   "ime": "David Dejulius",
+   "tim": "BES",
+   "s": "A",
+   "l": 3.5,
+   "kvota": 1.85,
+   "kl": "admiral",
+   "pp": 0.5951,
+   "fer": 0.5,
+   "msig": 0.234
+  },
+  {
+   "k": "theo maledon",
+   "ime": "Theo Maledon",
+   "tim": "MAD",
+   "s": "S",
+   "l": 3.5,
+   "kvota": 1.65,
+   "kl": "mozzart",
+   "pp": 0.5894,
+   "fer": 0.5657,
+   "msig": 0.1922
+  },
+  {
+   "k": "ish wainright",
+   "ime": "Ish Wainright",
+   "tim": "HTA",
+   "s": "P",
+   "l": 5.5,
+   "kvota": 2.0,
+   "kl": "mozzart",
+   "pp": 0.5861,
+   "fer": 0.492,
+   "msig": 0.1626
+  },
+  {
+   "k": "shavon shields",
+   "ime": "Shavon Shields",
+   "tim": "ULK",
+   "s": "P",
+   "l": 13.5,
+   "kvota": 1.91,
+   "kl": "admiral",
+   "pp": 0.5838,
+   "fer": 0.5013,
+   "msig": 0.2711
+  },
+  {
+   "k": "mbaye ndiaye",
+   "ime": "Mbaye Ndiaye",
+   "tim": "OLY",
+   "s": "P",
+   "l": 6.5,
+   "kvota": 1.8,
+   "kl": "mozzart",
+   "pp": 0.5805,
+   "fer": 0.5302,
+   "msig": -0.3637
+  }
+ ]
+}
