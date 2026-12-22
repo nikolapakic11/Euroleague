@@ -1,0 +1,32 @@
+poena po utakmici: {181: 161, 182: 191, 183: 178, 184: 165, 185: 218}
+CELA PONUDA (minusi):
+  sve P/A                            n=102 prošlo 43% | prag 54%
+  stat P                             n= 71 prošlo 42% | prag 53%
+  stat A                             n= 31 prošlo 45% | prag 55%
+  stat S                             n= 43 prošlo 49% | prag 52%
+  utakmica 181 (161 poena) P/A       n= 20 prošlo 50% | prag 53%
+  utakmica 182 (191 poena) P/A       n= 21 prošlo 43% | prag 53%
+  utakmica 183 (178 poena) P/A       n= 20 prošlo 55% | prag 55%
+  utakmica 184 (165 poena) P/A       n= 20 prošlo 45% | prag 53%
+  utakmica 185 (218 poena) P/A       n= 21 prošlo 24% | prag 53%
+BAZEN (izbor posle Mozzarta):
+  sve                                n= 92 prošlo 40% | prag 53%
+  procena 0-0.52                     n= 25 prošlo 36% | prag 50%
+  procena 0.52-0.54                  n= 24 prošlo 42% | prag 52%
+  procena 0.54-0.56                  n= 23 prošlo 39% | prag 54%
+  procena 0.56-0.58                  n= 16 prošlo 50% | prag 55%
+  procena 0.58-1                     n=  4 prošlo 25% | prag 57%
+  kvota 1.5-1.8                      n= 19 prošlo 37% | prag 57%
+  kvota 1.8-2.0                      n= 56 prošlo 41% | prag 53%
+  kvota 2.0-9                        n= 17 prošlo 41% | prag 49%
+PLAN (sva mesta):
+  sve                                n=323 prošlo 42% | prag 54%
+  procena 0-0.54                     n=108 prošlo 44% | prag 52%
+  procena 0.54-0.56                  n= 96 prošlo 35% | prag 54%
+  procena 0.56-1                     n=119 prošlo 46% | prag 56%
+  utakmica 181                       n= 65 prošlo 46% | prag 52%
+  utakmica 182                       n= 72 prošlo 40% | prag 54%
+  utakmica 183                       n= 43 prošlo 35% | prag 54%
+  utakmica 184                       n= 71 prošlo 63% | prag 55%
+  utakmica 185                       n= 72 prošlo 24% | prag 54%
+najskuplji promašaji (mesta): [('Aliou Diarra', 'P', 12.5, 7), ('Rasheed Bello', 'A', 3.5, 7), ('Antonio Blakeney', 'P', 12.5, 7), ('Jaime Pradilla', 'P', 5.5, 7), ('Mbaye Ndiaye', 'P', 6.5, 7), ('David DeJulius', 'A', 3.5, 7), ('Austin Wiley', 'P', 6.5, 7), ('Patty Mills', 'P', 13.5, 6), ('Andres Feliz', 'P', 11.5, 5), ('Daniel Oturu', 'P', 11.5, 5)]
