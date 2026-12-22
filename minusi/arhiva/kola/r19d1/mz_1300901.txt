@@ -1,0 +1,28 @@
+A.Obst|P|10.5/2.41/1.5;12.5/1.85/1.95;14.5/1.5/2.41
+A.Vezenkov|P|17.5/2.29/1.55;19.5/1.9/1.9;21.5/1.55/2.29
+A.Wiley|P|5.5/1.9/1.9
+C.Joseph|P|7.5/1.9/1.9
+C.Miller-McIntyre|P|5.5/1.9/1.9
+Du.Washington|P|15.5/1.9/1.9;13.5/2.41/1.5;17.5/1.5/2.41
+E.Fournier|P|15.5/2.29/1.55;17.5/1.9/1.9;19.5/1.55/2.29
+J.Jessup|P|7.5/1.95/1.85
+J.Thiemann|P|7.5/1.9/1.9
+M.Ndiaye|P|6.5/1.8/2
+O.da Silva|P|4.5/1.9/1.9
+R.Jokubaitis|P|6.5/1.95/1.85
+T.Ward|P|7.5/1.95/1.85
+Tyr.Jones|P|6.5/1.8/2
+A.Vezenkov|S|6.5/1.65/2.11
+A.Wiley|S|5.5/2.2/1.6
+C.Miller-McIntyre|S|2.5/1.75/1.95
+Du.Washington|S|2.5/1.85/1.85
+E.Fournier|S|2.5/1.95/1.75
+J.Thiemann|S|4.5/1.95/1.75
+O.da Silva|S|3.5/1.55/2.29
+T.Ward|S|3.5/1.95/1.75
+Tyr.Jones|S|4.5/1.85/1.85
+A.Obst|A|2.5/1.75/1.95
+C.Miller-McIntyre|A|5.5/1.65/2.11
+Du.Washington|A|2.5/1.75/1.95
+E.Fournier|A|3.5/2.1/1.65
+R.Jokubaitis|A|4.5/1.7/2.03
