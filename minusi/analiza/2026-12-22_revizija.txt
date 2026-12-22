@@ -1,0 +1,89 @@
+tiketa 2109 sa svim ishodima 2069 | parova bez ishoda 340
+2026-09: tiketa 134, uloženo 13,462, vraćeno (procena) 29,685, neto +16,222 (+121%), čistih 2, povraćaja 13
+2026-10: tiketa 844, uloženo 73,774, vraćeno (procena) 128,938, neto +55,165 (+75%), čistih 7, povraćaja 31
+2026-11: tiketa 660, uloženo 54,352, vraćeno (procena) 44,502, neto -9,850 (-18%), čistih 3, povraćaja 36
+2026-12: tiketa 431, uloženo 38,899, vraćeno (procena) 28,587, neto -10,312 (-27%), čistih 2, povraćaja 18
+UKUPNO: tiketa 2069, uloženo 180,487, vraćeno 231,712, neto +51,225 (+28%), čistih 14, povraćaja 98
+PAROVI (jedinstveni par = svako mesto na tiketu):
+  svi                          n=17596 prošlo 55.7% | tržište (fer) 49.8% | prag po kvoti 52.9%
+  stat P                       n=10563 prošlo 55.2% | tržište (fer) 50.4% | prag po kvoti 52.5%
+  stat A                       n= 3600 prošlo 58.1% | tržište (fer) 49.2% | prag po kvoti 53.8%
+  stat S                       n= 3433 prošlo 54.8% | tržište (fer) 48.5% | prag po kvoti 53.4%
+  kvota 1.6-1.7                n=  976 prošlo 59.1% | tržište (fer) 55.3% | prag po kvoti 60.5%
+  kvota 1.7-1.8                n= 1924 prošlo 55.9% | tržište (fer) 53.5% | prag po kvoti 57.3%
+  kvota 1.8-1.9                n= 4075 prošlo 57.8% | tržište (fer) 51.4% | prag po kvoti 54.4%
+  kvota 1.9-2.0                n= 7336 prošlo 55.0% | tržište (fer) 49.5% | prag po kvoti 51.9%
+  kvota 2.0-3                  n= 3235 prošlo 52.8% | tržište (fer) 45.1% | prag po kvoti 48.3%
+  mesec 2026-09                n= 1148 prošlo 59.7% | tržište (fer) nan% | prag po kvoti 52.9%
+  mesec 2026-10                n= 7177 prošlo 55.6% | tržište (fer) 49.5% | prag po kvoti 53.1%
+  mesec 2026-11                n= 5751 prošlo 56.8% | tržište (fer) 49.4% | prag po kvoti 52.5%
+  mesec 2026-12                n= 3520 prošlo 52.6% | tržište (fer) 50.6% | prag po kvoti 53.4%
+  dan 2026-11-24               n=  501 prošlo 58.3% | tržište (fer) 49.6% | prag po kvoti 52.6%
+  dan 2026-11-25               n=  508 prošlo 55.7% | tržište (fer) 47.7% | prag po kvoti 50.6%
+  dan 2026-12-03               n=  692 prošlo 55.3% | tržište (fer) 49.4% | prag po kvoti 52.3%
+  dan 2026-12-04               n=  307 prošlo 47.9% | tržište (fer) 49.7% | prag po kvoti 52.3%
+  dan 2026-12-10               n=  446 prošlo 46.0% | tržište (fer) 51.1% | prag po kvoti 54.1%
+  dan 2026-12-11               n=  240 prošlo 57.9% | tržište (fer) 50.9% | prag po kvoti 53.8%
+  dan 2026-12-15               n=  413 prošlo 69.2% | tržište (fer) 51.1% | prag po kvoti 53.9%
+  dan 2026-12-16               n=  240 prošlo 50.0% | tržište (fer) 51.1% | prag po kvoti 54.1%
+  dan 2026-12-17               n=  604 prošlo 37.4% | tržište (fer) 50.9% | prag po kvoti 53.9%
+  dan 2026-12-18               n=  578 prošlo 59.9% | tržište (fer) 50.8% | prag po kvoti 53.5%
+  jedinstvene stavke           n= 2573 prošlo 56.4% | tržište (fer) 49.7% | prag po kvoti 52.8%
+bez ishoda (prvih 15): [('2026-12-22', 'Wade Baldwin'), ('2026-12-22', 'Marcus Carr'), ('2026-12-22', 'Carlik Jones'), ('2026-12-22', 'Justinian Jessup'), ('2026-12-22', 'Aliou Diarra'), ('2026-12-22', 'Duane Washington'), ('2026-12-22', 'Chuma Okeke'), ('2026-12-22', 'Andreas Obst'), ('2026-12-22', 'Shavon Shields'), ('2026-12-22', 'Rasheed Bello'), ('2026-12-22', 'Both Tut Gach'), ('2026-12-22', 'Scottie Wilbekin'), ('2026-12-22', 'Rokas Jokubaitis'), ('2026-12-22', 'Vasilije Micic'), ('2026-12-22', 'Theo Maledon')]
+poništeno (DNP): 494
+PO PROCENI (P/A, sva mesta; spojeno sa skup.json: 11776 od 14163 )
+  procena 0-0.53               n= 1432 prošlo 52.5% | tržište (fer) 51.9% | prag po kvoti 54.0%
+  procena 0.53-0.545           n= 1915 prošlo 53.8% | tržište (fer) 50.6% | prag po kvoti 53.1%
+  procena 0.545-0.56           n= 2335 prošlo 47.3% | tržište (fer) 50.6% | prag po kvoti 53.1%
+  procena 0.56-0.58            n= 3084 prošlo 61.9% | tržište (fer) 49.8% | prag po kvoti 52.6%
+  procena 0.58-1               n= 3010 prošlo 57.2% | tržište (fer) 48.9% | prag po kvoti 52.2%
+
+PO KVOTI, samo P/A:
+  kvota 1.6-1.7                n=  467 prošlo 59.3% | tržište (fer) 55.0% | prag po kvoti 60.2%
+  kvota 1.7-1.8                n= 1392 prošlo 57.2% | tržište (fer) 53.4% | prag po kvoti 57.1%
+  kvota 1.8-1.9                n= 3175 prošlo 58.0% | tržište (fer) 51.7% | prag po kvoti 54.5%
+  kvota 1.9-2.0                n= 6761 prošlo 55.1% | tržište (fer) 49.7% | prag po kvoti 51.9%
+  kvota 2.0-3                  n= 2345 prošlo 53.6% | tržište (fer) 46.0% | prag po kvoti 49.0%
+
+PO KVOTI, jedinstvene stavke P/A:
+  kvota 1.6-1.8                n=  243 prošlo 56.8% | tržište (fer) 53.8% | prag po kvoti 58.1%
+  kvota 1.8-3                  n= 1823 prošlo 56.4% | tržište (fer) 49.4% | prag po kvoti 52.0%
+
+Decembar bez 17.12:
+  dec bez 17.12                n= 2916 prošlo 55.8% | tržište (fer) 50.5% | prag po kvoti 53.3%
+NAŠI PAROVI P/A, povrat po paru (1.000 = nula):
+  svi P/A                        n=14163 prošlo 55.9% | prag 52.8% | povrat po paru 1.059
+  do 5.12 (staro slaganje)       n=11697 prošlo 56.7% | prag 52.7% | povrat po paru 1.077
+     P kvota 1.5-1.8             n=  251 prošlo 59.8% | prag 55.9% | povrat po paru 1.070
+     P kvota 1.8-2.0             n= 7331 prošlo 55.7% | prag 52.7% | povrat po paru 1.058
+     P kvota 2.0-9               n= 1055 prošlo 54.6% | prag 49.6% | povrat po paru 1.100
+     A kvota 1.5-1.8             n=  974 prošlo 62.2% | prag 59.0% | povrat po paru 1.055
+     A kvota 1.8-2.0             n=  984 prošlo 62.8% | prag 53.5% | povrat po paru 1.171
+     A kvota 2.0-9               n= 1095 prošlo 53.9% | prag 48.3% | povrat po paru 1.115
+  od 6.12 (ravnomerno)           n= 2466 prošlo 52.1% | prag 53.7% | povrat po paru 0.971
+     P kvota 1.5-1.8             n=  363 prošlo 49.3% | prag 56.3% | povrat po paru 0.876
+     P kvota 1.8-2.0             n= 1416 prošlo 53.6% | prag 52.8% | povrat po paru 1.018
+     P kvota 2.0-9               n=  147 prošlo 51.7% | prag 49.7% | povrat po paru 1.039
+     A kvota 1.5-1.8             n=  287 prošlo 53.7% | prag 58.6% | povrat po paru 0.916
+     A kvota 1.8-2.0             n=  205 prošlo 49.8% | prag 53.0% | povrat po paru 0.933
+     A kvota 2.0-9               n=   48 prošlo 29.2% | prag 49.5% | povrat po paru 0.591
+  od 6.12 bez 17.12              n= 1862 prošlo 56.8% | prag 53.7% | povrat po paru 1.062
+     P kvota 1.5-1.8             n=  284 prošlo 52.8% | prag 56.3% | povrat po paru 0.938
+     P kvota 1.8-2.0             n= 1056 prošlo 59.9% | prag 52.7% | povrat po paru 1.141
+     P kvota 2.0-9               n=   97 prošlo 58.8% | prag 49.7% | povrat po paru 1.182
+     A kvota 1.5-1.8             n=  202 prošlo 55.9% | prag 58.4% | povrat po paru 0.956
+     A kvota 1.8-2.0             n=  187 prošlo 48.7% | prag 53.0% | povrat po paru 0.914
+     A kvota 2.0-9               n=   36 prošlo 38.9% | prag 49.8% | povrat po paru 0.787
+NAŠI PAROVI P/A po proceni, povrat:
+  sve pcal 0-0.53                n= 1432 prošlo 52.5% | prag 54.0% | povrat po paru 0.967
+  sve pcal 0.53-0.55             n= 2754 prošlo 52.0% | prag 53.2% | povrat po paru 0.979
+  sve pcal 0.55-0.57             n= 3151 prošlo 52.8% | prag 52.7% | povrat po paru 1.003
+  sve pcal 0.57-0.6              n= 3549 prošlo 63.0% | prag 52.4% | povrat po paru 1.205
+  sve pcal 0.6-1                 n=  890 prošlo 48.2% | prag 52.2% | povrat po paru 0.928
+  od 6.12 pcal 0-0.53            n=  341 prošlo 47.2% | prag 55.5% | povrat po paru 0.847
+  od 6.12 pcal 0.53-0.55         n=  597 prošlo 58.6% | prag 54.2% | povrat po paru 1.078
+  od 6.12 pcal 0.55-0.57         n=  635 prošlo 54.6% | prag 53.2% | povrat po paru 1.036
+  od 6.12 pcal 0.57-0.6          n=  673 prošlo 44.7% | prag 53.4% | povrat po paru 0.840
+  od 6.12 pcal 0.6-1             n=  115 prošlo 50.4% | prag 51.6% | povrat po paru 0.978
+
+parovi bez ishoda pre 22.12: 0 []

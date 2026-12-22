@@ -210,3 +210,10 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
   10.12., 40 osmica + 12 desetki: A 54 stavke (svaka na 5-6 od 40 osmica, 15%), S 10 (4 od 40, 10%); očekivano čistih 0,48.
   Zvezda po Nikoli (--igra Weiler-Babb, Djurisic, Miljenovic, Kramer; Jones se vraća): fali 27 min umesto 62.
   Carter van bazena (dobija Batlerove minute kao plej -> ispod rizičnije); upitni Obst i Moneke van.
+
+## Od 22.12.2026 (revizija)
+
+- Pre `izbor.py` uvek osvežiti izveštaj: `python3 procene/skripte/povrede.py --kolo N`, i proslediti `--povrede procene/podaci/povrede.json`.
+  `izbor.py` staje (izlaz 4) ako je izveštaj stariji od dana pre utakmica (`--stari-izvestaj` samo svesno).
+- `povrede.py` više ne čita odmor u domaćem prvenstvu kao „upitan“.
+- Nalazi i predlog novih pravila (čeka potvrdu): `minusi/analiza/2026-12-22_REVIZIJA.md`.

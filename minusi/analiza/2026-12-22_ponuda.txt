@@ -1,0 +1,41 @@
+CELA PONUDA (Admiral, P/A, minus):
+  sve                      n= 3047 minus prošao 54.3% | prag 52.6% | povrat po paru 1.031
+  kvota 1.5-1.7            n=  184 minus prošao 64.1% | prag 62.5% | povrat po paru 1.026
+  kvota 1.7-1.8            n=  246 minus prošao 55.7% | prag 57.0% | povrat po paru 0.976
+  kvota 1.8-1.9            n=  553 minus prošao 54.4% | prag 54.5% | povrat po paru 0.999
+  kvota 1.9-2.0            n= 1312 minus prošao 54.0% | prag 51.9% | povrat po paru 1.040
+  kvota 2.0-2.2            n=  611 minus prošao 54.3% | prag 49.2% | povrat po paru 1.104
+  kvota 2.2-9              n=  128 minus prošao 38.3% | prag 44.1% | povrat po paru 0.868
+  mesec 2026-10            n= 1227 minus prošao 54.8% | prag 52.6% | povrat po paru 1.044
+  mesec 2026-11            n= 1040 minus prošao 54.6% | prag 52.5% | povrat po paru 1.039
+  mesec 2026-12            n=  780 minus prošao 52.8% | prag 52.8% | povrat po paru 1.002
+ stat P
+    kvota 1.5-1.8          n=  121 minus prošao 49.6% | prag 56.1% | povrat po paru 0.884
+    kvota 1.8-2.0          n= 1651 minus prošao 54.0% | prag 52.6% | povrat po paru 1.028
+    kvota 2.0-9            n=  369 minus prošao 52.3% | prag 49.6% | povrat po paru 1.053
+ stat A
+    kvota 1.5-1.8          n=  309 minus prošao 63.1% | prag 60.6% | povrat po paru 1.042
+    kvota 1.8-2.0          n=  214 minus prošao 54.7% | prag 53.1% | povrat po paru 1.030
+    kvota 2.0-9            n=  370 minus prošao 50.8% | prag 47.1% | povrat po paru 1.072
+CELA PONUDA po proceni (pcal):
+  pcal 0-0.52              n=  459 minus prošao 49.2% | prag 54.0% | povrat po paru 0.915
+  pcal 0.52-0.54           n=  651 minus prošao 51.6% | prag 53.0% | povrat po paru 0.968
+  pcal 0.54-0.56           n=  796 minus prošao 53.5% | prag 52.6% | povrat po paru 1.020
+  pcal 0.56-0.58           n=  655 minus prošao 58.9% | prag 52.0% | povrat po paru 1.131
+  pcal 0.58-0.6            n=  353 minus prošao 58.6% | prag 52.0% | povrat po paru 1.129
+  pcal 0.6-1               n=  133 minus prošao 54.1% | prag 51.0% | povrat po paru 1.065
+CELA PONUDA po očekivanoj vrednosti (pcal×kvota−1):
+  ev -1.00..-0.02          n=  646 minus prošao 55.3% | prag 57.3% | povrat po paru 0.961
+  ev -0.02..+0.02          n=  442 minus prošao 53.4% | prag 53.6% | povrat po paru 0.995
+  ev +0.02..+0.06          n=  574 minus prošao 52.8% | prag 52.4% | povrat po paru 1.008
+  ev +0.06..+0.10          n=  528 minus prošao 55.3% | prag 51.6% | povrat po paru 1.070
+  ev +0.10..+1.00          n=  857 minus prošao 54.3% | prag 49.4% | povrat po paru 1.095
+pcal>=0.56 po kvoti:
+    kvota 1.5-1.8          n=  126 minus prošao 63.5% | prag 59.7% | povrat po paru 1.061
+    kvota 1.8-2.0          n=  659 minus prošao 58.4% | prag 52.5% | povrat po paru 1.112
+    kvota 2.0-9            n=  356 minus prošao 56.2% | prag 48.0% | povrat po paru 1.164
+od 6.12, cela ponuda:
+  sve                      n=  573 minus prošao 52.5% | prag 53.0% | povrat po paru 0.994
+    kvota 1.5-1.8          n=  121 minus prošao 56.2% | prag 58.5% | povrat po paru 0.960
+    kvota 1.8-2.0          n=  341 minus prošao 51.9% | prag 52.5% | povrat po paru 0.990
+    kvota 2.0-9            n=  111 minus prošao 50.5% | prag 48.4% | povrat po paru 1.042

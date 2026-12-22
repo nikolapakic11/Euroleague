@@ -65,7 +65,16 @@ def tim_iz(naziv):
     return None
 
 
+# 22.12.2026: „did not play in the French League over the weekend“ je odmor u domaćoj ligi, ne izostanak iz Evrolige.
+# Ranije je to bilo „upitan“, pa su igrači koji igraju (Waters, Carlik Jones, Satoransky, Larkin, Fournier...) računati kao
+# polu-odsutni: izostanci timova su bili naduvani, a ti igrači i njihovi saigrači ispadali iz predloga.
+R_DOMACA = re.compile(r'\b(did not play|did not feature|dnp|rested|was rested|sat out)\b.{0,60}\b(domestic|french|spanish|italian|greek|'
+                      r'turkish|israeli|german|lithuanian|aba|adriatic|serbian|bbl|acb|lba|bsl|lnb|hebrew|winner|basket league)\b', re.I)
+
+
 def stanje(recenica):
+    if R_DOMACA.search(recenica) and not (R_POVREDA.search(recenica) or R_UPITAN.search(recenica) or R_NIJE.search(recenica)):
+        return None
     if R_NIJE.search(recenica) or R_POTVRDA.search(recenica):
         return 'van'
     if R_IGRA.search(recenica):

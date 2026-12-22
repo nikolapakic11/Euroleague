@@ -16,7 +16,7 @@ sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from putanje import BAZA
 ap=argparse.ArgumentParser(); ap.add_argument('pool'); ap.add_argument('ponuda'); ap.add_argument('izlaz')
 ap.add_argument('--najmanja',type=float,default=1.60); ap.add_argument('--sa-zatamnjenim',action='store_true'); ap.add_argument('--bez-procena',action='store_true')
-ap.add_argument('--povrede'); ap.add_argument('--van',default=''); ap.add_argument('--igra',default=''); ap.add_argument('--ranija'); ap.add_argument('--vrh',type=float); ap.add_argument('--bez-filtera',action='store_true'); a=ap.parse_args()
+ap.add_argument('--povrede'); ap.add_argument('--van',default=''); ap.add_argument('--igra',default=''); ap.add_argument('--ranija'); ap.add_argument('--vrh',type=float); ap.add_argument('--bez-filtera',action='store_true'); ap.add_argument('--stari-izvestaj',action='store_true'); a=ap.parse_args()
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','spoj'))
 import signali
 SIG=None if a.bez_procena else signali.Signali()
@@ -36,8 +36,22 @@ idx={(o['p'],o['s'],o['l']):o for o in off}
 POV={}
 if SIG:
     pp=a.povrede or os.path.join(signali.KOREN,'procene','podaci','povrede.json')
-    try: POV={k:dict(v) for k,v in json.load(open(pp,encoding='utf8'))['igraci'].items()}
-    except Exception as e: print('povrede nisu učitane:',e)
+    try:
+        _PJ=json.load(open(pp,encoding='utf8')); POV={k:dict(v) for k,v in _PJ['igraci'].items()}
+    except Exception as e: _PJ=None; print('povrede nisu učitane:',e)
+    # Zaštita (22.12.2026): 17.12, 18.12 i 22.12 ujutru izbor je čitao izveštaj kola 17 (16.12). Izveštaj mora biti od
+    # dana utakmica ili dan ranije; inače stajemo (izlaz 4), osim uz --stari-izvestaj.
+    import datetime as _dt
+    try:
+        _pa=_dt.datetime.strptime(_PJ['at'][:11].rstrip('.'),'%d.%m.%Y').date()
+        _od=max(_dt.date.fromisoformat(dan(o['time'])) for o in off if o.get('time'))
+        print(f"izveštaj o povredama: {pp} (kolo {_PJ.get('kolo')}, {_PJ.get('at')})")
+        if (_od-_pa).days>1 and not a.stari_izvestaj:
+            print(f'GREŠKA: izveštaj o povredama je star ({_pa}, utakmice {_od}). Pokreni procene/skripte/povrede.py --kolo N ili dodaj --stari-izvestaj.'); sys.exit(4)
+    except SystemExit: raise
+    except Exception as e:
+        print('GREŠKA: ne mogu da proverim datum izveštaja o povredama:',e)
+        if not a.stari_izvestaj: sys.exit(4)
     for k in filter(None,(z.strip().lower() for z in a.van.split(','))): POV[k]={'stanje':'van','tekst':'ručno'}
     for k in filter(None,(z.strip().lower() for z in a.igra.split(','))): POV[k]={'stanje':'igra','tekst':'ručno'}
 RAN={}
