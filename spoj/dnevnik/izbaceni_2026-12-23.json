@@ -1,0 +1,54 @@
+{
+ "dan": "2026-12-23",
+ "upisano": "23.12.2026. 14:17",
+ "izbaceni": [
+  {
+   "k": "chris jones",
+   "ime": "Chris Jones",
+   "tim": "RED",
+   "s": "A",
+   "l": 6.5,
+   "kvota": 1.7,
+   "kl": "admiral",
+   "pp": 0.629,
+   "fer": 0.5405,
+   "msig": 0.3208
+  },
+  {
+   "k": "chima moneke",
+   "ime": "Chima Moneke",
+   "tim": "RED",
+   "s": "A",
+   "l": 2.5,
+   "kvota": 1.68,
+   "kl": "admiral",
+   "pp": 0.6033,
+   "fer": 0.5496,
+   "msig": 0.3338
+  },
+  {
+   "k": "sterling brown",
+   "ime": "Sterling Brown",
+   "tim": "ZAL",
+   "s": "S",
+   "l": 2.5,
+   "kvota": 1.67,
+   "kl": "admiral",
+   "pp": 0.5904,
+   "fer": 0.5511,
+   "msig": -0.1895
+  },
+  {
+   "k": "jonas valanciunas",
+   "ime": "Jonas Valanciunas",
+   "tim": "ZAL",
+   "s": "S",
+   "l": 8.5,
+   "kvota": 1.7,
+   "kl": "admiral",
+   "pp": 0.5843,
+   "fer": 0.5405,
+   "msig": -0.0142
+  }
+ ]
+}
