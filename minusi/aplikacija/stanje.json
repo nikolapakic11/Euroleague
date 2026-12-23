@@ -1,6 +1,6 @@
 {
 "v": 1,
-"savedAt": 1797978680040,
+"savedAt": 1798033761047,
 "tickets": [
 {
 "id": "adm7579167865",
@@ -150774,6 +150774,4186 @@
 "odds": 1.92
 }
 ]
+},
+{
+"id": "r19d2-01",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Dustin Sleva",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.8
+},
+{
+"p": "Edgaras Ulanovas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 4.5,
+"odds": 1.77
+},
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 12.5,
+"odds": 1.93
+},
+{
+"p": "Sebastian Herrera",
+"team": "Paris",
+"stat": "P",
+"line": 8.5,
+"odds": 1.9
+},
+{
+"p": "Nick Weiler-Babb",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+},
+{
+"p": "Oshae Brissett",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 10.5,
+"odds": 1.77
+},
+{
+"p": "Santiago Yusta",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.77
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.91
+}
+]
+},
+{
+"id": "r19d2-02",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.97
+},
+{
+"p": "Tornike Shengelia",
+"team": "Dubai",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+},
+{
+"p": "Jordan Loyd",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Matthew Strazel",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 11.5,
+"odds": 2
+},
+{
+"p": "Stefan Joksimovic",
+"team": "Baskonia",
+"stat": "P",
+"line": 7.5,
+"odds": 1.98
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Dylan Osetkowski",
+"team": "Valencia",
+"stat": "P",
+"line": 5.5,
+"odds": 1.77
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 4.5,
+"odds": 1.85
+}
+]
+},
+{
+"id": "r19d2-03",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Isaac Bonga",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 6.5,
+"odds": 1.7
+},
+{
+"p": "P.J. Dozier",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.85
+},
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "A",
+"line": 4.5,
+"odds": 1.65
+},
+{
+"p": "Armoni Brooks",
+"team": "Valencia",
+"stat": "A",
+"line": 1.5,
+"odds": 1.72
+},
+{
+"p": "Jaylen Hoard",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 9.5,
+"odds": 1.98
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 17.5,
+"odds": 1.78
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+}
+]
+},
+{
+"id": "r19d2-04",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "T.J. Leaf",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Nikola Mirotic",
+"team": "Valencia",
+"stat": "P",
+"line": 11.5,
+"odds": 1.93
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Mario Saint-Supery",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 9.5,
+"odds": 1.98
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Jason Burnell",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Dario Saric",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 14.5,
+"odds": 1.97
+}
+]
+},
+{
+"id": "r19d2-05",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.79
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.95
+},
+{
+"p": "Keaton Wallace",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.81
+},
+{
+"p": "Cameron Payne",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 2
+},
+{
+"p": "Davis Bertans",
+"team": "Dubai",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 2.5,
+"odds": 1.68
+},
+{
+"p": "Alize Johnson",
+"team": "Paris",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-06",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Filip Petrusev",
+"team": "Dubai",
+"stat": "P",
+"line": 10.5,
+"odds": 2
+},
+{
+"p": "Mouhamed Faye",
+"team": "Paris",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Armoni Brooks",
+"team": "Valencia",
+"stat": "P",
+"line": 15.5,
+"odds": 1.9
+},
+{
+"p": "Nadir Hifi",
+"team": "Paris",
+"stat": "P",
+"line": 19.5,
+"odds": 1.98
+},
+{
+"p": "Sylvain Francisco",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 4.5,
+"odds": 1.8
+},
+{
+"p": "DJ Stewart JR",
+"team": "Baskonia",
+"stat": "P",
+"line": 8.5,
+"odds": 1.81
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Bonzie Colson",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 11.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-07",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 13.5,
+"odds": 1.98
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "RJ Cole",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.93
+},
+{
+"p": "Jimmy Clark III",
+"team": "Maccabi Tel Aviv",
+"stat": "A",
+"line": 4.5,
+"odds": 1.72
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 6.5,
+"odds": 1.78
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 13.5,
+"odds": 1.93
+},
+{
+"p": "Neal Sako",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.77
+}
+]
+},
+{
+"id": "r19d2-08",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Kameron Taylor",
+"team": "Valencia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Nikolaos Rogkavopoulos",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 7.5,
+"odds": 1.78
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Jimmy Clark III",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Mouhamed Faye",
+"team": "Paris",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Jordan Loyd",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-09",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "P",
+"line": 11.5,
+"odds": 1.98
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 13.5,
+"odds": 1.93
+},
+{
+"p": "P.J. Dozier",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.85
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 17.5,
+"odds": 1.78
+},
+{
+"p": "Nikola Mirotic",
+"team": "Valencia",
+"stat": "P",
+"line": 11.5,
+"odds": 1.93
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 4.5,
+"odds": 1.85
+},
+{
+"p": "Tornike Shengelia",
+"team": "Dubai",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+},
+{
+"p": "Isaac Bonga",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+}
+]
+},
+{
+"id": "r19d2-10",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Dario Saric",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 14.5,
+"odds": 1.97
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "RJ Cole",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.93
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Bonzie Colson",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 11.5,
+"odds": 1.9
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Nikolaos Rogkavopoulos",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 7.5,
+"odds": 1.78
+},
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-11",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 6.5,
+"odds": 1.78
+},
+{
+"p": "Jimmy Clark III",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 13.5,
+"odds": 1.98
+},
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 2.5,
+"odds": 1.68
+},
+{
+"p": "Cameron Payne",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 2
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Davis Bertans",
+"team": "Dubai",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Neal Sako",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.77
+}
+]
+},
+{
+"id": "r19d2-12",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.95
+},
+{
+"p": "Jimmy Clark III",
+"team": "Maccabi Tel Aviv",
+"stat": "A",
+"line": 4.5,
+"odds": 1.72
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 12.5,
+"odds": 1.93
+},
+{
+"p": "Santiago Yusta",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.77
+},
+{
+"p": "Isaac Bonga",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+}
+]
+},
+{
+"id": "r19d2-13",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "A",
+"line": 4.5,
+"odds": 1.65
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 6.5,
+"odds": 1.7
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.91
+},
+{
+"p": "Keaton Wallace",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "Neal Sako",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.77
+},
+{
+"p": "Jimmy Clark III",
+"team": "Maccabi Tel Aviv",
+"stat": "A",
+"line": 4.5,
+"odds": 1.72
+},
+{
+"p": "Nikolaos Rogkavopoulos",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 7.5,
+"odds": 1.78
+},
+{
+"p": "Nadir Hifi",
+"team": "Paris",
+"stat": "P",
+"line": 19.5,
+"odds": 1.98
+}
+]
+},
+{
+"id": "r19d2-14",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Armoni Brooks",
+"team": "Valencia",
+"stat": "A",
+"line": 1.5,
+"odds": 1.72
+},
+{
+"p": "Oshae Brissett",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 10.5,
+"odds": 1.77
+},
+{
+"p": "Tornike Shengelia",
+"team": "Dubai",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+},
+{
+"p": "DJ Stewart JR",
+"team": "Baskonia",
+"stat": "P",
+"line": 8.5,
+"odds": 1.81
+},
+{
+"p": "Mouhamed Faye",
+"team": "Paris",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "P.J. Dozier",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.85
+},
+{
+"p": "Filip Petrusev",
+"team": "Dubai",
+"stat": "P",
+"line": 10.5,
+"odds": 2
+},
+{
+"p": "Edgaras Ulanovas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 4.5,
+"odds": 1.77
+}
+]
+},
+{
+"id": "r19d2-15",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "T.J. Leaf",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Jordan Loyd",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 4.5,
+"odds": 1.85
+},
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "A",
+"line": 4.5,
+"odds": 1.65
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.97
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 6.5,
+"odds": 1.78
+},
+{
+"p": "Sebastian Herrera",
+"team": "Paris",
+"stat": "P",
+"line": 8.5,
+"odds": 1.9
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+}
+]
+},
+{
+"id": "r19d2-16",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Bonzie Colson",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 11.5,
+"odds": 1.9
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 13.5,
+"odds": 1.98
+},
+{
+"p": "Keaton Wallace",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "Sylvain Francisco",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 4.5,
+"odds": 1.8
+},
+{
+"p": "Alize Johnson",
+"team": "Paris",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Kameron Taylor",
+"team": "Valencia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-17",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 6.5,
+"odds": 1.7
+},
+{
+"p": "Santiago Yusta",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.77
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.91
+},
+{
+"p": "Jaylen Hoard",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 9.5,
+"odds": 1.98
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 17.5,
+"odds": 1.78
+},
+{
+"p": "Davis Bertans",
+"team": "Dubai",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Mario Saint-Supery",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-18",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Stefan Joksimovic",
+"team": "Baskonia",
+"stat": "P",
+"line": 7.5,
+"odds": 1.98
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 13.5,
+"odds": 1.93
+},
+{
+"p": "Nikola Mirotic",
+"team": "Valencia",
+"stat": "P",
+"line": 11.5,
+"odds": 1.93
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 9.5,
+"odds": 1.98
+},
+{
+"p": "Matthew Strazel",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 11.5,
+"odds": 2
+},
+{
+"p": "Oshae Brissett",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 10.5,
+"odds": 1.77
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+}
+]
+},
+{
+"id": "r19d2-19",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "RJ Cole",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.93
+},
+{
+"p": "Jimmy Clark III",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Jason Burnell",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "P",
+"line": 11.5,
+"odds": 1.98
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Armoni Brooks",
+"team": "Valencia",
+"stat": "P",
+"line": 15.5,
+"odds": 1.9
+},
+{
+"p": "Cameron Payne",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 2
+}
+]
+},
+{
+"id": "r19d2-20",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 12.5,
+"odds": 1.93
+},
+{
+"p": "Dylan Osetkowski",
+"team": "Valencia",
+"stat": "P",
+"line": 5.5,
+"odds": 1.77
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.81
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Nick Weiler-Babb",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.95
+},
+{
+"p": "Dario Saric",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 14.5,
+"odds": 1.97
+},
+{
+"p": "Jimmy Clark III",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-21",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 2.5,
+"odds": 1.68
+},
+{
+"p": "Dustin Sleva",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.8
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.79
+},
+{
+"p": "Tornike Shengelia",
+"team": "Dubai",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 4.5,
+"odds": 1.85
+},
+{
+"p": "Bonzie Colson",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 11.5,
+"odds": 1.9
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 6.5,
+"odds": 1.7
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-22",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "P.J. Dozier",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.85
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.91
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Isaac Bonga",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 13.5,
+"odds": 1.98
+},
+{
+"p": "Cameron Payne",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 2
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Neal Sako",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.77
+}
+]
+},
+{
+"id": "r19d2-23",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Davis Bertans",
+"team": "Dubai",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Nikola Mirotic",
+"team": "Valencia",
+"stat": "P",
+"line": 11.5,
+"odds": 1.93
+},
+{
+"p": "Jimmy Clark III",
+"team": "Maccabi Tel Aviv",
+"stat": "A",
+"line": 4.5,
+"odds": 1.72
+},
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Keaton Wallace",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Nikolaos Rogkavopoulos",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 7.5,
+"odds": 1.78
+}
+]
+},
+{
+"id": "r19d2-24",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 17.5,
+"odds": 1.78
+},
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 2.5,
+"odds": 1.68
+},
+{
+"p": "Santiago Yusta",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.77
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.95
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 13.5,
+"odds": 1.93
+},
+{
+"p": "Oshae Brissett",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 10.5,
+"odds": 1.77
+},
+{
+"p": "RJ Cole",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.93
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 6.5,
+"odds": 1.78
+}
+]
+},
+{
+"id": "r19d2-25",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 12.5,
+"odds": 1.93
+},
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "A",
+"line": 4.5,
+"odds": 1.65
+},
+{
+"p": "Mouhamed Faye",
+"team": "Paris",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Jordan Loyd",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Dario Saric",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 14.5,
+"odds": 1.97
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 6.5,
+"odds": 1.78
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+}
+]
+},
+{
+"id": "r19d2-26",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Dustin Sleva",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.8
+},
+{
+"p": "Matthew Strazel",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 11.5,
+"odds": 2
+},
+{
+"p": "Alize Johnson",
+"team": "Paris",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Bonzie Colson",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 11.5,
+"odds": 1.9
+},
+{
+"p": "Dylan Osetkowski",
+"team": "Valencia",
+"stat": "P",
+"line": 5.5,
+"odds": 1.77
+},
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 12.5,
+"odds": 1.93
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 9.5,
+"odds": 1.98
+}
+]
+},
+{
+"id": "r19d2-27",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Kameron Taylor",
+"team": "Valencia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Dario Saric",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 14.5,
+"odds": 1.97
+},
+{
+"p": "Stefan Joksimovic",
+"team": "Baskonia",
+"stat": "P",
+"line": 7.5,
+"odds": 1.98
+},
+{
+"p": "Sylvain Francisco",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 4.5,
+"odds": 1.8
+},
+{
+"p": "Neal Sako",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.77
+},
+{
+"p": "Keaton Wallace",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "RJ Cole",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.93
+},
+{
+"p": "Jason Burnell",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-28",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Jaylen Hoard",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 9.5,
+"odds": 1.98
+},
+{
+"p": "Chima Moneke",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 2.5,
+"odds": 1.68
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.79
+},
+{
+"p": "P.J. Dozier",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.85
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.91
+},
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "P",
+"line": 11.5,
+"odds": 1.98
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.95
+}
+]
+},
+{
+"id": "r19d2-29",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Mouhamed Faye",
+"team": "Paris",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Cameron Payne",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 2
+},
+{
+"p": "Nikola Mirotic",
+"team": "Valencia",
+"stat": "P",
+"line": 11.5,
+"odds": 1.93
+},
+{
+"p": "Armoni Brooks",
+"team": "Valencia",
+"stat": "A",
+"line": 1.5,
+"odds": 1.72
+},
+{
+"p": "Oshae Brissett",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 10.5,
+"odds": 1.77
+},
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 13.5,
+"odds": 1.93
+}
+]
+},
+{
+"id": "r19d2-30",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Leandro Bolmaro",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 13.5,
+"odds": 1.9
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Armoni Brooks",
+"team": "Valencia",
+"stat": "P",
+"line": 15.5,
+"odds": 1.9
+},
+{
+"p": "Mario Saint-Supery",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Nikolaos Rogkavopoulos",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 7.5,
+"odds": 1.78
+},
+{
+"p": "T.J. Leaf",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Santiago Yusta",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.77
+},
+{
+"p": "Sebastian Herrera",
+"team": "Paris",
+"stat": "P",
+"line": 8.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-31",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "A",
+"line": 4.5,
+"odds": 1.65
+},
+{
+"p": "Nick Weiler-Babb",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+},
+{
+"p": "Edgaras Ulanovas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 4.5,
+"odds": 1.77
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Nadir Hifi",
+"team": "Paris",
+"stat": "P",
+"line": 19.5,
+"odds": 1.98
+},
+{
+"p": "Jimmy Clark III",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Davis Bertans",
+"team": "Dubai",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Isaac Bonga",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+}
+]
+},
+{
+"id": "r19d2-32",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "DJ Stewart JR",
+"team": "Baskonia",
+"stat": "P",
+"line": 8.5,
+"odds": 1.81
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 13.5,
+"odds": 1.98
+},
+{
+"p": "Jordan Loyd",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.81
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 17.5,
+"odds": 1.78
+},
+{
+"p": "Jimmy Clark III",
+"team": "Maccabi Tel Aviv",
+"stat": "A",
+"line": 4.5,
+"odds": 1.72
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.97
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 4.5,
+"odds": 1.85
+}
+]
+},
+{
+"id": "r19d2-33",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Chris Jones",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 6.5,
+"odds": 1.7
+},
+{
+"p": "Tornike Shengelia",
+"team": "Dubai",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+},
+{
+"p": "Filip Petrusev",
+"team": "Dubai",
+"stat": "P",
+"line": 10.5,
+"odds": 2
+},
+{
+"p": "Cameron Payne",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 2
+},
+{
+"p": "Neal Sako",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.77
+},
+{
+"p": "Santiago Yusta",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.77
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+}
+]
+},
+{
+"id": "r19d2-34",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Tyson Carter",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 3.5,
+"odds": 1.85
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.91
+},
+{
+"p": "Nikolaos Rogkavopoulos",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 7.5,
+"odds": 1.78
+},
+{
+"p": "Jordan Loyd",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "RJ Cole",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.93
+},
+{
+"p": "Keaton Wallace",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 17.5,
+"odds": 1.78
+}
+]
+},
+{
+"id": "r19d2-35",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "P.J. Dozier",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.85
+},
+{
+"p": "Tornike Shengelia",
+"team": "Dubai",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+},
+{
+"p": "Davis Bertans",
+"team": "Dubai",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Dario Saric",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 14.5,
+"odds": 1.97
+},
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "A",
+"line": 4.5,
+"odds": 1.65
+},
+{
+"p": "Nikola Mirotic",
+"team": "Valencia",
+"stat": "P",
+"line": 11.5,
+"odds": 1.93
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.81
+}
+]
+},
+{
+"id": "r19d2-36",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.95
+},
+{
+"p": "Bonzie Colson",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 11.5,
+"odds": 1.9
+},
+{
+"p": "Mouhamed Faye",
+"team": "Paris",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 4.5,
+"odds": 1.85
+},
+{
+"p": "Keaton Wallace",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "Nikola Mirotic",
+"team": "Valencia",
+"stat": "P",
+"line": 11.5,
+"odds": 1.93
+},
+{
+"p": "Kobi Simmons",
+"team": "Baskonia",
+"stat": "A",
+"line": 4.5,
+"odds": 1.65
+}
+]
+},
+{
+"id": "r19d2-37",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Oshae Brissett",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 10.5,
+"odds": 1.77
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 6.5,
+"odds": 1.78
+},
+{
+"p": "Isaac Bonga",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Matthew Strazel",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 11.5,
+"odds": 2
+},
+{
+"p": "Stefan Joksimovic",
+"team": "Baskonia",
+"stat": "P",
+"line": 7.5,
+"odds": 1.98
+},
+{
+"p": "Neal Sako",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.77
+},
+{
+"p": "Kameron Taylor",
+"team": "Valencia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-38",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Nikolaos Rogkavopoulos",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 7.5,
+"odds": 1.78
+},
+{
+"p": "Devon Hall",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 4.5,
+"odds": 1.85
+},
+{
+"p": "Armoni Brooks",
+"team": "Valencia",
+"stat": "A",
+"line": 1.5,
+"odds": 1.72
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.95
+},
+{
+"p": "Oshae Brissett",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 10.5,
+"odds": 1.77
+},
+{
+"p": "Santiago Yusta",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.77
+},
+{
+"p": "Alize Johnson",
+"team": "Paris",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-39",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Nick Weiler-Babb",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.97
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.91
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.79
+},
+{
+"p": "Cameron Payne",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 2
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "Bonzie Colson",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 11.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-40",
+"date": "2026-12-23",
+"round": "19",
+"stake": 100,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Jordan Loyd",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 6.5,
+"odds": 1.78
+},
+{
+"p": "Jason Burnell",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Mario Saint-Supery",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 17.5,
+"odds": 1.78
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "P.J. Dozier",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.85
+},
+{
+"p": "Isaac Bonga",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+}
+]
+},
+{
+"id": "r19d2-41",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "RJ Cole",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.93
+},
+{
+"p": "Jaylen Hoard",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 9.5,
+"odds": 1.98
+},
+{
+"p": "Dylan Osetkowski",
+"team": "Valencia",
+"stat": "P",
+"line": 5.5,
+"odds": 1.77
+},
+{
+"p": "Sylvain Francisco",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 4.5,
+"odds": 1.8
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Armoni Brooks",
+"team": "Valencia",
+"stat": "P",
+"line": 15.5,
+"odds": 1.9
+},
+{
+"p": "Dario Saric",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 14.5,
+"odds": 1.97
+},
+{
+"p": "Filip Petrusev",
+"team": "Dubai",
+"stat": "P",
+"line": 10.5,
+"odds": 2
+},
+{
+"p": "Sebastian Herrera",
+"team": "Paris",
+"stat": "P",
+"line": 8.5,
+"odds": 1.9
+},
+{
+"p": "Nadir Hifi",
+"team": "Paris",
+"stat": "P",
+"line": 19.5,
+"odds": 1.98
+}
+]
+},
+{
+"id": "r19d2-42",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Mouhamed Faye",
+"team": "Paris",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Edgaras Ulanovas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 4.5,
+"odds": 1.77
+},
+{
+"p": "DJ Stewart JR",
+"team": "Baskonia",
+"stat": "P",
+"line": 8.5,
+"odds": 1.81
+},
+{
+"p": "Davis Bertans",
+"team": "Dubai",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Tornike Shengelia",
+"team": "Dubai",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+},
+{
+"p": "T.J. Leaf",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Dustin Sleva",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.8
+},
+{
+"p": "Santiago Yusta",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.77
+},
+{
+"p": "Oshae Brissett",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 10.5,
+"odds": 1.77
+}
+]
+},
+{
+"id": "r19d2-43",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 17.5,
+"odds": 1.78
+},
+{
+"p": "Tornike Shengelia",
+"team": "Dubai",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 6.5,
+"odds": 1.78
+},
+{
+"p": "P.J. Dozier",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.85
+},
+{
+"p": "Cameron Payne",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 2
+},
+{
+"p": "Jordan Loyd",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Nikola Mirotic",
+"team": "Valencia",
+"stat": "P",
+"line": 11.5,
+"odds": 1.93
+}
+]
+},
+{
+"id": "r19d2-44",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.91
+},
+{
+"p": "RJ Cole",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.93
+},
+{
+"p": "Mouhamed Faye",
+"team": "Paris",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Nikolaos Rogkavopoulos",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 7.5,
+"odds": 1.78
+},
+{
+"p": "Isaac Bonga",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+},
+{
+"p": "Dario Saric",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 14.5,
+"odds": 1.97
+},
+{
+"p": "Bonzie Colson",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 11.5,
+"odds": 1.9
+},
+{
+"p": "Keaton Wallace",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Neal Sako",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.77
+}
+]
+},
+{
+"id": "r19d2-45",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "RJ Cole",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.93
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.95
+},
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.81
+},
+{
+"p": "Neal Sako",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.77
+},
+{
+"p": "Alize Johnson",
+"team": "Paris",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Davis Bertans",
+"team": "Dubai",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Stefan Joksimovic",
+"team": "Baskonia",
+"stat": "P",
+"line": 7.5,
+"odds": 1.98
+},
+{
+"p": "Tornike Shengelia",
+"team": "Dubai",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+},
+{
+"p": "Nick Weiler-Babb",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+}
+]
+},
+{
+"id": "r19d2-46",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Jordan Loyd",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 17.5,
+"odds": 1.78
+},
+{
+"p": "Nikolaos Rogkavopoulos",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 7.5,
+"odds": 1.78
+},
+{
+"p": "Filip Petrusev",
+"team": "Dubai",
+"stat": "P",
+"line": 10.5,
+"odds": 2
+},
+{
+"p": "Kameron Taylor",
+"team": "Valencia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "DJ Stewart JR",
+"team": "Baskonia",
+"stat": "P",
+"line": 8.5,
+"odds": 1.81
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Keaton Wallace",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "Mouhamed Faye",
+"team": "Paris",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Jason Burnell",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-47",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Sylvain Francisco",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 4.5,
+"odds": 1.8
+},
+{
+"p": "P.J. Dozier",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.85
+},
+{
+"p": "Matthew Strazel",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 11.5,
+"odds": 2
+},
+{
+"p": "Sebastian Herrera",
+"team": "Paris",
+"stat": "P",
+"line": 8.5,
+"odds": 1.9
+},
+{
+"p": "Oshae Brissett",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 10.5,
+"odds": 1.77
+},
+{
+"p": "Isaac Bonga",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.95
+},
+{
+"p": "Nikola Mirotic",
+"team": "Valencia",
+"stat": "P",
+"line": 11.5,
+"odds": 1.93
+}
+]
+},
+{
+"id": "r19d2-48",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 6.5,
+"odds": 1.78
+},
+{
+"p": "Santiago Yusta",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.77
+},
+{
+"p": "Dylan Osetkowski",
+"team": "Valencia",
+"stat": "P",
+"line": 5.5,
+"odds": 1.77
+},
+{
+"p": "T.J. Leaf",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.79
+},
+{
+"p": "Jaylen Hoard",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 9.5,
+"odds": 1.98
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.91
+},
+{
+"p": "Nadir Hifi",
+"team": "Paris",
+"stat": "P",
+"line": 19.5,
+"odds": 1.98
+}
+]
+},
+{
+"id": "r19d2-49",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Edgaras Ulanovas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 4.5,
+"odds": 1.77
+},
+{
+"p": "Mario Saint-Supery",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Bonzie Colson",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 11.5,
+"odds": 1.9
+},
+{
+"p": "Armoni Brooks",
+"team": "Valencia",
+"stat": "P",
+"line": 15.5,
+"odds": 1.9
+},
+{
+"p": "Cameron Payne",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 2
+},
+{
+"p": "Dario Saric",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 14.5,
+"odds": 1.97
+},
+{
+"p": "RJ Cole",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.93
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.97
+},
+{
+"p": "Davis Bertans",
+"team": "Dubai",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Mathias Lessort",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 11.5,
+"odds": 1.91
+}
+]
+},
+{
+"id": "r19d2-50",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Dustin Sleva",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.8
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Armoni Brooks",
+"team": "Valencia",
+"stat": "A",
+"line": 1.5,
+"odds": 1.72
+},
+{
+"p": "Kendrick Nunn",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 16.5,
+"odds": 1.95
+},
+{
+"p": "Ognjen Dobric",
+"team": "Crvena Zvezda",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Jordan Loyd",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Davis Bertans",
+"team": "Dubai",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Oshae Brissett",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 10.5,
+"odds": 1.77
+},
+{
+"p": "Mouhamed Faye",
+"team": "Paris",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Tornike Shengelia",
+"team": "Dubai",
+"stat": "P",
+"line": 9.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-51",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Santiago Yusta",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.77
+},
+{
+"p": "Chris Duarte",
+"team": "Baskonia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Neal Sako",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.77
+},
+{
+"p": "Isaac Bonga",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 8.5,
+"odds": 1.77
+},
+{
+"p": "Darius Thompson",
+"team": "Olimpia Milano",
+"stat": "A",
+"line": 3.5,
+"odds": 1.7
+},
+{
+"p": "Keaton Wallace",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "Nikolaos Rogkavopoulos",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 7.5,
+"odds": 1.78
+},
+{
+"p": "Cameron Payne",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 12.5,
+"odds": 2
+},
+{
+"p": "Juancho Hernangomez",
+"team": "Panathinaikos",
+"stat": "P",
+"line": 6.5,
+"odds": 1.78
+},
+{
+"p": "Nikola Mirotic",
+"team": "Valencia",
+"stat": "P",
+"line": 11.5,
+"odds": 1.93
+}
+]
+},
+{
+"id": "r19d2-52",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Bonzie Colson",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 11.5,
+"odds": 1.9
+},
+{
+"p": "Dzanan Musa",
+"team": "Dubai",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Dario Saric",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 14.5,
+"odds": 1.97
+},
+{
+"p": "P.J. Dozier",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 7.5,
+"odds": 1.85
+},
+{
+"p": "Moses Wright",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 17.5,
+"odds": 1.78
+},
+{
+"p": "Dustin Sleva",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.8
+},
+{
+"p": "Kameron Taylor",
+"team": "Valencia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Filip Petrusev",
+"team": "Dubai",
+"stat": "P",
+"line": 10.5,
+"odds": 2
+},
+{
+"p": "Dylan Osetkowski",
+"team": "Valencia",
+"stat": "P",
+"line": 5.5,
+"odds": 1.77
+},
+{
+"p": "Alize Johnson",
+"team": "Paris",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-53",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Edgaras Ulanovas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 4.5,
+"odds": 1.77
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "Matthew Strazel",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 11.5,
+"odds": 2
+},
+{
+"p": "Stefan Joksimovic",
+"team": "Baskonia",
+"stat": "P",
+"line": 7.5,
+"odds": 1.98
+},
+{
+"p": "Sebastian Herrera",
+"team": "Paris",
+"stat": "P",
+"line": 8.5,
+"odds": 1.9
+},
+{
+"p": "T.J. Leaf",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Nick Weiler-Babb",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+},
+{
+"p": "Jaylen Hoard",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 9.5,
+"odds": 1.98
+},
+{
+"p": "Mario Saint-Supery",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Nadir Hifi",
+"team": "Paris",
+"stat": "P",
+"line": 19.5,
+"odds": 1.98
+}
+]
+},
+{
+"id": "r19d2-54",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.97
+},
+{
+"p": "DJ Stewart JR",
+"team": "Baskonia",
+"stat": "P",
+"line": 8.5,
+"odds": 1.81
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.79
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Sylvain Francisco",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 4.5,
+"odds": 1.8
+},
+{
+"p": "Jason Burnell",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Nick Weiler-Babb",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+},
+{
+"p": "T.J. Leaf",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Alize Johnson",
+"team": "Paris",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-55",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.81
+},
+{
+"p": "Sterling Brown",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 8.5,
+"odds": 1.87
+},
+{
+"p": "Nadir Hifi",
+"team": "Paris",
+"stat": "P",
+"line": 19.5,
+"odds": 1.98
+},
+{
+"p": "Sylvain Francisco",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 4.5,
+"odds": 1.8
+},
+{
+"p": "Sebastian Herrera",
+"team": "Paris",
+"stat": "P",
+"line": 8.5,
+"odds": 1.9
+},
+{
+"p": "Jason Burnell",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.97
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Matthew Strazel",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 11.5,
+"odds": 2
+},
+{
+"p": "Filip Petrusev",
+"team": "Dubai",
+"stat": "P",
+"line": 10.5,
+"odds": 2
+}
+]
+},
+{
+"id": "r19d2-56",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.81
+},
+{
+"p": "Stefan Joksimovic",
+"team": "Baskonia",
+"stat": "P",
+"line": 7.5,
+"odds": 1.98
+},
+{
+"p": "Dylan Osetkowski",
+"team": "Valencia",
+"stat": "P",
+"line": 5.5,
+"odds": 1.77
+},
+{
+"p": "Carsen Edwards",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.79
+},
+{
+"p": "DJ Stewart JR",
+"team": "Baskonia",
+"stat": "P",
+"line": 8.5,
+"odds": 1.81
+},
+{
+"p": "Jaylen Hoard",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 9.5,
+"odds": 1.98
+},
+{
+"p": "Alize Johnson",
+"team": "Paris",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "T.J. Leaf",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Sebastian Herrera",
+"team": "Paris",
+"stat": "P",
+"line": 8.5,
+"odds": 1.9
+},
+{
+"p": "Jason Burnell",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-57",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Dustin Sleva",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.8
+},
+{
+"p": "Kameron Taylor",
+"team": "Valencia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Sylvain Francisco",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 4.5,
+"odds": 1.8
+},
+{
+"p": "DJ Stewart JR",
+"team": "Baskonia",
+"stat": "P",
+"line": 8.5,
+"odds": 1.81
+},
+{
+"p": "Stefan Joksimovic",
+"team": "Baskonia",
+"stat": "P",
+"line": 7.5,
+"odds": 1.98
+},
+{
+"p": "Nick Weiler-Babb",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+},
+{
+"p": "Filip Petrusev",
+"team": "Dubai",
+"stat": "P",
+"line": 10.5,
+"odds": 2
+},
+{
+"p": "Nadir Hifi",
+"team": "Paris",
+"stat": "P",
+"line": 19.5,
+"odds": 1.98
+},
+{
+"p": "T.J. Leaf",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+}
+]
+},
+{
+"id": "r19d2-58",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Mario Saint-Supery",
+"team": "Valencia",
+"stat": "P",
+"line": 6.5,
+"odds": 1.9
+},
+{
+"p": "Edgaras Ulanovas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 4.5,
+"odds": 1.77
+},
+{
+"p": "Dustin Sleva",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 7.5,
+"odds": 1.8
+},
+{
+"p": "Matthew Strazel",
+"team": "Anadolu Efes",
+"stat": "P",
+"line": 11.5,
+"odds": 2
+},
+{
+"p": "Jaylen Hoard",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 9.5,
+"odds": 1.98
+},
+{
+"p": "Jason Burnell",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Nadir Hifi",
+"team": "Paris",
+"stat": "P",
+"line": 19.5,
+"odds": 1.98
+},
+{
+"p": "Sebastian Herrera",
+"team": "Paris",
+"stat": "P",
+"line": 8.5,
+"odds": 1.9
+},
+{
+"p": "Filip Petrusev",
+"team": "Dubai",
+"stat": "P",
+"line": 10.5,
+"odds": 2
+},
+{
+"p": "Stefan Joksimovic",
+"team": "Baskonia",
+"stat": "P",
+"line": 7.5,
+"odds": 1.98
+}
+]
+},
+{
+"id": "r19d2-59",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Jonas Valanciunas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 12.5,
+"odds": 2.02
+},
+{
+"p": "Kameron Taylor",
+"team": "Valencia",
+"stat": "P",
+"line": 12.5,
+"odds": 1.9
+},
+{
+"p": "Edgaras Ulanovas",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 4.5,
+"odds": 1.77
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.97
+},
+{
+"p": "Nick Weiler-Babb",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+},
+{
+"p": "Alize Johnson",
+"team": "Paris",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Sebastian Herrera",
+"team": "Paris",
+"stat": "P",
+"line": 8.5,
+"odds": 1.9
+},
+{
+"p": "Nadir Hifi",
+"team": "Paris",
+"stat": "P",
+"line": 19.5,
+"odds": 1.98
+},
+{
+"p": "Stefan Joksimovic",
+"team": "Baskonia",
+"stat": "P",
+"line": 7.5,
+"odds": 1.98
+},
+{
+"p": "Filip Petrusev",
+"team": "Dubai",
+"stat": "P",
+"line": 10.5,
+"odds": 2
+}
+]
+},
+{
+"id": "r19d2-60",
+"date": "2026-12-23",
+"round": "19",
+"stake": 50,
+"fund": "dobitak",
+"legs": [
+{
+"p": "Marius Grigonis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 9.5,
+"odds": 1.81
+},
+{
+"p": "Azuolas Tubelis",
+"team": "Zalgiris Kaunas",
+"stat": "P",
+"line": 14.5,
+"odds": 1.9
+},
+{
+"p": "Dylan Osetkowski",
+"team": "Valencia",
+"stat": "P",
+"line": 5.5,
+"odds": 1.77
+},
+{
+"p": "Sylvain Francisco",
+"team": "Panathinaikos",
+"stat": "A",
+"line": 4.5,
+"odds": 1.8
+},
+{
+"p": "DJ Stewart JR",
+"team": "Baskonia",
+"stat": "P",
+"line": 8.5,
+"odds": 1.81
+},
+{
+"p": "Mfiondu Kabengele",
+"team": "Dubai",
+"stat": "P",
+"line": 13.5,
+"odds": 1.97
+},
+{
+"p": "Nick Weiler-Babb",
+"team": "Crvena Zvezda",
+"stat": "A",
+"line": 4.5,
+"odds": 1.92
+},
+{
+"p": "T.J. Leaf",
+"team": "Maccabi Tel Aviv",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Alize Johnson",
+"team": "Paris",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+},
+{
+"p": "Jason Burnell",
+"team": "Olimpia Milano",
+"stat": "P",
+"line": 5.5,
+"odds": 1.9
+}
+]
 }
 ],
 "results": {
@@ -286450,7 +290630,9 @@
 "Kolo 18, 18.12.2026: 70 tiketa = 6.000 din (50 osmica × 100 + 20 desetki × 50), Nikolin budžet. Plan sastav.py: 85 stavki (procena ≥ 0,53; ≥ 0,56 dvostruka težina), igrač najviše na 11 tiketa (15%), najviše 2 para iz iste utakmice po tiketu (pouka od 17.12), bez skokova. Ponuda 11:41, provera 12:19 (Dozier P i Lessort P samo kvota). Uplaćeno do 12:33.",
 "Kolo 18, 18.12.2026, rezultati: 70 tiketa (6.000 din). Dobitni r18d2-42 (Nwora nije igrao → 7 parova, kvota 80,16, bonus 11%, oko 8.900). Povraćaji po pravilu: r18d2-11, -20, -33 po ~300, r18d2-50 ~100. Dan oko +3.900 (procena, čeka potvrdu iznosa).",
 "Kolo 19, 22.12.2026: 40 tiketa = 3.500 din (30 osmica × 100 + 10 desetki × 50). Plan sastav.py posle poređenja sa Mozzartom: izbačeni Moore P, Wainright P, Jeffries P, Satoransky A, Brizuela A, Pajola P (Mozzart ≥ 2,5 p.p. lošije za ispod) i Punter A (1,60); prag 0,52, 69 stavki / 58 igrača, igrač najviše 7 tiketa, ≤ 2 para iz utakmice na osmici. Ponuda 13:24.",
-"Kolo 19, 22.12.2026, rezultati: 40 tiketa (3.500 din), nijedan dobitni ni povraćaj (najbolji r19d1-20 sa dva promašaja). Larkin i Nkamhoua nisu igrali (parovi vraćeni). Dan −3.500."
+"Kolo 19, 22.12.2026, rezultati: 40 tiketa (3.500 din), nijedan dobitni ni povraćaj (najbolji r19d1-20 sa dva promašaja). Larkin i Nkamhoua nisu igrali (parovi vraćeni). Dan −3.500.",
+"Pravilo od 23.12.2026 (Nikola): cilj je da dođe bar jedan čist tiket; stavke se biraju po proceni (ne po proceni × kvota). Raznovrsnost je važnija od strogog praga: može više slabijih igrača da bi jedan igrač bio na manje tiketa, ali bez tiketa punih slabih stavki.",
+"Kolo 19, 23.12.2026: 60 tiketa = 5.000 din (40 osmica × 100 + 20 desetki × 50). Plan sastav_v.py: prag 0,53, igrač najviše 10 tiketa, najviše 3 slabe stavke (procena ispod 0,54) po tiketu, ≤ 2 para iz utakmice na osmici, ≤ 3 na desetki; Ntilikina van (upitan). Ponuda 14:14."
 ]
 },
 "offerSnaps": [
