@@ -1,6 +1,6 @@
 {
  "kolo": 19,
- "at": "23.12.2026. 14:17",
+ "at": "23.12.2026. 16:03",
  "izvori": [
   "https://www.eurohoops.net/en/euroleague/2053537/injury-report-round-19-zizic-returns-alston-marinkovic-out/",
   "https://www.eurohoops.net/en/euroleague/2054218/euroleague-round-19-injury-report/"
@@ -203,7 +203,7 @@
   "konstantinos mitoglou": {
    "tim": "PAN",
    "stanje": "igra",
-   "tekst": "Expected: DNP in Rounds 16-18 (hamstring). Played in the domestic league (12.20) | Eurohoops: Konstantinos Mitoglou was ruled out for Rounds 15 through 18 but returned to action in the Greek League over the weekend",
+   "tekst": "Ready: Included in 12-man roster after DNP in Rounds 16-18 (hamstring) | Eurohoops: Konstantinos Mitoglou was ruled out for Rounds 15 through 18 but returned to action in the Greek League over the weekend",
    "izvor": "basketnews"
   },
   "panagiotis kalaitzakis": {
@@ -215,7 +215,7 @@
   "eleftherios mantzoukas": {
    "tim": "PAN",
    "stanje": "van",
-   "tekst": "Out: DNP in Rounds 9-18. DNP in the domestic league (12.20) | Eurohoops: Lefteris Mantzoukas last played in Round 6 and has been ruled out since Round 11.",
+   "tekst": "Out: Not included in 12-man roster after DNP in Rounds 9-18 | Eurohoops: Lefteris Mantzoukas last played in Round 6 and has been ruled out since Round 11.",
    "izvor": "basketnews"
   },
   "dovydas giedraitis": {
@@ -443,7 +443,7 @@
   "iason varvaritis": {
    "tim": "PAN",
    "stanje": "van",
-   "tekst": "Out: DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20) Paris Basketball",
+   "tekst": "Out: Not included in 12-man roster after DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20) Paris Basketball",
    "izvor": "basketnews"
   },
   "tyson etienne": {
