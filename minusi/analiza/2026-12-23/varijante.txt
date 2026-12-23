@@ -1,0 +1,8 @@
+odigrano 60 (5.000)        čistih 0 povraćaja  8 neto  -2,600
+40 staro (3.500)           čistih 2 povraćaja  6 neto +31,852
+40 po vrednosti (3.500)    čistih 1 povraćaja  4 neto +21,681
+40 sa (b) (3.500)          čistih 0 povraćaja  1 neto  -3,200
+50 sa (b) (4.400)          čistih 2 povraćaja  3 neto +31,585
+70 staro (6.000)           čistih 1 povraćaja  4 neto +14,814
+60, isti sastav, druga semena  rasporeda 20 | sa bar jednim čistim 8 | čistih ukupno 10 | neto prosek +6,893 | medijana -3,050
+40, isti sastav, druga semena  rasporeda 20 | sa bar jednim čistim 10 | čistih ukupno 14 | neto prosek +10,244 | medijana +5,200

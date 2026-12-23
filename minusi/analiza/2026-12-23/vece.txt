@@ -1,0 +1,32 @@
+poena po utakmici: {186: 155, 187: 143, 188: 185, 189: 197, 190: 197}
+CELA PONUDA (minusi):
+  sve P/A                            n= 95 prošlo 63% | prag 54%
+  stat P                             n= 69 prošlo 61% | prag 53%
+  stat A                             n= 26 prošlo 69% | prag 56%
+  stat S                             n= 46 prošlo 61% | prag 55%
+  utakmica 186 (155 poena) P/A       n= 21 prošlo 57% | prag 52%
+  utakmica 187 (143 poena) P/A       n= 19 prošlo 79% | prag 54%
+  utakmica 188 (185 poena) P/A       n= 18 prošlo 67% | prag 56%
+  utakmica 189 (197 poena) P/A       n= 18 prošlo 67% | prag 53%
+  utakmica 190 (197 poena) P/A       n= 19 prošlo 47% | prag 54%
+BAZEN (izbor posle Mozzarta):
+  sve                                n= 91 prošlo 63% | prag 53%
+  procena 0-0.52                     n= 15 prošlo 80% | prag 50%
+  procena 0.52-0.54                  n= 17 prošlo 47% | prag 52%
+  procena 0.54-0.56                  n= 18 prošlo 61% | prag 53%
+  procena 0.56-0.58                  n= 23 prošlo 65% | prag 54%
+  procena 0.58-1                     n= 18 prošlo 61% | prag 56%
+  kvota 1.5-1.8                      n= 20 prošlo 60% | prag 58%
+  kvota 1.8-2.0                      n= 59 prošlo 63% | prag 52%
+  kvota 2.0-9                        n= 12 prošlo 67% | prag 48%
+PLAN (sva mesta):
+  sve                                n=520 prošlo 65% | prag 54%
+  procena 0-0.54                     n= 67 prošlo 63% | prag 53%
+  procena 0.54-0.56                  n=149 prošlo 62% | prag 53%
+  procena 0.56-1                     n=304 prošlo 66% | prag 54%
+  utakmica 186                       n= 89 prošlo 54% | prag 54%
+  utakmica 187                       n=108 prošlo 81% | prag 53%
+  utakmica 188                       n=107 prošlo 67% | prag 54%
+  utakmica 189                       n=116 prošlo 72% | prag 53%
+  utakmica 190                       n=100 prošlo 45% | prag 53%
+najskuplji promašaji (mesta): [('Sebastian Herrera', 'P', 8.5, 10), ('Santiago Yusta', 'P', 7.5, 10), ('Mathias Lessort', 'P', 11.5, 10), ('Moses Wright', 'P', 17.5, 10), ('Kendrick Nunn', 'P', 16.5, 10), ('Cameron Payne', 'P', 12.5, 10), ('Alize Johnson', 'P', 5.5, 10), ('Nadir Hifi', 'P', 19.5, 10), ('Darius Thompson', 'A', 3.5, 10), ('Ognjen Dobric', 'P', 6.5, 10)]

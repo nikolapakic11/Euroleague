@@ -225,3 +225,4 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
 - Novo pravilo (b): najviše jedna slaba stavka (procena ispod 0,54) po tiketu. Plan: `minusi/optimizer/sastav_v.py --slab-kapa`
   (ostalo kao `sastav.py`: prag 0,53, A ≥ 0,56, kapa igrač, ≤2 po utakmici na osmici, ≤3 na desetki, jedan par ispod 1,70).
 - Zabrana poena ispod 1,80 (predlog 2) i tvrd prag 0,55 (predlog 1) odbijeni.
+- Povraćaj (potvrđeno 23.12.2026): kvota prošlih parova 96,7 dala je 3× (300 na 100), ne 5×; 5× tek od oko 99.
