@@ -217,3 +217,11 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
   `izbor.py` staje (izlaz 4) ako je izveštaj stariji od dana pre utakmica (`--stari-izvestaj` samo svesno).
 - `povrede.py` više ne čita odmor u domaćem prvenstvu kao „upitan“.
 - Nalazi i predlog novih pravila (čeka potvrdu): `minusi/analiza/2026-12-22_REVIZIJA.md`.
+
+## Od 23.12.2026 (Nikolina odluka)
+
+- Cilj je da dođe bar jedan čist tiket (bolje jedan od 15.000 nego nijedan od 20.000). Zato stavke i dalje biramo po proceni
+  (predlog (a), procena × kvota, otpao: malo smanjuje šansu za bar jedan čist).
+- Novo pravilo (b): najviše jedna slaba stavka (procena ispod 0,54) po tiketu. Plan: `minusi/optimizer/sastav_v.py --slab-kapa`
+  (ostalo kao `sastav.py`: prag 0,53, A ≥ 0,56, kapa igrač, ≤2 po utakmici na osmici, ≤3 na desetki, jedan par ispod 1,70).
+- Zabrana poena ispod 1,80 (predlog 2) i tvrd prag 0,55 (predlog 1) odbijeni.
