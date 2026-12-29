@@ -10,3 +10,5 @@
   30 osmica (4.000): 0,53 max 9 → 28,1% | 0,52 max 9 → 27,8% | 0,50 max 8 → 27,1%
   40 osmica (5.000): 0,53 max 11 → 32,9% | 0,52 max 10 → 32,6% | 0,50 max 10 → 32,0%
 - Poslato: `plan_admiral_40_29dec.txt` (20+20, prag 0,52, max 7), `_50_` (30+20, max 9), `_60_` (40+20, max 10).
+- Ispravka: za 30 osmica prag 0,53 i 0,52 daju isto (max 9), a 0,53 ima manje slabih (85 prema 116 mesta) → `_50_` = prag 0,53.
+  Za 20 osmica: `_40_` = prag 0,53 max 8 (66 slabih mesta, 12 tiketa sa 3 slabe); `_40_..._max7` = prag 0,52 max 7 (97 slabih, 24 tiketa sa 3).
