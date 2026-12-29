@@ -1,0 +1,12 @@
+# Kolo 20, dan 1 (29.12.2026) — ponuda 13:46 (`2026-12-29_a.json`)
+
+- 5 utakmica: ULK–PAN 18:45, HTA–TEL 20:00, BAS–PAM 20:30, PAR–ZAL 20:45, MAD–DUB 21:00.
+- Povrede (`povrede.py --kolo 20`, 13:47): iz ponude upitni van — Sylvain Francisco (nije otputovao, let na dan utakmice), Jasiel Rivero (doubtful), Lamar Stevens (game-time).
+  Izostanci: MAD 72 (Campazzo, Luwawu-Cabarrot...), PAR 67, PAN 62, DUB 47, TEL 39, BAS 36.
+- Bazen slabiji (kao 22.12): P/A ≥0,53: 61 (52 igrača), ≥0,56: 23, ≥0,58: 12.
+- Nikola: samo osmice po 100 i 20 desetki po 50; akcenat na što manjem ponavljanju igrača.
+- Najmanje moguće ponavljanje (sastav_v.py, najviše 3 slabe po tiketu, ≤2/utakmici na osmici, ≤3 na desetki) i simulacija (mc.py):
+  20 osmica (3.000): prag 0,53 max 8 → 22,6% | 0,52 max 7 → 21,4% | 0,50 max 7 → 21,2%
+  30 osmica (4.000): 0,53 max 9 → 28,1% | 0,52 max 9 → 27,8% | 0,50 max 8 → 27,1%
+  40 osmica (5.000): 0,53 max 11 → 32,9% | 0,52 max 10 → 32,6% | 0,50 max 10 → 32,0%
+- Poslato: `plan_admiral_40_29dec.txt` (20+20, prag 0,52, max 7), `_50_` (30+20, max 9), `_60_` (40+20, max 10).
