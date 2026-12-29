@@ -18,3 +18,8 @@
   Valančiūnas P 12,5 je na 7 odigranih tiketa — proveriti sa kojom granicom je ušao.
 - `dopuna10.py` → `plan_admiral_10_29dec_dopuna.txt`: prednost igračima najmanje korišćenim u odigranom planu, 8 novih igrača (procena 0,50–0,52),
   ukupno sa odigranim najviše 8 tiketa po igraču, isti par igrača najviše 2 puta, ≤2 po utakmici, ≤1 ispod 1,70. Model: 0,077 čistih (~7%).
+
+## 15:18 — opsezi poena (Admiral, takmičenje 53223), 1.000 din
+- Ponuda iz Chrome-a (getWebEventsSelections + betsAndGroups/46/1147/53223/<id>): 38 igrača → `baza/ponude/admiral_opsezi/2026-12-29_a.json`, šifre `baza/ponude/admiral/2026-12-29_opseg_sifre.json`.
+- Procena: `minusi/analiza/2026-12-29/opsezi.py` (NB, obe granice uključene). Vrednost ≥1,10 ima 16 opsega, skoro svi „5-10“ ispod glavne granice (šablon kvota 3,1–5,5).
+- `opsezi_plan.py` → `opsezi_predlog.json`: 6 trojki (4×200 + 2×100), svaka iz 3 utakmice, opseg najviše na 2 tiketa; model: bar jedan dobitan ~20%, prosečno nazad ~1.810. Francisco van.
