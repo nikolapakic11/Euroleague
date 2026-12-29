@@ -1,0 +1,7 @@
+dana: 17 ['2026-11-12', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-24', '2026-11-25', '2026-12-03', '2026-12-04', '2026-12-10', '2026-12-11', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-22', '2026-12-23']
+N=40 kapa 7 slabih≤2: rasporeda 110 (neuspelih 60) | bar jedan čist 24% | prosečan neto po danu +2,010 | medijana neto rasporeda -2,900 | uloženo po danu 3,500 | dana 11
+N=40 kapa 7 slabih≤3: rasporeda 110 (neuspelih 60) | bar jedan čist 33% | prosečan neto po danu +3,923 | medijana neto rasporeda -2,650 | uloženo po danu 3,500 | dana 11
+N=50 kapa 9 slabih≤3: rasporeda 110 (neuspelih 60) | bar jedan čist 26% | prosečan neto po danu +1,745 | medijana neto rasporeda -3,500 | uloženo po danu 4,400 | dana 11
+N=60 kapa 8 slabih≤3: rasporeda 70 (neuspelih 100) | bar jedan čist 40% | prosečan neto po danu +4,762 | medijana neto rasporeda -3,475 | uloženo po danu 5,250 | dana 7
+N=60 kapa 10 slabih≤3: rasporeda 110 (neuspelih 60) | bar jedan čist 36% | prosečan neto po danu +4,503 | medijana neto rasporeda -4,075 | uloženo po danu 5,250 | dana 11
+N=60 kapa 12 slabih≤3: rasporeda 130 (neuspelih 40) | bar jedan čist 34% | prosečan neto po danu +3,611 | medijana neto rasporeda -4,150 | uloženo po danu 5,250 | dana 13
