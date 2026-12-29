@@ -12,3 +12,9 @@
 - Poslato: `plan_admiral_40_29dec.txt` (20+20, prag 0,52, max 7), `_50_` (30+20, max 9), `_60_` (40+20, max 10).
 - Ispravka: za 30 osmica prag 0,53 i 0,52 daju isto (max 9), a 0,53 ima manje slabih (85 prema 116 mesta) → `_50_` = prag 0,53.
   Za 20 osmica: `_40_` = prag 0,53 max 8 (66 slabih mesta, 12 tiketa sa 3 slabe); `_40_..._max7` = prag 0,52 max 7 (97 slabih, 24 tiketa sa 3).
+
+## 15:15 — Nikola odigrao `plan_admiral_40_29dec_max7.txt` (20×8 + 20×10 = 3.000); dopuna 10 osmica po 100 (1.000)
+- Nova ponuda 14:15 (`2026-12-29_b.json`, el preuzet iz _a): podignute granice Valančiūnas P 12,5→13,5, Bryant P 14,5→15,5, K. Hayes P 8,5→9,5 (van dopune).
+  Valančiūnas P 12,5 je na 7 odigranih tiketa — proveriti sa kojom granicom je ušao.
+- `dopuna10.py` → `plan_admiral_10_29dec_dopuna.txt`: prednost igračima najmanje korišćenim u odigranom planu, 8 novih igrača (procena 0,50–0,52),
+  ukupno sa odigranim najviše 8 tiketa po igraču, isti par igrača najviše 2 puta, ≤2 po utakmici, ≤1 ispod 1,70. Model: 0,077 čistih (~7%).
