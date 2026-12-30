@@ -1,0 +1,24 @@
+2026-11-12 | B=PAM-MUN | C=MAD-RED | A: čistih 1/8 neto -2162 mesta 57.3% | B: čistih 4/8 neto +7427 mesta 60.2% | C: čistih 3/8 neto +1727 mesta 56.4%
+2026-11-17 | B=BAR-PRS,ZAL-MUN | C=ZAL-MUN,ULK-ASV,TEL-OLY | A: čistih 4/8 neto -3762 mesta 46.8% | B: čistih 5/8 neto -1649 mesta 48.2% | C: čistih 6/8 neto -3344 mesta 47.7%
+2026-11-18 preskočeno
+2026-11-19 | B=PRS-HTA,MUN-BAS | C=PRS-HTA,MUN-BAS | A: čistih 20/8 neto +12658 mesta 64.7% | B: čistih 28/8 neto +11802 mesta 66.0% | C: čistih 28/8 neto +11802 mesta 66.0%
+2026-11-20 | B=- | C=- | A: čistih 8/8 neto -563 mesta 54.8%
+2026-11-24 | B=MUN-TEL,BES-PRS | C=RED-VIR,ASV-MIL | A: čistih 3/8 neto +984 mesta 55.9% | B: čistih 6/8 neto +8061 mesta 56.2% | C: čistih 5/8 neto +4267 mesta 55.9%
+2026-11-25 | B=- | C=- | A: čistih 7/8 neto +6082 mesta 57.4%
+2026-12-03 | B=MUN-PRS,MAD-BAR | C=ULK-RED,VIR-PAR | A: čistih 10/8 neto +17888 mesta 60.9% | B: čistih 3/8 neto +1126 mesta 60.9% | C: čistih 6/8 neto +8965 mesta 58.4%
+2026-12-04 | B=- | C=- | A: čistih 0/0 neto +0 mesta 0.0%
+2026-12-10 | B=PRS-MAD,HTA-ASV | C=PAM-RED,ZAL-BAS | A: čistih 1/8 neto -1976 mesta 42.5% | B: čistih 0/8 neto -5000 mesta 40.2% | C: čistih 1/8 neto -3402 mesta 44.0%
+2026-12-11 | B=- | C=- | A: čistih 0/0 neto +0 mesta 0.0%
+2026-12-15 | B=MAD-MUN,VIR-ASV | C=MAD-MUN,VIR-ASV | A: čistih 4/8 neto +3650 mesta 60.7% | B: čistih 3/8 neto +2871 mesta 59.4% | C: čistih 3/8 neto +2871 mesta 59.4%
+2026-12-16 | B=- | C=- | A: čistih 0/0 neto +0 mesta 0.0%
+2026-12-17 | B=- | C=- | A: čistih 0/8 neto -4975 mesta 39.2%
+2026-12-18 | B=- | C=BAR-VIR,RED-BES | A: čistih 6/8 neto +5140 mesta 59.5% | C: čistih 7/8 neto +9934 mesta 59.6%
+2026-12-22 | B=VIR-MAD | C=VIR-MAD | A: čistih 0/8 neto -4906 mesta 43.8% | B: čistih 0/8 neto -4875 mesta 45.9% | C: čistih 0/8 neto -4875 mesta 45.9%
+2026-12-23 | B=ZAL-PAM | C=MIL-PRS | A: čistih 5/8 neto +6880 mesta 65.2% | B: čistih 8/8 neto +17809 mesta 65.8% | C: čistih 11/8 neto +28384 mesta 66.5%
+2026-12-29 | B=MAD-DUB | C=BAS-PAM | A: čistih 16/8 neto +8260 mesta 59.0% | B: čistih 11/8 neto +9689 mesta 59.9% | C: čistih 11/8 neto +2386 mesta 59.7%
+2026-12-30 | B=- | C=ASV-OLY | A: čistih 1/8 neto -2173 mesta 56.8% | C: čistih 1/8 neto -2405 mesta 55.6%
+
+UKUPNO (po danu i semenu):
+  A: 120 rasporeda, bar jedan čist 41.7%, čistih po danu 0.717, neto po danu +2735, povraćaj po danu 645, mesta 55.04%
+  B: 120 rasporeda, bar jedan čist 44.2%, čistih po danu 0.750, neto po danu +3385, povraćaj po danu 643, mesta 55.40%
+  C: 120 rasporeda, bar jedan čist 47.5%, čistih po danu 0.808, neto po danu +3790, povraćaj po danu 689, mesta 55.10%

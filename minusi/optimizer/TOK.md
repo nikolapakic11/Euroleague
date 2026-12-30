@@ -226,3 +226,15 @@ Test na istoj ponudi: ograničenje 10 → 6 smanjuje očekivani broj dobitnih ti
   (ostalo kao `sastav.py`: prag 0,53, A ≥ 0,56, kapa igrač, ≤2 po utakmici na osmici, ≤3 na desetki, jedan par ispod 1,70).
 - Zabrana poena ispod 1,80 (predlog 2) i tvrd prag 0,55 (predlog 1) odbijeni.
 - Povraćaj (potvrđeno 23.12.2026): kvota prošlih parova 96,7 dala je 3× (300 na 100), ne 5×; 5× tek od oko 99.
+
+## Od 31.12.2026: manje parova iz utakmica sa visokim zbirom (Nikola se složio)
+
+- Provera: `minusi/analiza/2026-12-31/IZVESTAJ.md` (`zbir.py`, `pravilo_test.py`). Efekat je mali, ali u dobrom smeru.
+- Pre plana: `python3 -I minusi/optimizer/visoke.py --dan <datum> [--totali baza/ponude/admiral_totali/<datum>.json]`.
+  - Totali: Admiralov glavni zbir po utakmici, JSON `{"IST-BAR": 171.5, ...}` (ključ kao `g` u bazenu: domaćin-gost, kodovi kluba).
+    Čitati iz Chrome-a sa Admiralove stranice košarke (Evroliga) na dan utakmica; ako nema, `visoke.py` koristi našu procenu (slabija).
+  - Visoka = najviše trećina utakmica dana, bar 4 poena iznad medijane dana; samo u danu sa bar 5 utakmica.
+- U `sastav_v.py` dodati `--visoke "<iz visoke.py>"`: procena stavki iz tih utakmica −0,02 (`--visoke-umanji`), na osmici najviše 1 par
+  iz takve utakmice (`--visoke-kapa`), na desetki najviše 2 (`--visoke-kapa-10`). Manja kapa važi samo kad zbir kapa po utakmicama
+  ostavlja bar 2 mesta viška; inače ostaje samo umanjenje.
+- `mc.py` ne zna za umanjenje, pa simulacija za takve dane malo precenjuje šansu.
