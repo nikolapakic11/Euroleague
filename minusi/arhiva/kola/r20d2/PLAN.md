@@ -8,3 +8,5 @@
 - Opsezi (Chrome, 52 igrača → `baza/ponude/admiral_opsezi/2026-12-30_a.json`): vrednost ≥1,10 ima 15, opet uglavnom 5-10 ispod glavne granice.
   Predlog `plan_admiral_opsezi_30dec.txt`: 6 trojki (4×200 + 2×100) = 1.000, model bar jedan dobitan ~20%.
 - Predlog budžeta 5.300: minusi 4.000 (`plan_admiral_50_30dec.txt`, 30+20, max 8) + opsezi 1.000 + 300 po želji.
+- **Odigrano (16:25): plan 60** (`plan_admiral_60_30dec.txt`, 40 osmica × 100 + 20 desetki × 50 = 5.000), opsezi nisu igrani.
+  Upisano u aplikaciju kao r20d2-01..60 (fond „novi“), verzija 1798644329-9f8d.
