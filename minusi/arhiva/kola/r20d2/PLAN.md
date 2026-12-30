@@ -5,3 +5,6 @@
 - Rosteri BAR/OLY/BES/PRS osveženi (Dainja, McKissic, Perry, Beaubois), build.py ponovo.
 - Bazen: ≥0,53: 70 stavki (57 igrača), ≥0,56: 29, ≥0,58: 13.
 - Najmanje ponavljanje (sastav_v.py, ≤3 slabe po tiketu), simulacija: 20+20 (3.000) max 7 → 21,7% | 30+20 (4.000) max 8 → 28,3% | 40+20 (5.000) max 10 → 33,5%.
+- Opsezi (Chrome, 52 igrača → `baza/ponude/admiral_opsezi/2026-12-30_a.json`): vrednost ≥1,10 ima 15, opet uglavnom 5-10 ispod glavne granice.
+  Predlog `plan_admiral_opsezi_30dec.txt`: 6 trojki (4×200 + 2×100) = 1.000, model bar jedan dobitan ~20%.
+- Predlog budžeta 5.300: minusi 4.000 (`plan_admiral_50_30dec.txt`, 30+20, max 8) + opsezi 1.000 + 300 po želji.
