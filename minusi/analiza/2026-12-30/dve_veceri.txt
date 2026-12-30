@@ -1,0 +1,96 @@
+
+================ 29.12 ================
+  191 HAPOEL – MACCABI: 91:89 (ukupno 180)
+  192 KOSNER – VALENCIA: 93:105 (ukupno 198)
+  193 FENERBAHCE – PANATHINAIKOS: 76:72 (ukupno 148)
+  194 PARTIZAN – ZALGIRIS: 88:76 (ukupno 164)
+  195 REAL – DUBAI: 88:102 (ukupno 190)
+CELA PONUDA (minusi P i A):
+  sve                                    n= 93 prošlo 45.2% | prag kvota 52.7%
+  stat P                                 n= 69 prošlo 49.3% | prag kvota 52.6%
+  stat A                                 n= 24 prošlo 33.3% | prag kvota 53.1%
+  HAPOEL – MACCABI (180)                 n= 16 prošlo 37.5% | prag kvota 52.9%
+  KOSNER – VALENCIA (198)                n= 20 prošlo 40.0% | prag kvota 51.5%
+  FENERBAHCE – PANATHINAIKOS (148)       n= 21 prošlo 61.9% | prag kvota 53.2%
+  PARTIZAN – ZALGIRIS (164)              n= 19 prošlo 42.1% | prag kvota 52.6%
+  REAL – DUBAI (190)                     n= 17 prošlo 41.2% | prag kvota 53.5%
+BAZEN (izbor):
+  sve                                    n= 92 prošlo 44.6% | prag kvota 52.6% | model 54.3%
+  procena 0.00-0.52                      n= 22 prošlo 13.6% | prag kvota 49.6% | model 50.1%
+  procena 0.52-0.54                      n= 23 prošlo 43.5% | prag kvota 52.5% | model 53.1%
+  procena 0.54-0.56                      n= 23 prošlo 65.2% | prag kvota 52.7% | model 55.0%
+  procena 0.56-0.58                      n= 11 prošlo 54.5% | prag kvota 53.8% | model 57.0%
+  procena 0.58-1.00                      n= 13 prošlo 53.8% | prag kvota 56.5% | model 59.8%
+  u planu (procena ≥ 0.52)               n= 70 prošlo 54.3% | prag kvota 53.5% | model 55.6%
+ODIGRANO (sva mesta na tiketima):
+  sve                                    n=418 prošlo 52.9% | prag kvota 53.5% | model 55.6%
+  HAPOEL – MACCABI                       n= 75 prošlo 57.3% | prag kvota 54.0% | model 55.7%
+  KOSNER – VALENCIA                      n= 72 prošlo 44.4% | prag kvota 52.1% | model 55.1%
+  FENERBAHCE – PANATHINAIKOS             n=104 prošlo 61.5% | prag kvota 53.9% | model 56.7%
+  PARTIZAN – ZALGIRIS                    n= 81 prošlo 55.6% | prag kvota 52.9% | model 55.5%
+  REAL – DUBAI                           n= 86 prošlo 43.0% | prag kvota 54.2% | model 54.7%
+  najskuplji promašaji (broj tiketa): Jerian Grant P 3.5 (8), Tonye Jekiri P 7.5 (8), Roman Sorkin P 10.5 (8), Nikola Mirotic P 11.5 (8), Keaton Wallace P 9.5 (8), Will Clyburn P 11.5 (8), Dwayne Bacon P 12.5 (8), Bonzie Colson P 9.5 (8)
+  ODIGRANI PLAN: 50 tiketa, ulog 4000, čistih 0, isplata 0, povraćaj 300, neto -3,700 | promašaja po tiketu 0:0 1:2 2:8 3+:40
+  RASPORED 20+20 (ulog 3000, max ~7/igrač): 100 rasporeda, bar jedan čist u 16 (16%), prosečno čistih 0.19, neto prosek +162, medijana -2,700
+  RASPORED 30+20 (ulog 4000, max ~9/igrač): 100 rasporeda, bar jedan čist u 13 (13%), prosečno čistih 0.13, neto prosek -1,914, medijana -3,600
+  RASPORED 40+20 (ulog 5000, max ~10/igrač): 100 rasporeda, bar jedan čist u 25 (25%), prosečno čistih 0.27, neto prosek -909, medijana -4,400
+OPSEZI cela ponuda: 106 opsega, prošlo 28%, ravnomerno po jedinici 0.84
+  0-5: n=7 prošlo 29%, vraćeno po jedinici 0.97
+  5-10: n=32 prošlo 31%, vraćeno po jedinici 0.94
+  10-15: n=37 prošlo 41%, vraćeno po jedinici 1.13
+  15-20: n=24 prošlo 12%, vraćeno po jedinici 0.42
+  20-25: n=6 prošlo 0%, vraćeno po jedinici 0.00
+  opseg tiket 1 (200): Mirotić 5-10=14✗, Baldwin 5-10=13✗, Feliz 5-10=20✗
+  opseg tiket 2 (400): Shields 5-10=10✓, Musa 5-10=7✓, Duarte 5-10=13✗
+  opseg tiket 3 (100): Oturu 5-10=4✗, Tubelis 5-10=10✓, Tucker 5-10=6✓
+  opseg tiket 4 (100): Bacon 5-10=14✗, Valanciunas 5-10=6✓, Micić 5-10=13✗
+  opseg tiket 5 (100): Bonga 0-5=6✗, Taylor 5-10=22✗, Edwards 5-10=22✗
+  opseg tiket 6 (113.7): Mirotić 5-10=14✗, Shields 5-10=10✓, Feliz 5-10=20✗
+
+================ 30.12 ================
+  196 LDLC – OLYMPIACOS: 83:109 (ukupno 192)
+  197 ANADOLU – FC BARCELONA: 101:75 (ukupno 176)
+  198 FC BAYERN MUNICH – BESIKTAS: 72:74 (ukupno 146)
+  199 VIRTUS – ARMANI: 84:100 (ukupno 184)
+  200 PARIS – CRVENA: 73:80 (ukupno 153)
+CELA PONUDA (minusi P i A):
+  sve                                    n=107 prošlo 53.3% | prag kvota 52.1%
+  stat P                                 n= 74 prošlo 54.1% | prag kvota 52.4%
+  stat A                                 n= 33 prošlo 51.5% | prag kvota 51.2%
+  LDLC – OLYMPIACOS (192)                n= 23 prošlo 56.5% | prag kvota 51.6%
+  ANADOLU – FC BARCELONA (176)           n= 20 prošlo 45.0% | prag kvota 53.1%
+  FC BAYERN MUNICH – BESIKTAS (146)      n= 21 prošlo 47.6% | prag kvota 52.1%
+  VIRTUS – ARMANI (184)                  n= 20 prošlo 45.0% | prag kvota 51.5%
+  PARIS – CRVENA (153)                   n= 23 prošlo 69.6% | prag kvota 52.1%
+BAZEN (izbor):
+  sve                                    n=106 prošlo 52.8% | prag kvota 51.9% | model 53.7%
+  procena 0.00-0.52                      n= 30 prošlo 50.0% | prag kvota 49.4% | model 49.0%
+  procena 0.52-0.54                      n= 19 prošlo 57.9% | prag kvota 51.6% | model 53.1%
+  procena 0.54-0.56                      n= 28 prošlo 50.0% | prag kvota 52.4% | model 54.8%
+  procena 0.56-0.58                      n= 15 prošlo 53.3% | prag kvota 53.3% | model 57.0%
+  procena 0.58-1.00                      n= 14 prošlo 57.1% | prag kvota 55.4% | model 59.0%
+  u planu (procena ≥ 0.53)               n= 70 prošlo 54.3% | prag kvota 53.2% | model 55.9%
+ODIGRANO (sva mesta na tiketima):
+  sve                                    n=520 prošlo 56.7% | prag kvota 53.2% | model 56.0%
+  LDLC – OLYMPIACOS                      n= 95 prošlo 55.8% | prag kvota 54.4% | model 54.9%
+  ANADOLU – FC BARCELONA                 n= 94 prošlo 50.0% | prag kvota 53.2% | model 56.4%
+  FC BAYERN MUNICH – BESIKTAS            n=101 prošlo 49.5% | prag kvota 52.7% | model 55.3%
+  VIRTUS – ARMANI                        n=104 prošlo 51.9% | prag kvota 52.1% | model 56.2%
+  PARIS – CRVENA                         n=126 prošlo 72.2% | prag kvota 53.7% | model 56.9%
+  najskuplji promašaji (broj tiketa): Frank Ntilikina P 7.5 (10), Ognjen Dobric P 7.5 (10), Moses Wright P 16.5 (10), Evan Fournier A 4.5 (10), Tyson Carter P 13.5 (10), Santiago Yusta P 7.5 (10), Johannes Thiemann P 8.5 (9), Joel Parra P 9.5 (9)
+  ODIGRANI PLAN: 60 tiketa, ulog 5000, čistih 1, isplata 18,163, povraćaj 1200, neto +14,363 | promašaja po tiketu 0:1 1:4 2:7 3+:48
+  RASPORED 20+20 (ulog 3000, max ~7/igrač): 100 rasporeda, bar jedan čist u 14 (14%), prosečno čistih 0.15, neto prosek +828, medijana -2,700
+  RASPORED 30+20 (ulog 4000, max ~8/igrač): 100 rasporeda, bar jedan čist u 14 (14%), prosečno čistih 0.14, neto prosek -122, medijana -3,400
+  RASPORED 40+20 (ulog 5000, max ~10/igrač): 100 rasporeda, bar jedan čist u 23 (23%), prosečno čistih 0.28, neto prosek +1,803, medijana -4,150
+OPSEZI cela ponuda: 142 opsega, prošlo 32%, ravnomerno po jedinici 0.97
+  0-5: n=23 prošlo 43%, vraćeno po jedinici 1.14
+  5-10: n=45 prošlo 36%, vraćeno po jedinici 1.03
+  10-15: n=47 prošlo 23%, vraćeno po jedinici 0.75
+  15-20: n=21 prošlo 38%, vraćeno po jedinici 1.45
+  20-25: n=6 prošlo 0%, vraćeno po jedinici 0.00
+  opseg tiket 1 (200): McIntyre 5-10=3✗, Diarra 5-10=12✗, Strazel 5-10=19✗
+  opseg tiket 2 (200): Carter 5-10=17✗, Mills 5-10=6✓, Jr. 5-10=0✗
+  opseg tiket 3 (200): Carr 5-10=19✗, Moneke 5-10=6✓, Šarić 5-10=9✓
+  opseg tiket 4 (200): Dozier 0-5=17✗, Wilbekin 5-10=14✗, Jones 5-10=14✗
+  opseg tiket 5 (100): Dokossi 0-5=2✓, Obst 5-10=7✓, Punter 5-10=9✓
+  opseg tiket 6 (100): McIntyre 5-10=3✗, Carter 5-10=17✗, Strazel 5-10=19✗
